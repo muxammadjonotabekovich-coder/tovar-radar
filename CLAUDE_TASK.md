@@ -88,7 +88,9 @@ best first. Only real products/links you actually saw — never invent.
   products (e.g. "search interest up 3x in 30 days"). Chips: country, traffic.
 - `pinterest` — Pinterest trends (trends.pinterest.com, Pinterest Predicts, recent
   articles): rising searches for home, gifts, decor, seasonal items. Chips: "+%".
-- `reddit` — from `reddit.json`: posts that show a real problem or "I need this"
+- `reddit` — from `reddit.json` if it exists; otherwise (Reddit blocks the collector) use
+  web search on r/shutupandtakemymoney, r/INEEDIT, r/DidntKnowIWantedThat, r/BuyItForLife
+  for this week's top posts. Pick posts that show a real problem or "I need this"
   demand. `title_uz` = the problem in simple Uzbek, `note` = product idea.
 - `competitors` — only `summary`: what the tracked stores changed (new products, price
   drops), which change matters and why. Also add the Shopify store domains of the best
