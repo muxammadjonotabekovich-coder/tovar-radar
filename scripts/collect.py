@@ -196,7 +196,7 @@ def feed_tiktok(items):
             "posted": (parse_date(created) or NOW).strftime("%Y-%m-%d") if created else None,
             "age_days": days_since(created),
             "is_ad": bool(i.get("isAd")),
-            "hashtag": (i.get("input") or i.get("searchHashtag") or {}).get("name")
+            "hashtag": (i.get("searchHashtag") or {}).get("name")
                        if isinstance(i.get("searchHashtag"), dict) else i.get("input"),
         })
     return rank_videos(out)
@@ -503,7 +503,7 @@ def main():
         try:
             items = run_actor(ads["actor"], {
                 "startUrls": [{"url": ads_library_url(s["country"], s["q"])} for s in ads["searches"]],
-                "resultsLimit": ads["results_per_search"] * len(ads["searches"]),
+                "resultsLimit": ads["results_per_search"],  # har bir qidiruv uchun
                 "activeStatus": "active",
                 "onlyAdsNewerThan": ads["newer_than"],
             }, token)
@@ -526,7 +526,7 @@ def main():
         except Exception as e:
             meta["errors"].append(f"google_trends: {e}")
 
-    # 5) Reddit (bepul)
+    # 5) Reddit (hozircha o'chiq)
     rd = cfg.get("reddit") or {}
     if rd.get("enabled", True):
         rows, errs = reddit(rd.get("subreddits", []), rd.get("posts_per_sub", 10))

@@ -1,46 +1,83 @@
 {
   "_izoh": "Har kuni yig'iladigan ma'lumot sozlamalari. Apify manbalari pullik (oyiga $5 bepul). Sonlarni oshirsangiz, xarajat ham oshadi.",
-  "markets": ["US", "CA", "GB", "AU", "DE", "FR", "NL"],
+  "markets": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "DE",
+    "FR",
+    "NL"
+  ],
   "apify_stop_at_usd": 4.5,
-
   "instagram": {
     "enabled": true,
     "actor": "apify~instagram-hashtag-scraper",
-    "hashtags": ["tiktokmademebuyit", "amazonfinds", "viralproducts", "problemsolved"],
+    "hashtags": [
+      "tiktokmademebuyit",
+      "amazonfinds",
+      "viralproducts",
+      "problemsolved"
+    ],
     "results_per_hashtag": 6
   },
-
   "tiktok": {
     "enabled": true,
     "actor": "clockworks~tiktok-scraper",
-    "hashtags": ["tiktokmademebuyit", "tiktokshopfinds", "amazonfinds", "musthaves"],
+    "hashtags": [
+      "tiktokmademebuyit",
+      "tiktokshopfinds",
+      "amazonfinds",
+      "musthaves"
+    ],
     "results_per_hashtag": 8
   },
-
   "ads_library": {
     "enabled": true,
     "actor": "apify~facebook-ads-scraper",
     "searches": [
-      { "country": "US", "q": "free shipping" },
-      { "country": "GB", "q": "free shipping" },
-      { "country": "US", "q": "50% off" },
-      { "country": "AU", "q": "free shipping" }
+      {
+        "country": "US",
+        "q": "free shipping"
+      },
+      {
+        "country": "GB",
+        "q": "free shipping"
+      },
+      {
+        "country": "US",
+        "q": "50% off"
+      },
+      {
+        "country": "AU",
+        "q": "free shipping"
+      }
     ],
     "results_per_search": 10,
     "newer_than": "2 months"
   },
-
   "google_trends": {
     "enabled": true,
-    "geos": ["US", "GB", "CA", "AU", "DE"]
+    "geos": [
+      "US",
+      "GB",
+      "CA",
+      "AU",
+      "DE"
+    ]
   },
-
   "reddit": {
-    "enabled": true,
-    "subreddits": ["shutupandtakemymoney", "INEEDIT", "DidntKnowIWantedThat", "BuyItForLife", "gadgets"],
-    "posts_per_sub": 10
+    "enabled": false,
+    "subreddits": [
+      "shutupandtakemymoney",
+      "INEEDIT",
+      "DidntKnowIWantedThat",
+      "BuyItForLife",
+      "gadgets"
+    ],
+    "posts_per_sub": 10,
+    "_izoh": "Reddit GitHub serverlarini to'sib qo'ygan. Reddit bo'limini kunlik Claude tahlili web qidiruv orqali to'ldiradi."
   },
-
   "competitors": {
     "enabled": true,
     "_izoh": "Kuzatmoqchi bo'lgan do'konlar manzilini 'stores' ro'yxatiga yozing. Reklamadan topilgan Shopify do'konlar ham o'zi qo'shiladi.",
