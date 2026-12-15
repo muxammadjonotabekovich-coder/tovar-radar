@@ -1,0 +1,25 @@
+{
+  "_izoh": "Har kuni yig'iladigan ma'lumot sozlamalari. Sonlarni oshirsangiz, Apify xarajati ham oshadi.",
+  "markets": ["US", "CA", "GB", "AU", "DE", "FR", "NL"],
+  "instagram": {
+    "actor": "apify~instagram-hashtag-scraper",
+    "hashtags": [
+      "tiktokmademebuyit",
+      "amazonfinds",
+      "viralproducts",
+      "giftideas",
+      "homefinds",
+      "problemsolved"
+    ],
+    "results_per_hashtag": 8
+  },
+  "ads_library": {
+    "actor": "apify~facebook-ads-scraper",
+    "searches": [
+      { "country": "US", "q": "free shipping" },
+      { "country": "GB", "q": "free shipping" }
+    ],
+    "results_per_search": 10,
+    "newer_than": "2 months"
+  }
+}

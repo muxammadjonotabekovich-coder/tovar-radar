@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T13:05:00+05:00",
+  "summary": "NAMUNA MA'LUMOT — faqat ko'rinishni tekshirish uchun. Haqiqiy tovarlar emas.",
+  "sources_status": { "instagram": 48, "ads": 20, "errors": [] },
+  "trend_products": [
+    {
+      "name": "Sample Product A",
+      "name_uz": "Namuna tovar A",
+      "category": "Uy uchun",
+      "image": null,
+      "why_now": "Namuna matn: nega hozir sotilyapti.",
+      "problem": "Namuna muammo matni.",
+      "target_customer": "Namuna: 25–45 yoshli ayollar.",
+      "markets": ["US", "GB"],
+      "sell_price_usd": { "min": 39, "max": 49 },
+      "china_price": { "aliexpress_usd": 9.5, "agent_1688_usd": 5, "is_estimate": true, "links": [{ "title": "AliExpress", "url": "https://example.com" }] },
+      "margin_usd_est": 28,
+      "ads": { "verdict": "ikkalasi", "running": true, "first_seen": "2026-11-10", "days_active": 36, "advertisers": 4, "links": [] },
+      "organic": { "reels_found": 6, "top_views": 1250000, "accounts": ["@namuna1", "@namuna2"], "posts_per_day_est": 3, "links": [] },
+      "freshness": { "first_seen": "2026-11-10", "is_new": true, "evidence": "Namuna dalil." },
+      "scores": { "demand": 8, "problem": 7, "wow": 8, "margin": 7, "offer": 7, "trust": 6, "fresh": 9, "logistics": 8, "ad_safety": 9, "brand": 6, "total": 75 },
+      "offer_idea": "Namuna taklif.",
+      "angles": ["Namuna g'oya 1", "Namuna g'oya 2"],
+      "risks": ["Namuna xavf"],
+      "halal_note": null,
+      "sources": [{ "title": "Manba", "url": "https://example.com" }]
+    },
+    {
+      "name": "Sample Product B",
+      "name_uz": "Namuna tovar B",
+      "category": "Go'zallik",
+      "image": null,
+      "why_now": "Namuna matn.",
+      "markets": ["US"],
+      "sell_price_usd": { "min": 59, "max": 59 },
+      "china_price": { "aliexpress_usd": 18, "agent_1688_usd": null, "is_estimate": false, "links": [] },
+      "margin_usd_est": 35,
+      "ads": { "verdict": "reklama", "running": true, "first_seen": "2026-10-28", "days_active": 49, "advertisers": 2, "links": [] },
+      "organic": { "reels_found": 1, "top_views": 40000 },
+      "freshness": { "first_seen": "2026-10-28", "is_new": true, "evidence": "" },
+      "scores": { "demand": 6, "problem": 5, "wow": 5, "margin": 6, "offer": 5, "trust": 5, "fresh": 7, "logistics": 6, "ad_safety": 4, "brand": 5, "total": 54 }
+    }
+  ],
+  "problem_products": [],
+  "holidays": [
+    {
+      "date": "2027-02-14",
+      "name": "Valentine's Day",
+      "name_uz": "Sevishganlar kuni",
+      "countries": ["US", "CA", "GB", "AU"],
+      "official": false,
+      "known_locally": "high",
+      "days_left": 60,
+      "what_people_do": "Namuna matn.",
+      "order_deadline_note": "Namuna matn.",
+      "product_ideas": [{ "name": "Namuna g'oya", "why": "Namuna sabab.", "price_range": "$25–45" }]
+    }
+  ],
+  "notes": ["Bu namuna fayl."]
+}

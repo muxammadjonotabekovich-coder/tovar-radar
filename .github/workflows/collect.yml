@@ -1,0 +1,41 @@
+name: 1 - Ma'lumot yig'ish (Apify)
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # har kuni 06:00 UTC = 11:00 Toshkent
+  workflow_dispatch: {}   # qo'lda ishga tushirish tugmasi
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apify'dan yig'ish
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 scripts/collect.py
+
+      - name: Natijani saqlash
+        run: |
+          git config user.name "tovar-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add raw/
+          git diff --cached --quiet || git commit -m "raw: $(date -u +%F) ma'lumot"
+          git pull --rebase
+          git push
+
+      - name: Xato bo'lsa Telegram'ga xabar
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/notify.py --error "Apify'dan ma'lumot yig'ib bo'lmadi. GitHub → Actions bo'limida xatoni ko'ring."
