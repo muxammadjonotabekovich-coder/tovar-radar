@@ -38,7 +38,11 @@ def find_chat_id(token):
     for upd in reversed(updates):
         msg = upd.get("message") or upd.get("edited_message")
         if msg and msg.get("chat", {}).get("type") == "private":
-            return str(msg["chat"]["id"])
+            chat_id = str(msg["chat"]["id"])
+            # Telegram xabarlarni 24 soat saqlaydi: bu raqamni GitHub Variables'ga
+            # TELEGRAM_CHAT_ID nomi bilan saqlab qo'ying (maxfiy emas).
+            print(f"TELEGRAM_CHAT_ID topildi: {chat_id}")
+            return chat_id
     raise RuntimeError("Chat topilmadi. Botga Telegram'da /start deb yozing.")
 
 
