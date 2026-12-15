@@ -162,8 +162,9 @@ function productCard(p) {
 
   const chips = [
     VERDICT[ads.verdict] || VERDICT["noma'lum"],
-    ads.running ? `Reklama ${ads.days_active ? ads.days_active + " kun" : "bor"}` : null,
-    ads.advertisers ? `${ads.advertisers} ta sotuvchi` : null,
+    ads.total_ads ? `${ads.total_ads} ta reklama` : null,
+    ads.running && ads.days_active ? `${ads.days_active} kundan beri` : null,
+    ads.advertisers ? `${ads.advertisers}+ sotuvchi` : null,
     org.top_views ? `👁 ${big(org.top_views)}` : null,
     fr.first_seen ? `🆕 ${uzDate(fr.first_seen)} dan` : null,
     (p.markets || []).join(" · ") || null,
@@ -201,8 +202,8 @@ function productCard(p) {
       ${textBlock("Halol izoh", p.halal_note)}
       ${textBlock("Yangiligi", fr.evidence)}
       <div class="sec"><h4>Reklama / organik</h4>
-        <p>Reklama: ${ads.running === true ? "ha" : ads.running === false ? "yo'q" : "noma'lum"}${ads.first_seen ? ", " + uzDate(ads.first_seen) + " dan beri" : ""}${ads.advertisers ? ", " + ads.advertisers + " ta sotuvchi" : ""}.
-        Organik: ${org.reels_found || 0} ta reels${org.posts_per_day_est ? ", kuniga ~" + org.posts_per_day_est + " ta post" : ""}${org.accounts && org.accounts.length ? " (" + esc(org.accounts.slice(0, 4).join(", ")) + ")" : ""}.</p>
+        <p>Reklama: ${ads.running === true ? "ha" : ads.running === false ? "yo'q" : "noma'lum"}${ads.total_ads ? ", ~" + ads.total_ads + " ta faol reklama" : ""}${ads.first_seen ? ", " + uzDate(ads.first_seen) + " dan beri" : ""}${ads.advertisers ? ", " + ads.advertisers + "+ sotuvchi" : ""}.
+        Organik: ${org.reels_found == null ? "ma'lumot yo'q" : org.reels_found + " ta reels"}${org.top_views ? ", eng ko'pi " + big(org.top_views) + " ko'rish" : ""}${org.posts_per_day_est ? ", kuniga ~" + org.posts_per_day_est + " ta post" : ""}${org.accounts && org.accounts.length ? " (" + esc(org.accounts.slice(0, 4).join(", ")) + ")" : ""}.</p>
         ${links([...(ads.links || []), ...(org.links || [])])}
       </div>
       <div class="sec"><h4>Xitoy narxi</h4>

@@ -52,7 +52,8 @@ branded copies, items illegal to import. If a product is borderline, add a short
 `halal_note`.
 
 ### C) Holidays (`holidays`)
-Holidays and shopping occasions in the next **45 days** for US, Canada, UK, Australia and
+Holidays and shopping occasions in the next **90 days** (China shipping needs ads to start
+3–5 weeks early, so a 45-day window is too short) for US, Canada, UK, Australia and
 major EU markets (DE, FR, NL…). Include official holidays AND unofficial but widely known
 ones (e.g. Valentine's Day, Mother's Day UK, Boxing Day, Black Friday, Super Bowl). For each:
 - `official`: true/false; `known_locally`: how well local people know it (high/medium/low)
@@ -139,10 +140,10 @@ PRODUCT:
     "links": [ { "title": "AliExpress", "url": "" } ]
   },
   "margin_usd_est": 0,
-  "ads": { "verdict": "ikkalasi", "running": true, "first_seen": "YYYY-MM-DD",
+  "ads": { "verdict": "ikkalasi", "running": true, "total_ads": 0, "first_seen": "YYYY-MM-DD",
            "days_active": 0, "advertisers": 0, "links": [] },
-  "organic": { "reels_found": 0, "top_views": 0, "accounts": ["@name"],
-               "posts_per_day_est": 0, "links": [] },
+  "organic": { "reels_found": null, "top_views": null, "accounts": ["@name"],
+               "posts_per_day_est": null, "links": [] },
   "freshness": { "first_seen": "YYYY-MM-DD", "is_new": true, "evidence": "" },
   "scores": { "demand": 0, "problem": 0, "wow": 0, "margin": 0, "offer": 0, "trust": 0,
               "fresh": 0, "logistics": 0, "ad_safety": 0, "brand": 0, "total": 0 },
