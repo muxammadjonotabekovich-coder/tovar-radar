@@ -1,20 +1,11 @@
 {
  "date": "2026-12-16",
- "collected_at": "2026-12-16T04:37:20.114903+05:00",
+ "collected_at": "2026-12-16T04:38:40.185684+05:00",
+ "apify": {
+  "used_usd": 0.36,
+  "limit_usd": 5
+ },
  "instagram": [
-  {
-   "url": "https://www.instagram.com/p/DgWh8XnI8Ap/",
-   "image": "https://scontent-cph2-1.cdninstagram.com/v/t51.82787-15/936556374_18136844344788696_3967216232176077582_n.jpg?stp=dst-jpg_e15_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU2Njk5OTY2Nzc4NTc2OTE4MTM2ODQ0MzQxNzg4Njk2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyODQuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBWUNRcEFOV2ZvVyJ9&_nc_ohc=-6b2jCE2Z6QQ7kNvwEkqTeQ&_nc_oc=AdqQyBg75cypPb7lc4V1UBzGXv3cTFu_Fs1avWAivn8X7yEx0aRNS49zJYzcEhkRsjI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_gid=Q3HVuPZPReFO8PnXWuJmkQ&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWUb7v3WRvKT7-UDnuzSpQG6M8si3_hj6PNBOsQjoQKTQ&oe=6B27B247",
-   "caption": "Comment “Santa” if you want this 😂🎅 #santa #christmas #giftideas",
-   "views": 5742921,
-   "likes": 88585,
-   "comments": 4652,
-   "author": "jollytoot_",
-   "posted": "2026-11-30",
-   "age_days": 15,
-   "hashtag": "giftideas",
-   "views_per_day": 382861
-  },
   {
    "url": "https://www.instagram.com/p/DWYvQKqk8Bb/",
    "image": "https://scontent-arn2-1.cdninstagram.com/v/t51.71878-15/656723184_1425863005957122_3997518303038930817_n.jpg?stp=dst-jpegr_e15_p360x360_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mzg2MjA0NDQ5OTYxOTU5NDMzMTE3ODc2NjUyNjMwNTU2NTQ5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLiFBWUNRcEFOV2ZuLSJ9&_nc_ohc=dPM9DrxictQQ7kNvwEhTK78&_nc_oc=AdphKgypPNZJqAKgOq0IO7Jip5T15iFYRU-y_m4Ih3HqX6xciJ1R2JbUSpxAEQRjafA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&se=-1&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_gid=UmEtKDuRkHzppaynskK_vw&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUIJQIAAAA&oh=00_AQVwvtiI_H-8E2IIP-nNyxMSOi7XJir-oUMD2zOIW24IpA&oe=6B27876A",
@@ -40,19 +31,6 @@
    "age_days": 587,
    "hashtag": "amazonfinds",
    "views_per_day": 173001
-  },
-  {
-   "url": "https://www.instagram.com/p/DU3_aBzknnd/",
-   "image": "https://scontent-cph2-1.cdninstagram.com/v/t51.71878-15/631333191_1575738477064385_6573883023102485624_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNDgxMjQ3MzMwNDg0MDY2OTE3OTQ2MDUyMTA0MTA3MDUw.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLiFBWUNRcEFOV2ZvVyJ9&_nc_ohc=AfQj0xSQYpQQ7kNvwHIfc3C&_nc_oc=Adq8gwMLC5OSnUOz-smISOoO7xCzuXXK3t23WrViPhTZsv56rDMwv2z4szuSi9Pq7jU&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_gid=Q3HVuPZPReFO8PnXWuJmkQ&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQWUJAZ9PAPKuH21BvBYRr5gB2tkT_rlG9IffmNz-UX-PA&oe=6B27A3EE",
-   "caption": "Comment “YES” to receive an exclusive link for this! \n\nWe have ours for the last 3 months I am obsessed! We use it multiple times a week 🤭 \n\n#anniversary #bestgift #giftideas #giftideasforhim",
-   "views": 42825043,
-   "likes": 824432,
-   "comments": 45605,
-   "author": "stefanyferraz",
-   "posted": "2026-02-27",
-   "age_days": 291,
-   "hashtag": "giftideas",
-   "views_per_day": 147165
   },
   {
    "url": "https://www.instagram.com/p/DS3wgwjkWTZ/",
@@ -120,32 +98,6 @@
    "views_per_day": 41807
   },
   {
-   "url": "https://www.instagram.com/p/C3tNIeDvKkB/",
-   "image": "https://scontent-cph2-1.cdninstagram.com/v/t51.71878-15/500460640_1234815258169899_4078255711925597264_n.jpg?stp=dst-jpg_e15_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzMwOTM1OTA1NzgyMjU5MTIzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQVlDUXBBTldmb1cifQ%3D%3D&_nc_ohc=t001fuNT0Q0Q7kNvwFtrcf4&_nc_oc=AdrqrBDjj8Tz2HjDO7ORc5LKrrOLDXAQt1dA1iHK4C81AYfh87YAVk8Wfu_2wQCSBpY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_gid=mA0VdphUvB-FtcGBs2AWgw&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQXJwnHN_xKTRzVs7dUaxEAFMk-tGkZ2UoZuVvZNr4wPIw&oe=6B27A6FC",
-   "caption": "Where has this been? 👀 Comment COMFY to see this item or find it under ✨Home Finds✨ on my website.\n.\n*Be sure to check your inbox or hidden messages folder (messages from me can be hidden if you’re not following me or du",
-   "views": 39038887,
-   "likes": 581016,
-   "comments": 25675,
-   "author": "mik.zenon",
-   "posted": "2024-02-23",
-   "age_days": 1026,
-   "hashtag": "homefinds",
-   "views_per_day": 38049
-  },
-  {
-   "url": "https://www.instagram.com/p/DExtsiPOobA/",
-   "image": "https://scontent-cph2-1.cdninstagram.com/v/t51.71878-15/503649079_695223426637318_3597978857810081063_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzU0NDgxNTM1NDIyOTk4MjkxMjY5NTIyMzQxOTk3MDY1Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExMTYuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFZQ1FwQU5XZm9XIn0%3D&_nc_ohc=ieMbm-v1hXoQ7kNvwHKJCNu&_nc_oc=AdqE33VOkJeclPMOqSGgUEHYyaWCNGL7skLIa4yKNkajkQzu5bfxOWnUsXBNll24zvk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_gid=mA0VdphUvB-FtcGBs2AWgw&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQXVo-JQwFh-heVf5F1cTq5xCMFzeq8VtYvR8ejWBWNaZg&oe=6B27A866",
-   "caption": "Dust Busting… Its always satisfying to see how much dust and dirt I can pick up with a mini handheld vacuum ✨🏡🧹\n\nMini vacuum now available on @temu_uk \n\nUse the code duw3232 for an amazing discount on @Temuuk app… new us",
-   "views": 23019152,
-   "likes": 20504,
-   "comments": 398,
-   "author": "mrs.ds.cleaning.reviews",
-   "posted": "2025-01-13",
-   "age_days": 701,
-   "hashtag": "homefinds",
-   "views_per_day": 32837
-  },
-  {
    "url": "https://www.instagram.com/p/DQuCbbTEUmK/",
    "image": "https://scontent-cph2-1.cdninstagram.com/v/t51.71878-15/572765135_722056596921558_3391553325755625096_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzc1OTk1MzQxOTczMDc2NjIxODEyMTE2MDk1ODQzNTk2MzU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQVlDUXBBTldmb1cifQ%3D%3D&_nc_ohc=_J_BzMrvwUEQ7kNvwHkUhC4&_nc_oc=AdoG01uCYPJ01QqrFe5kPb53xsjms16CH2SA51VWJJdGxlaH5ZYXVIKWphLnW7w4RBw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_gid=rauD4K3Z6zbhIy4G0iYiDQ&_nc_ss=703ba&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQW_LBw281iLhqkAcCWSIpr6GufkHXVi08Cx5kncSFeu1A&oe=6B278716",
    "caption": "Is it a hack… or just the right way to do it? 🤔\n\n#problemsolved #cleaning #cleaningtips",
@@ -159,185 +111,16 @@
    "views_per_day": 14760
   },
   {
-   "url": "https://www.instagram.com/p/DfYHzIat7Nn/",
+   "url": "https://www.instagram.com/p/DfDdHY1sqhw/",
    "image": null,
-   "caption": "WHY DIDN’T I FIND THIS SOONER?! 😭👜\n\nComment “BAG” and I’ll send you the link! 💌\n\n#TikTokMadeMeBuyIt #BagTok #ViralFinds #FashionTok #CuteFinds\n\nYou know those little things you didn’t know you needed until you discover t",
+   "caption": "🔗 Comment “NEED” to get the link sent over ✨\n\nA little gadget that makes all the difference 🤍\n\n#kitchenhack #kitchengadgets #amazonfinds #kitchenessentials",
    "views": null,
-   "likes": 11435,
-   "comments": 3321,
-   "author": "foldbag_",
-   "posted": "2026-11-05",
-   "age_days": 40,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DeGygv6IdeH/",
-   "image": null,
-   "caption": "Replace your old mop with this modern magic broom. #cleaningtool #magicbroom #tiktokshop #useful #fypage",
-   "views": null,
-   "likes": 266531,
-   "comments": 2098,
-   "author": "neatovra_home",
-   "posted": "2026-10-05",
-   "age_days": 71,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/C26Osf8rqJI/",
-   "image": null,
-   "caption": "COMMENT “Strip” & I’ll DM You the link!!\nNow on sale🔥\n\n#tiktokmademebuyit #neonstrip #neonstriplights #neonlights #neonlight #neondesign #led #ledlights #ledstriplights #neonsign #neonvibes #neonglow #stripled #ledlamp #",
-   "views": null,
-   "likes": 1639110,
-   "comments": 10090,
-   "author": "neonpanda.shop",
-   "posted": "2024-02-04",
-   "age_days": 1045,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DeclsNrxG8d/",
-   "image": null,
-   "caption": "#drinksafety #nailstickers #girlssafety #nightoutessentials #tiktokmademebuyit\n\ndrink test stickers, drink spiking test, GHB test, test your drink, nail sticker drink tester, women’s safety, girls night out, night out es",
-   "views": null,
-   "likes": 60325,
-   "comments": 1418,
-   "author": "pinkyyprromisee",
-   "posted": "2026-10-13",
-   "age_days": 63,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DUkDp3-keeQ/",
-   "image": null,
-   "caption": "Sponsored by Temu.I stopped carrying a selfie stick after this. @temu\n→ Click link https://app.temu.com/k/pacbmkqclrg or search code: kbd6775 on the Temu App to get the product now ！\n#temu #temufinds #ad",
-   "views": null,
-   "likes": 447953,
-   "comments": 5685,
-   "author": "techtide01_",
-   "posted": "2026-02-10",
-   "age_days": 308,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DdSDUiJDd3H/",
-   "image": null,
-   "caption": "Every Christmas home NEEDS this 🎄✨\nTurn any room into a magical Christmas wonderland in seconds! 🎅❄️\nThis cute Christmas projector fills your walls and ceiling with festive patterns like snowflakes, Santa, Christmas tree",
-   "views": null,
-   "likes": 1245,
-   "comments": 215,
-   "author": "zellumishop",
-   "posted": "2026-09-14",
-   "age_days": 92,
-   "hashtag": "tiktokmademebuyit",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DemCm_5J4Lo/",
-   "image": null,
-   "caption": "GET YOURS 👇\nhttps://myhoophamper.com\n\nComment \"hamper\" if you want one!! #boymom #mom #giftideas",
-   "views": null,
-   "likes": 74013,
-   "comments": 434,
-   "author": "hoophamper.us",
-   "posted": "2026-10-17",
-   "age_days": 59,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DgF0cbhJBrE/",
-   "image": null,
-   "caption": "Comment “MOUTH” and I will send you the link! ❤️🤣 #christmas #slippers #funnygifts #giftideas",
-   "views": null,
-   "likes": 79714,
-   "comments": 1649,
-   "author": "fuzzyfreaksusa",
-   "posted": "2026-11-23",
-   "age_days": 22,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DKinaQbxzGy/",
-   "image": null,
-   "caption": "Link in bio ❤️ #gifts #relationships",
-   "views": null,
-   "likes": 1547402,
-   "comments": 0,
-   "author": "perly.original",
-   "posted": "2025-06-06",
-   "age_days": 557,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/Dg2sD4cIQrd/",
-   "image": null,
-   "caption": "Comment “SKI” if you want this! 🎁⛷️ #skiing #christmasgift #skisimulator #skitok #giftideas",
-   "views": null,
-   "likes": 25171,
-   "comments": 2082,
-   "author": "theorvella_",
-   "posted": "2026-12-12",
-   "age_days": 3,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DfIo7mTOGsQ/",
-   "image": null,
-   "caption": "Link in our bio🔗 #pokemon #giftideas #shower #pokémon #usa",
-   "views": null,
-   "likes": 243563,
-   "comments": 1392,
-   "author": "pokishower1",
-   "posted": "2026-10-30",
-   "age_days": 46,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/DfxbBY6vNrn/",
-   "image": null,
-   "caption": "Comment “GLOW” if you need one 🔥🚴 #cycling #bike #toothless #giftideas #usa",
-   "views": null,
-   "likes": 1086510,
-   "comments": 8383,
-   "author": "dobbyhang",
-   "posted": "2026-11-15",
-   "age_days": 30,
-   "hashtag": "giftideas",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/C7iF-qktt-O/",
-   "image": null,
-   "caption": "Best drying rack I’ve ever used 😍 ✨LINK IN BIO✨ #amazon #amazonfinds #musthaves #musthave #amazonmusthaves #cleanhome #dryingrack #amazonhome #amazonhomefinds",
-   "views": null,
-   "likes": 1202478,
-   "comments": 7187,
-   "author": "favoritehomefinds.shop",
-   "posted": "2024-05-29",
-   "age_days": 930,
-   "hashtag": "homefinds",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/Db9igWtRezp/",
-   "image": null,
-   "caption": "the oversized rocking chair of my dreams 🤎✨\ncomment “LINK” and I’ll send it to your DMs 💌\n#rockingchair #homefinds #affiliatelink",
-   "views": null,
-   "likes": 679039,
-   "comments": 23710,
-   "author": "raimymedrano15",
-   "posted": "2026-08-13",
-   "age_days": 124,
-   "hashtag": "homefinds",
+   "likes": 316803,
+   "comments": 62177,
+   "author": "anisfavoritefinds",
+   "posted": "2026-10-28",
+   "age_days": 48,
+   "hashtag": "amazonfinds",
    "views_per_day": 0
   },
   {
@@ -350,46 +133,33 @@
    "author": "onlinespecialfinds",
    "posted": "2023-06-05",
    "age_days": 1289,
-   "hashtag": "homefinds",
+   "hashtag": "amazonfinds",
    "views_per_day": 0
   },
   {
-   "url": "https://www.instagram.com/p/DfSwZAHS1I-/",
+   "url": "https://www.instagram.com/p/DeoeEB9xIVd/",
    "image": null,
-   "caption": "Your ceiling is boring. Fix it 🎄\n\nMerryGlow turns any room into a Christmas snow globe in seconds ❄️\n\n360° adjustable base, USB powered, zero setup 🔌\n\n50% OFF ends at midnight ⏰ Free shipping 📦\n\nCOMMENT “Christmas” to ge",
+   "caption": "❄️🚗 Winter mornings just got easier!\n\nSay goodbye to struggling with stubborn ice on your windshield! 🧊 The ZONETECH 3-in-1 Electric Ice Scraper helps tackle icy car windows with a rechargeable, cordless design. Plus, it",
    "views": null,
-   "likes": 20120,
-   "comments": 1052,
-   "author": "merryglow.official",
-   "posted": "2026-11-03",
-   "age_days": 42,
-   "hashtag": "homefinds",
+   "likes": 30295,
+   "comments": 537,
+   "author": "elizabethdailypicks",
+   "posted": "2026-10-18",
+   "age_days": 58,
+   "hashtag": "amazonfinds",
    "views_per_day": 0
   },
   {
-   "url": "https://www.instagram.com/p/DfTS-qEo654/",
+   "url": "https://www.instagram.com/p/C3tNIeDvKkB/",
    "image": null,
-   "caption": "✨ Small details that make your home feel extra special! 🏡\n😍 Practical, stylish, and totally worth adding to your home!\n🛍️ Once you try it, you’ll wonder how you lived without it!\n#HomeEssentials #HomeFinds #MustHaveItems",
+   "caption": "Where has this been? 👀 Comment COMFY to see this item or find it under ✨Home Finds✨ on my website.\n.\n*Be sure to check your inbox or hidden messages folder (messages from me can be hidden if you’re not following me or du",
    "views": null,
-   "likes": 105098,
-   "comments": 6254,
-   "author": "auralishomes",
-   "posted": "2026-11-04",
-   "age_days": 41,
-   "hashtag": "homefinds",
-   "views_per_day": 0
-  },
-  {
-   "url": "https://www.instagram.com/p/De-tJOeoFRi/",
-   "image": null,
-   "caption": "Discover little home essentials that make everyday life easier! ✨🏡 Smart, stylish, and practical finds that bring comfort and charm to your home. #HomeFinds #HomeEssentials #HomeDecor #MustHaveFinds #SmartHome HomeInspir",
-   "views": null,
-   "likes": 94906,
-   "comments": 1834,
-   "author": "urbanhaven",
-   "posted": "2026-10-27",
-   "age_days": 49,
-   "hashtag": "homefinds",
+   "likes": 581016,
+   "comments": 25675,
+   "author": "mik.zenon",
+   "posted": "2024-02-23",
+   "age_days": 1026,
+   "hashtag": "amazonfinds",
    "views_per_day": 0
   },
   {
@@ -445,29 +215,55 @@
    "views_per_day": 0
   },
   {
-   "url": "https://www.instagram.com/p/DfAoQqjtx-G/",
+   "url": "https://www.instagram.com/p/DfYHzIat7Nn/",
    "image": null,
-   "caption": "Wrapping gifts with a toddler on your hip? You need one hand for the paper, one for the tape, and one for the kid. This 2-in-1 kit frees up a hand. Cut and tape in one motion.\n#ParentingWin #MomHacks #BusyMom #ProblemSol",
+   "caption": "WHY DIDN’T I FIND THIS SOONER?! 😭👜\n\nComment “BAG” and I’ll send you the link! 💌\n\n#TikTokMadeMeBuyIt #BagTok #ViralFinds #FashionTok #CuteFinds\n\nYou know those little things you didn’t know you needed until you discover t",
    "views": null,
-   "likes": 896,
-   "comments": 1,
-   "author": "pase1946",
-   "posted": "2026-10-27",
-   "age_days": 49,
-   "hashtag": "problemsolved",
+   "likes": 11435,
+   "comments": 3321,
+   "author": "foldbag_",
+   "posted": "2026-11-05",
+   "age_days": 40,
+   "hashtag": "tiktokmademebuyit",
    "views_per_day": 0
   },
   {
-   "url": "https://www.instagram.com/p/DeyjuXFBgwQ/",
+   "url": "https://www.instagram.com/p/DeGygv6IdeH/",
    "image": null,
-   "caption": "Instagram Account Suspended?  Recover Kaise Kare | How To Recover | Problem Fix\n\n#instagram #suspended #problemsolved #CyberCopSanjay #tips",
+   "caption": "Replace your old mop with this modern magic broom. #cleaningtool #magicbroom #tiktokshop #useful #fypage",
    "views": null,
-   "likes": 10721,
-   "comments": 1495,
-   "author": "cybercopsanjay",
-   "posted": "2026-10-22",
-   "age_days": 54,
-   "hashtag": "problemsolved",
+   "likes": 266531,
+   "comments": 2098,
+   "author": "neatovra_home",
+   "posted": "2026-10-05",
+   "age_days": 71,
+   "hashtag": "tiktokmademebuyit",
+   "views_per_day": 0
+  },
+  {
+   "url": "https://www.instagram.com/p/C26Osf8rqJI/",
+   "image": null,
+   "caption": "COMMENT “Strip” & I’ll DM You the link!!\nNow on sale🔥\n\n#tiktokmademebuyit #neonstrip #neonstriplights #neonlights #neonlight #neondesign #led #ledlights #ledstriplights #neonsign #neonvibes #neonglow #stripled #ledlamp #",
+   "views": null,
+   "likes": 1639110,
+   "comments": 10090,
+   "author": "neonpanda.shop",
+   "posted": "2024-02-04",
+   "age_days": 1045,
+   "hashtag": "tiktokmademebuyit",
+   "views_per_day": 0
+  },
+  {
+   "url": "https://www.instagram.com/p/DeclsNrxG8d/",
+   "image": null,
+   "caption": "#drinksafety #nailstickers #girlssafety #nightoutessentials #tiktokmademebuyit\n\ndrink test stickers, drink spiking test, GHB test, test your drink, nail sticker drink tester, women’s safety, girls night out, night out es",
+   "views": null,
+   "likes": 60325,
+   "comments": 1418,
+   "author": "pinkyyprromisee",
+   "posted": "2026-10-13",
+   "age_days": 63,
+   "hashtag": "tiktokmademebuyit",
    "views_per_day": 0
   },
   {
@@ -526,6 +322,47 @@
  "ads": {
   "long_running": [
    {
+    "page": "Siena Sleep",
+    "domain": "sienasleep.com",
+    "link": "https://www.sienasleep.com/",
+    "title": "😴 Limited Time Offer: Starting at $199 😴",
+    "text": "The Siena Mattress introduces you to the most comfortable sleep at the dreamiest price. 😴\n\n💤 Mattresses Starting At $199\n💤 180 Night Trial\n💤 10 Year Warranty",
+    "cta": "Shop now",
+    "start": "2024-03-29",
+    "days": 991,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMU_VuTkCE8rv22kfkI-TEWNWYx2TLvGrkF5Q_MjUHljFE4nw8nV9VLtdnUDFnqqUauykEHXqmoAkFkaU6K0LE.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=Gk5yn7swSH4Q7kNvwGfonl8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEwMTU4MzMzMDg2NTc0MCwiYXNzZXRfYWdlX2RheXMiOjEwNTcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwwESA3K-AGXcifhXiOQlNPFTY6y3DsTTLkh3oLj08ILY7Y5GfjNV6WQKIChPB1tJzWYtGmZqq3obrABZ0B3xzPPyNlR80P7aOpxZXYBlNxa1omf5w9H9QoqXrQ&oh=00_AQX7o6zhFnVMHpsWLaLs_o9xqdkVahVLc2zzMMZ2r7K3Sw&oe=6B279A4B",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/433930440_951893863771786_2709817898245180462_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mE5FAbNnNkYQ7kNvwGCW6Vp&_nc_oc=AdoCOqGw_qXBahon_JLqQmYyKUYdYE5VS4y9EQ5yG3TT0K3KVF9Qz7oNW4Ay5kIrutc&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_ss=70389&oh=00_AQXV4UWU-b-boJQXU4CNpwQ96kmOQ-zrqlwmT9Ini2AReQ&oe=6B2798C0",
+    "library": "https://www.facebook.com/ads/library/?id=778449137585225",
+    "country": "US"
+   },
+   {
+    "page": "Cloudhead Collections",
+    "domain": "cloudheadcollections.com",
+    "link": "https://cloudheadcollections.com/products/gardenedge?utm_medium=%7B%7Badset.name%7D%7D&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Bad.name%7D%7D",
+    "title": "Make Taming Lawns Easy Again",
+    "text": "💥Tired of Your Trimmer Being too Weak to Cut Tough Weeds?\n🌳Transform Your Weeder to A Beast That Slices Through Anything!\nWas 30% OFF! NOW 50% OFF!! Spring Sale!\nGet it here 👉👉https://cloudheadcollections.com/products/gardenedge",
+    "cta": "Shop now",
+    "start": "2024-05-01",
+    "days": 958,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK"
+    ],
+    "video": "https://video-bos5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOg8GrVjj8V28-2pHHBZ-PepXqPFVyyFk52XklFbbrgMe7V14KKHxdGM7NtNh8jLc6jybWQSaoFMn1r6JSKMw.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-bos5-1.xx.fbcdn.net&_nc_ohc=OBB57VUiMbwQ7kNvwFmjCdQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLmFzaWNfaHExX3NkX3Byb2dyZXNzaXZlIiwieHB2X2Fzc2V0X2lkIjoyNTExMzc0NjQ1ODI0Njc4NCwiYXNzZXRfYWdlX2RheXMiOjM3NSwidmlfdXNlY2FzZV9pZCI6MTA2ODAsImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7s2GgUOat3IS76T7UKbl4qUO9D-IpLML4T-S8ekuJxixU129LeYB8EP02CM2qBuIBMNSMCVlLx-eb22p0MPWDMf-mjKMbg9M88htY-_6RDULszpIWk7fK1Ah_Y&oh=00_AQVgzi2qsMu_LWsFeFj07vCJsNM_XfGnh-yfEAGhpAh2Kg&oe=6B27A693",
+    "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/438239063_732968352057634_2947736922772674234_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=o3ftwwHQc2QQ7kNvwH3uCH4&_nc_oc=AdpxI1XElB9z_PUJlwHYOKJEzSIxkdWQczfUQ9GS6ddX7cK1yYB4KFW26ZPlZ14KGsA&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_ss=70389&oh=00_AQX0yGqLiod_zPzp9zYpJ-jo_SWpIia22_5T2G23ZbS0cA&oe=6B27AA37",
+    "library": "https://www.facebook.com/ads/library/?id=1370825993623358",
+    "country": "US"
+   },
+   {
     "page": "LifeInbox",
     "domain": "lifeinbox.co",
     "link": "https://lifeinbox.co/products/adventure-archive-box",
@@ -543,8 +380,162 @@
      "MESSENGER"
     ],
     "video": null,
-    "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/461864855_916301173725833_4368405230886949106_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rc6MlP1g9gcQ7kNvwFe_0o_&_nc_oc=AdqhuwZ1-KzbNGaZWl0AbFe9ShFzwlgH_mFpdXkkc_ZD6DL0EaUeq9OycqMgIqMWObI&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_ss=70389&oh=00_AQV2z7I_WKXNY0XCTNMdI4bl1u4ZG-3KQF4axXyeUklWLw&oe=6B27ACF3",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/461864855_916301173725833_4368405230886949106_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rc6MlP1g9gcQ7kNvwH9SWPh&_nc_oc=Adqa6GKQ3NtRyzNSUR71vHt6pDvZfNzIFFDCG5uCGLRlZWsf5iEUvsl8-jytRhyBogI&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_ss=70389&oh=00_AQULHDdIZrQKMNRAdx_UXz_02kjm0ERBJRQTSozjz-1FFw&oe=6B27ACF3",
     "library": "https://www.facebook.com/ads/library/?id=832607892418529",
+    "country": "AU"
+   },
+   {
+    "page": "Axzenia",
+    "domain": "axzenia.com",
+    "link": "https://axzenia.com/products/instant-posture-corrector",
+    "title": "Instant Posture Corrector | 40% Off",
+    "text": "Suffering from scoliosis and upper body pain? Our Instant Posture Corrector has you covered!\n\n✓ Snatches Waist\n✓ Fixes Posture\n✓ Alleviates back, neck and shoulder pain\n\nOrder yours today and save 40% or more at axzenia.com",
+    "cta": "Shop now",
+    "start": "2024-10-31",
+    "days": 775,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOdU7krHdWqSfHDG5lDragw1b4iUo-rNB4kgbz5BuYrWG8NeYSUo_vJH3U3k9q3mCSV1MKQZ8gftzMJhgkVfDih.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=pL5InjZxjE8Q7kNvwGHA-6k&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLmFzaWNfaHExX3NkX3Byb2dyZXNzaXZlIiwieHB2X2Fzc2V0X2lkIjoyODQ3MzEyODM4OTQ4MjQ3LCJhc3NldF9hZ2VfZGF5cyI6MjEzLCJ2aV91c2VjYXNlX2lkIjoxMDY4MCwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2cJiwIreDjFMafYOATO_BY1EziNLnqrvMrhy7seUxarFqm-wgyRSOV5tbbgq4Am_-xd92S9u6dviimJ-DslQeUd0rFVTZ3gSRs7J1i5nlyItK4jjiViiRWnrSA&oh=00_AQXpRtl4CqorAayTmLr8qN0KL9CbC6KnqMexit2JuAvKEQ&oe=6B27B572",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/438833094_1252320549074464_5250144443681642569_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JJbv6Snon1oQ7kNvwFXMGR4&_nc_oc=AdrizrVCLXQkHPBiJ3ywhspYQ0IytMDFJEeh_VG0CRh0yzZjOhUbjPeDDxvH91tuSh0&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_ss=70389&oh=00_AQWNUjOkoPhvBN_uyzNbRVT7dAWGlUtdT2jhDH8fF2VypA&oe=6B27AEF8",
+    "library": "https://www.facebook.com/ads/library/?id=2275498076149743",
+    "country": "AU"
+   },
+   {
+    "page": "Paw Lux Gems",
+    "domain": "pawluxgems.com",
+    "link": "https://pawluxgems.com/products/pet-photo-necklace",
+    "title": "50% OFF LIMITED TIME 🐶",
+    "text": "TODAY Only We Are Having A 50% OFF Sale On Our Custom Pet Photo Necklace!❤️✨",
+    "cta": "Shop now",
+    "start": "2024-11-12",
+    "days": 763,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPBj7LB38TE5O6yuidMglGcYJMby4LITLylKEc1VeLhkuEQwxgraw46p2Ysr66pfG5TR7emNF4mm3L5Q6J3h5Q.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=kjbMbN2F-FsQ7kNvwEScNY1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLmFzaWNfaHExX3NkX3Byb2dyZXNzaXZlIiwieHB2X2Fzc2V0X2lkIjoxNTQyMjY5NTU0MTczMDY1LCJhc3NldF9hZ2VfZGF5cyI6MjQ5LCJ2aV91c2VjYXNlX2lkIjoxMDY4MCwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6KkUEDslhbkG1WQbXA84-BWzywr0vFiroACj9KxhzYbemCZo_VOyESnOsGj_Ck46P6yGZ72mmtUWdmk8oMlpRyUZxD-s22_Km8GvQaasl3SsEie6szStc3K6vQ&oh=00_AQVccd9H7zNQsey3wRAimAaSdParwSF4U6YRNeqW6AQ8lg&oe=6B278BE6",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/466427365_864757692367764_4215106867191813473_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PJhft9gYD4cQ7kNvwFRJtdm&_nc_oc=AdoL0wa0lkkdoTPTfgN60HTVrfGqlBykMct9gtqd8e4QdnH8UFpqJlVrloZQMUfmrJc&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_ss=70389&oh=00_AQW85ALaFsLZbNLaxgnmhQeTZWc_4C7lPtXWjYP1NrKiTA&oe=6B2797FC",
+    "library": "https://www.facebook.com/ads/library/?id=555194367334992",
+    "country": "US"
+   },
+   {
+    "page": "Forge Wallet Accessoires",
+    "domain": "forge-wallet.com",
+    "link": "https://forge-wallet.com/products/forge-leather-wallet",
+    "title": "Now 50% Off with free shipping!",
+    "text": "The perfect wallet for you!\n\nOur new Forge Future Wallet is small, compact and has enough space for all your things!\n\nGet a 50% discount now:\n➡️ https://forge-wallet.com/products/forge-leather-wallet\n\nAdvantages of the Future Wallet:\n✅ Convenient in every pocket\n✅ Fast card access\n✅ Space for cards,",
+    "cta": "Shop now",
+    "start": "2024-12-28",
+    "days": 717,
+    "active": true,
+    "copies": 4,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQNgKt-H5Wxoe11HI21xlhR09JiqpS76OmxPkmNhDWcV6dYyKHqaZZRTyQycgO5yUEwfkTxYqbq1VaVmUszEAgNx.mp4?strext=1&_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=_E5qb2zXwnUQ7kNvwGB1WHG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI3NzkwNzc2NjY5NTA2MCwiYXNzZXRfYWdlX2RheXMiOjcyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Jbt-S1pMjnzwpxRyBSgNDw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzzB0aWIZmsrQufzFKPaWd-PMAEs2jv-ipYG22C2O2RRxYN4rHEVfQYk_fbUImlYfv8K3bs96MYZ6xgGlxEoLX9RFvreDhIn_n6mOQvoO_Vfq0iUgEP3J_JX2Go&oh=00_AQVlJNrL6VHDQuO55zAA0LxQSHNjxh-OQQyM0h3KOPCONA&oe=6B278D9A",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/471580578_1654226492115712_5955042678878611594_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4XLRpc90ppQQ7kNvwEg30rE&_nc_oc=AdpalXdmoB2pfxGDTkWYprHuhtDuCic69KuaOYwvPo6AxSeMZzzMd9i29Q53nc04JR4&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=Jbt-S1pMjnzwpxRyBSgNDw&_nc_ss=70389&oh=00_AQU00uiU0V52Npz8GHJEuqr45isofOgAqyWI_SRYPJS0IA&oe=6B27934C",
+    "library": "https://www.facebook.com/ads/library/?id=900841432230356",
+    "country": "GB"
+   },
+   {
+    "page": "Elise Morrow",
+    "domain": "corazongiftco.com",
+    "link": "https://corazongiftco.com/products/glitter-rose-bouquets?utm_source=%7B%7Bcampaign.name%7D%7D&utm_medium=%7B%7Badset.name%7D%7D&utm_campaign=%7B%7Bad.name%7D%7D",
+    "title": "Make her feel loved with a special gift❤️",
+    "text": "Picture her delight with this shimmering present ❤️\n\nSurprise your loved one with a unique, everlasting glitter rose bouquet 🌹\n\nOur rose inventory is depleting quickly, so act now to secure yours today!",
+    "cta": "Shop now",
+    "start": "2025-01-12",
+    "days": 702,
+    "active": true,
+    "copies": 3,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMWm-eZ2rr0qnzaYR8D8toGBOZOdktrJgR1MDLmpMm6I-0DYrpJYdqL7R7kFGsoxsx0BjPzJi1BgMNJEiSmMz8.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=xk5d1aYyGOkQ7kNvwGWE_f5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mzg5MzkzMDEyMDkzMjcwNiwiYXNzZXRfYWdlX2RheXMiOjkxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=YkMyjh9X09jM14nRVjw3Ig&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzobFZb8TXp4MMG3h4xyZSAqYORj6zHGMTDhcO0-6JPYFXiq175aVFn41T7y566tN_Uoz_nGRThpuUqrWI9KFw5U-WrtBgSZmfBlgwelDlJFfSmRul4yffT7uDo&oh=00_AQWqHwQuNcUeXyiVBm3q4IDlUWUBpOA4Js-aIUjwrR8GXw&oe=6B27934E",
+    "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/473382877_3587475081388598_56197792781460158_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sILDJjLZfP0Q7kNvwEit__C&_nc_oc=AdpFPq1ZA3ZvENclWjzWgZnWtprGFrq0UJcYhAcoE1nHBspOXOGzXnfkH5MrxO-bE_E&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=YkMyjh9X09jM14nRVjw3Ig&_nc_ss=70389&oh=00_AQVBPNwxwr7wYPVsL_x2PTqvc02cSId5KOOLLw4fS2COZg&oe=6B2797C1",
+    "library": "https://www.facebook.com/ads/library/?id=508486061691321",
+    "country": "AU"
+   },
+   {
+    "page": "Juliet Stallwood Biscuits",
+    "domain": "julietstallwoodcakesandbiscuits.co.uk",
+    "link": "https://julietstallwoodcakesandbiscuits.co.uk/collections/deluxe-biscuit-boxes",
+    "title": "Delicious Handmade Biscuits 💖",
+    "text": "Our delicious handmade biscuits just got bigger and better! 😍🍪\n\nBeautifully wrapped and sent straight to their door – with a FREE personalized gift note included! 🎁\n\n🚚 FREE SHIPPING with orders over £45. \n✉ 10% OFF when you sign up to our newsletter",
+    "cta": "Shop now",
+    "start": "2025-03-12",
+    "days": 643,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQOIu-Ssje2gmiGrBiiGBBHNlaBf7LEUMBxuSbZykeA7AsIdSjZM8Of_bR7GsC7DLisBntd8RuVvPyEMrVV1bu8A.mp4?strext=1&_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=Z4MMW8ZUgdQQ7kNvwFh3u-n&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6Mzg4NDY3MDM3ODQ0MjkyMCwiYXNzZXRfYWdlX2RheXMiOjY0MywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4SLM-ompCznifoQuzUwlXCvC6iFtbV7lo-NG8Sf2aNTtKLPjvUfVjUEIayN780d9uh0WpuXTgLqw2VIACNpLjHTSrzUdS-oTQFVKjw8pKhLfXC7QH2JYYYQxxk&oh=00_AQWfASXfA2OmJK44dTJmNnRdwVVKA6Dzcsyk5i-Jg1BMlQ&oe=6B27BA09",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/482029552_1149363216987664_9025388968921672845_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wA7RXB8uBX0Q7kNvwGX2BLz&_nc_oc=AdrHEnNlEWa1UEaX6tP7gs8F35u3VAri8gVzkJI4pJey1X2Kw3oz9dzNGHlB2S3q2wU&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_ss=70389&oh=00_AQV36ClRnDCq69l9EagODWX5cZiJ7IIi0fu7ZhbJfsEUYQ&oe=6B27BCD4",
+    "library": "https://www.facebook.com/ads/library/?id=925311766180525",
+    "country": "GB"
+   },
+   {
+    "page": "Baby Knits",
+    "domain": "baby-knits.com",
+    "link": "https://baby-knits.com/",
+    "title": "Personalized Knitted Basket! 🎁",
+    "text": "🎁 The perfect baby shower gift? Found.\n\nThere’s something truly special about a gift made just for them. These handwoven personalized baskets are not just storage—they’re a keepsake new moms will cherish forever.\n\n💖 Customized with baby’s name & favorite colors\n🧺 Perfect for diapers, toys & nursery ",
+    "cta": "Shop now",
+    "start": "2025-03-13",
+    "days": 642,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOlmCrOS65bWakGjTflHncc7iowLvgjje9OqIqjUi13A2Up2Yx23-E_bLXXMp_JSkzZo7WWOtLKDXT8sHcTejAv.mp4?strext=1&_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=WxvsbaVci0kQ7kNvwH1iErj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE3MzM0NDE2NzUzMTg5NiwiYXNzZXRfYWdlX2RheXMiOjY0MiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4ECx9SCOxrVzLdA9X3tOxGzNbVPNCVxqGxfKLwT3NDGyVHuVvxl9kTMHC3dPK7lwQW5NrAy8gpVSY8mBiSJqBAL5tpCoeTbE5ZYGcX7Zqgdfzo6abAdpsMXglg&oh=00_AQXE7EkyTAJgBPUy2atYUuWbZ22oexzIioFAWUCCasnaJA&oe=6B27B818",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/483507769_1055831739717994_2340168480641589117_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CMA3AlnQVSAQ7kNvwEYAkZN&_nc_oc=AdqdhkWiJhfstOBjc1jAt_MLpJwbJGHst-Eymg_GzwfZ8i19RXZgmI5LtQo3rYLR3OU&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_ss=70389&oh=00_AQXkWEUzeo7eUSLIVLRJqGyU4SgpO1PR2ZzpMen2GG_mMA&oe=6B27B7B8",
+    "library": "https://www.facebook.com/ads/library/?id=530275116344451",
+    "country": "GB"
+   },
+   {
+    "page": "Baby Knits",
+    "domain": "baby-knits.com",
+    "link": "https://baby-knits.com/",
+    "title": "Personalized Knitted Basket! 🎁",
+    "text": "👶 Looking for the perfect gift for a newborn or baby shower?\n\nOur personalized knitted baskets are handmade with love and customized with your baby’s name — creating a keepsake that’s just as beautiful as it is practical.\n\nFrom diapers to books and toys, it’s the nursery essential parents and grandp",
+    "cta": "Shop now",
+    "start": "2025-04-15",
+    "days": 609,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNATtAK5NQpnzN-NUqp9RtP4pYq4mBAzyhP-NvL5Ar3GcLR5M3gIcjwEc3SMneXzRGb7WRIkZSsEiJImhdMLZHM.mp4?strext=1&_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=N_Qkug4hu6IQ7kNvwEJKFwd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTAxNzExMDg2NjUzODA2NywiYXNzZXRfYWdlX2RheXMiOjYxMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1RGFxegABTcfjdYDRZ_FuxWnqQLDNmxfvhyXnYfezhpeudNk0YhU4tZu2R5dm7WihWYl_X4a_onGrW1GEGIBp1CBUnDM71zddfGJMshGV3aayVj06egvHyThjs&oh=00_AQXqqe_DFpvlFzDFcelhcaFIDPpMGz6GB6H8YYWx19qnkw&oe=6B279483",
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/491455520_984896210494706_3616251421608457512_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jmovOBIsI14Q7kNvwEHLqgw&_nc_oc=AdrXkbdQf3o12mwl0PBzxOcQoHyqmad4Vr2BXIbcRUseko2riDhpdbksqY_YyYcrvck&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_ss=70389&oh=00_AQV4mEGqWRSwswxQ6UzEKhS7inyj98frOrbYcQa0cat0ag&oe=6B27AF43",
+    "library": "https://www.facebook.com/ads/library/?id=1019339333484731",
     "country": "GB"
    },
    {
@@ -565,10 +556,10 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOeCWybeBzHmJDcKcmsn8hWd47tn-iRDPUpu57kO5m_lggpVoYSX3zpS1sEhW1inUR0_8VHML234Wlc_wPMToSq.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=zwubtR-NatsQ7kNvwHCxot-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTg3NDE4NTgzMTUyMTM2LCJhc3NldF9hZ2VfZGF5cyI6NzkyLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5uibzUGEKasbDEfwDAsaPqz0Pn63B_g3QEpy__KzFdm27saEXM2y1W2IhnWi55JfRt38uBS10cMug9HYayKQrmBckGlXOV2_Z-Kj5KGFxT0PhPcr_2LonOMJCs&oh=00_AQWmmaZcIioJ47EfMTCWtTfiBGd3DbTAI2aNRhhpyDQmtg&oe=6B278494",
-    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/494197946_1805944406636830_8365288770793806425_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EiinKJHa5NUQ7kNvwH0zDX1&_nc_oc=AdpNm342DMxN1P8XSc71AGaEHChSZpiGLqPQpYtiZKM6QQOEH3otCpuGkRBOd-5SKtQ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_ss=70389&oh=00_AQXFUvHsscCN-o6ufuXAFumflXmpYfd0xKMW0mobU6z00g&oe=6B279CE5",
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOeCWybeBzHmJDcKcmsn8hWd47tn-iRDPUpu57kO5m_lggpVoYSX3zpS1sEhW1inUR0_8VHML234Wlc_wPMToSq.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=zwubtR-NatsQ7kNvwH8nmap&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTg3NDE4NTgzMTUyMTM2LCJhc3NldF9hZ2VfZGF5cyI6NzkyLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyfV1zXKJ8I_N26UqodUCQaBT9g4IJFtMRDd3LKXnyEGcuCazR7WPl_rRps3r1bPR_ah3RdtDy9JeulqEBCmTM09OLIfNRPiclHJj5kUp48V0JMojmxFYnWcZbA&oh=00_AQW52EwEtLbwwYLTXMFtJ4ZqhyJqdv9vjWPpXiDUoaMTdA&oe=6B27BCD4",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/494197946_1805944406636830_8365288770793806425_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EiinKJHa5NUQ7kNvwFdQ8kT&_nc_oc=AdpqoDa21A_tE0nrAGK4hwHkP1ecK0UAX1SvrltejLYqXyg4HCIfeOc46zJHqnX0QqI&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_ss=70389&oh=00_AQVvXBM4Sy72ZFFzCrYVLKTSgjbLbcuUYPoy6fGJyROyww&oe=6B279CE5",
     "library": "https://www.facebook.com/ads/library/?id=1196238181561750",
-    "country": "GB"
+    "country": "AU"
    },
    {
     "page": "Baby Knits",
@@ -580,6 +571,29 @@
     "start": "2025-06-01",
     "days": 562,
     "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQM4d7xy09EiWrnasfGqO-iZ3MrRv-Ghw6KcRuSWwGjk3NFc5MhZTKn9iWLMDaWGvOpTopK6F6zZqoVWUMUH-njl.mp4?strext=1&_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=Ht-fIG-haKsQ7kNvwFWSbxh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI1MjA3NjQxMjkzNzY5NywiYXNzZXRfYWdlX2RheXMiOjU2MiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3jR3b3mcf854rnLt8ATXm_TTzd1WsqMCi7t651fIYvfwMoupBColmpXMZ1C-hckg7_MBnryRJ5k3RHuINmkzEjJVhKUTDqdq7hBbZoxx0AXrKETmyHgtjxP9CI&oh=00_AQUpepCWZLar5kcekkXzbbAX-pgT43NbildmQJ1_qM1z4w&oe=6B27AE9F",
+    "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/503440154_1704260513540827_7414278652893531348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6m79ur_jXpEQ7kNvwHVQcbs&_nc_oc=AdpcFr-wpdisN4hppItecT2xrfcSoVyxoFZZ5EHsv1i-271V-SHa77gB1C2yd4jK38A&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_ss=70389&oh=00_AQWEZqf2uNlmhqfQH4GB09CYuny_3YMNPyNFx-U4DLOaEA&oe=6B27A757",
+    "library": "https://www.facebook.com/ads/library/?id=1765490484353391",
+    "country": "AU"
+   },
+   {
+    "page": "MAGiC jOHN",
+    "domain": "magicjohn.com",
+    "link": "https://magicjohn.com/products/magic-john-upgraded-screen-protector-automatic-dust-free-without-bubbles",
+    "title": "Free shipping over $30!",
+    "text": "Gen 3 Upgrade Screen Protector: MagicJohn’s Tougher, Greener, Easier Install! 🛡️ #BetterThanGen2 #magicjohnofficial",
+    "cta": "Shop now",
+    "start": "2025-06-16",
+    "days": 547,
+    "active": true,
     "copies": 2,
     "platforms": [
      "FACEBOOK",
@@ -588,10 +602,147 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQM4d7xy09EiWrnasfGqO-iZ3MrRv-Ghw6KcRuSWwGjk3NFc5MhZTKn9iWLMDaWGvOpTopK6F6zZqoVWUMUH-njl.mp4?strext=1&_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=Ht-fIG-haKsQ7kNvwH68Ucq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI1MjA3NjQxMjkzNzY5NywiYXNzZXRfYWdlX2RheXMiOjU2MiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5kRyoaJIZiNgjlSi44Ba-4iNbTEVis6RScy2hxuHdyAUlL1AfRo1PloyV6wAF1Fxc4aKOkUFizcNWPsyEpgpjX1nkffR6NwmLvTHZPmt60jve-_b2z-6N5VOYg&oh=00_AQVv0IrC8uDdZE4ZhIwQg71IpYaFCmSfLCNQGiQEHGc6Vg&oe=6B27AE9F",
-    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/503440154_1704260513540827_7414278652893531348_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6m79ur_jXpEQ7kNvwF0rA1P&_nc_oc=AdqnItbGSQA-9pJh3JZo5jyCD6dk4R_wLp2Y9KkCBu-cOL3Ib6PdZClnnYW75nukmGA&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQW9nTQYS8ZTcU4TE3rvavZuUO2RnjbmSgyGyPVlxsRgiA&oe=6B27A757",
-    "library": "https://www.facebook.com/ads/library/?id=1765490484353391",
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOukPks61_NNXzw9PYqzoMBx1gvFjc-p4glFLw0qVtqSesTbgP0zX6ZN6r94QPzGXiHwS_tBMAQKbdcNrj0wUBx.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=l84JR43XbmAQ7kNvwFnmPjw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NzQ2NTk0NDM0NjkyNzIyLCJhc3NldF9hZ2VfZGF5cyI6NTU0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyPNmseY0HVW216lwfQesNMatz-MwFk5SsfEy8jvXOTWPwHfk8LP9WG1p90Z42bCQz1M8KZDVRZsaimutew4twRqUmuF4eqN8x6sPc0EcKuJqXFTCwWNUi9YuZY&oh=00_AQVRSKUNUK-6bj1bsNrA4UDHXrHSH0gJbNrVJzXzxMcrQA&oe=6B278C75",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/506483125_700514369498936_5965356258185461820_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8pKqwKTMNRAQ7kNvwGdYPDL&_nc_oc=Adq7VxEqwjCUHiDUPmtQwO6V0qpvwDrZAS0NAFUmfz2AS5oxbewd_WgFgofuyNOhXNM&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_ss=70389&oh=00_AQVo-6ydJF_kMsw4aHROMQrpT4IJXLPk0EPDh85Ke5YoCg&oe=6B27ABE9",
+    "library": "https://www.facebook.com/ads/library/?id=1078002391202897",
     "country": "GB"
+   },
+   {
+    "page": "Darkacademiasus",
+    "domain": "darkacademias.com",
+    "link": "https://www.darkacademias.com/product-top-app?id=099abb5e-d3ec-4d9a-a51c-802c33a0ae62",
+    "title": "📅 Hurry! Limited stock available.",
+    "text": "UFC fitness sets now up to 50% off! 🥊🔥 Power through every workout in style and comfort. Limited time only!",
+    "cta": "Shop now",
+    "start": "2025-07-18",
+    "days": 515,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNao7eJnMxcUtnB58jakPxTn8rwK_m3UQtn6gVoOoOZeB8vIuYz5cYnR0q35OfOrOZzYcHPU02DXZsJbJSn-lIB8boqjePDBTRUFrA-Ew.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=M-T2cQV_hYIQ7kNvwHhe5_1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTIyMDg2MTA4NjcyNTY0NywiYXNzZXRfYWdlX2RheXMiOjUxNiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=d7JFhznRezgpvt8eWZhFtg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-rZiFv_qBjJnV7C9IpqGa1lkLdgBUsXz65BbOOor10bDTYh7vE7aHzpxjwD92uR-rWftkd1viaH1iLzzHEY1cHq-D0v1NuKVmpuq8RZAdwGQDPT1wawcJ0eGMQ&oh=00_AQVFhXO3X4wQMhSC88DCAly57USWUs_URtq9WuWt_8RyJw&oe=6B27BB43",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/520023348_4148179348769028_5640370734536340788_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JK7lZjCacJYQ7kNvwGT9YuA&_nc_oc=Adpj8psAajqEV4jUCqX4_73hV4KyJ3tV0HGpStnJjIHfG0kcexpXJgM1Ys902F3C-JE&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=d7JFhznRezgpvt8eWZhFtg&_nc_ss=70389&oh=00_AQVZBQuS2hQ22CEmSNfFQJtfvaIwbXbIhs8-M6O1nTfvKg&oe=6B279B43",
+    "library": "https://www.facebook.com/ads/library/?id=946626820922775",
+    "country": "US"
+   },
+   {
+    "page": "Mason Genie",
+    "domain": "masongenie.com",
+    "link": "https://masongenie.com/pages/mason-genie",
+    "title": "#1 Mason Jar Hack 😮👉",
+    "text": "Here’s the quickest, easiest way to keep your food fresher for longer! 👀",
+    "cta": "Shop now",
+    "start": "2025-07-24",
+    "days": 509,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-bos5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNZBBLZowaIm7w26Wr_i8HQN4Q7BN2cY1MHfJS7PKLR7o4-0Uz0eBIaDLBc2U8KWVH9t0wYZnlPhIUbHaI_bcPOBJcoJpsOE75umP8g_w.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-bos5-1.xx.fbcdn.net&_nc_ohc=Yrl5f74YLsMQ7kNvwE5DMsg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NzQzODU3Njg4MzYxMDE5LCJhc3NldF9hZ2VfZGF5cyI6NTA5LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3N3PLb-dcSTkr62n1VnGWo7zhdBvp6xtUT6D60_6AN1pvXu1VSplGdMSjZy8Qjv3TkNeb-hZqJrZbvI7u8axPXw70mXPZpbkTj7CFD41CBpWbQC6f9hVwkcqCY&oh=00_AQUfqmHlznC9nXOsodEjemMwcWxVgJrvoybhk2KrXNQ6AQ&oe=6B27A893",
+    "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/523098915_756741313401142_6496162770339060443_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=R-aBj57ls9YQ7kNvwE_kEUg&_nc_oc=AdpS0_oo4tH4I4CSfgzWfjF3qUj-yY3GCBXNMK3ZccdXaPFHu9vMKO07T1HeU_Ff9is&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_ss=70389&oh=00_AQUiW7Xn8gDKh5zui5wgwH7gsS3YeQ5zUKP5mLX66c-MDA&oe=6B279B93",
+    "library": "https://www.facebook.com/ads/library/?id=643374211458167",
+    "country": "US"
+   },
+   {
+    "page": "Creative.Lighting",
+    "domain": "creative.lighting",
+    "link": "https://creative.lighting/products/solar-powered-garden-spotlight",
+    "title": null,
+    "text": "",
+    "cta": "Shop now",
+    "start": "2025-08-14",
+    "days": 488,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": null,
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/531852217_1094922196079168_2855612238633628471_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Kyltn9EJZtQQ7kNvwGTU4cW&_nc_oc=Adqgm32ZSsj96JA4rgZZruXGTT2wdBDD5u2xQYUiarcaYhjjHb7MqvXTckW5ZrzoigM&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=d7JFhznRezgpvt8eWZhFtg&_nc_ss=70389&oh=00_AQU8vcNyxZCkmZigCgDe7R-Oyxv1S1AiJYcMGv-QXzxAMQ&oe=6B279226",
+    "library": "https://www.facebook.com/ads/library/?id=1167228835196848",
+    "country": "US"
+   },
+   {
+    "page": "CARMOUNT",
+    "domain": "carmount.uk",
+    "link": "http://carmount.uk/clutch-x",
+    "title": "BUY 2 GET 1 FREE",
+    "text": "CARMOUNT x Clutch-X. Our MOST UNIVERSAL Mount Ever. 👉 https://carmount.uk/clutch-x",
+    "cta": "Shop now",
+    "start": "2025-08-16",
+    "days": 486,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQMd5-D6GB7hg7Y9VYOM-7XKdo1W1FJzN0aSnsIAuzMJ3fzvlbWuB8jeR8-1q_V_Oktno1kuhzS0hxp5kq2dRctX.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=0oMlU-_rlusQ7kNvwH_F4rE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI3MDgyODg2Nzc0OTU3MCwiYXNzZXRfYWdlX2RheXMiOjUzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-iSZzSk-l0mAp8ADcUFgGAAHfk1qWo9sJ9GsxydGkFh9n0liw5TpEVilACeos4SZJqgwB4r0QabgblH6SnHKH9_9ePCsiNANQwOPu0YqoqVWr2NtS6ZsBxuIUA&oh=00_AQUSq8SDlKTY7P1kUq3JjHdruUpvZ_B1kA9yxQY6-7GXZw&oe=6B27B0DC",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/514510029_1430012451339172_3454079450891713362_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=350V1wOcojYQ7kNvwHruLvx&_nc_oc=AdrYh_vwMxY8rp2kJYeq0YOph-fPfsgcw8IhGaG563vp1Mb6xqwDP8ovY0ZNzsv2UVg&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=vvpedgt5FWKRicimHZ8jBQ&_nc_ss=70389&oh=00_AQVfkoptkOsfXtMojl4DGBP1aKBef0lSydqzIFrA5hK0rQ&oe=6B2799F6",
+    "library": "https://www.facebook.com/ads/library/?id=2073011120164276",
+    "country": "GB"
+   },
+   {
+    "page": "Beautiful Earth Boutique",
+    "domain": "beautifulearthboutique.com",
+    "link": "https://beautifulearthboutique.com/products/bundle-any-5-pieces-70-off",
+    "title": "Shop Waterproof Jewelry 💦",
+    "text": "The Waterproof Jewelry Bundle that sold out 5 times! 💦\n\nShop here →\nbeautifulearthboutique.com/products/bundle-any-5-pieces-70-off",
+    "cta": "Shop now",
+    "start": "2025-08-30",
+    "days": 472,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOneGhSzOQd9yAB1R-ogpjVtit54B_ifQYriPY15h-9RwtaGwIDpz07dpwHeh__I9wTDa_H8N3fV-VwBZhRsoE0HZZVa5_f4QI0leQF4Q.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=cgR71bVeRywQ7kNvwF1v-wO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY1MjAzMTM2NTQ2MzQ4OSwiYXNzZXRfYWdlX2RheXMiOjU1MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=ig9E_E8rP_WZoaMLhBtlmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9Igiv7pMtn00yzQ7fvxiNCA_-SxDttV_xYYiZ3bxZb88ICt6nRL9FQS6PfGym9HAbcy8M6x-QzaAPjMkF-7mmUymQ8UZxsy7wlonHvsgwwIA-anNkhjTsXLdls&oh=00_AQXa7eGwjDhskhSGMUgvFUS8-ysGUbM__RuAEJ6qkEJ5VA&oe=6B27B4AB",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/539755750_646382688511978_3292792231659954784_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=RMKEBW0XzUMQ7kNvwHGTUdZ&_nc_oc=AdrpKHMOfKHjpxqYck2qZDcCkGQ97tKQQPFe9YdJLpoII462Oz-Zj84oFj9KkrpbX9g&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=ig9E_E8rP_WZoaMLhBtlmA&_nc_ss=70389&oh=00_AQXrPXO-AhNIJlsvwUcWHAw77pJkgUa378jAKjeEKJK16g&oe=6B27B50C",
+    "library": "https://www.facebook.com/ads/library/?id=1091089256335399",
+    "country": "US"
+   },
+   {
+    "page": "Viole Grace",
+    "domain": "violegrace.com",
+    "link": "https://violegrace.com/products/the-eternal-cross-pendant-necklace",
+    "title": "Up to 60% Off Sitewide!✨",
+    "text": "Elevate your faith & style with The Eternal Cross Pendant Necklace. This elegant, waterproof necklace adds a touch of symbolic beauty and subtle sparkle to any outfit, handmade for everyday wear you can cherish.\n\n💎 Hypoallergenic, nickel‑free & lead‑free—safe for sensitive skin\n✨ Waterproof & tarnis",
+    "cta": "Shop now",
+    "start": "2025-09-12",
+    "days": 459,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNMMXjUAKWfoGtMdqTVFKu9lt7hxoKj_NXQpXlDzy5QgkVCP4D4jN6PPuLk03jlWS3ZC07iLjeJmRCmjarb2nT_nROWMpVW1H4tnvpccw.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=EHe9sROekqYQ7kNvwEMAmyl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA3NzM5MDc1NzcxMDcxOCwiYXNzZXRfYWdlX2RheXMiOjQ1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIwMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=vmyjYOQLY64uJQQfYKdJCg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3qEh1gPjVyNYKawKEHIcn_CajEQhMt0E7Zw0y2x_CuBXhsWihjkxgVtwnETz_IQmsyq9X0dD-TC3njrPT5p-vdmC47PTgkrglA285P6-o3B3r-OZIdrVvnvVjM&oh=00_AQVvyY2ODxs5RTNXUXD02_xOQvj9oPWBQqx0QiEh41_xNQ&oe=6B27B543",
+    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/546404516_1546300636534912_6406641034118017300_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9sIfKd7ehLYQ7kNvwEk-bCa&_nc_oc=AdqszCf3A95uvmx5A3Qt0OX-db7LwDeu1N4v8x_8IuxaqjmBcvR6Tx-GgLu7-bqhhtg&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=vmyjYOQLY64uJQQfYKdJCg&_nc_ss=70389&oh=00_AQW53B_GuRcKy-RRf270j80YD0WjfvU_x01aeOr9YORdxQ&oe=6B2793EA",
+    "library": "https://www.facebook.com/ads/library/?id=1427734055003585",
+    "country": "US"
    },
    {
     "page": "Orélina Jewelry",
@@ -611,10 +762,33 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOyGCQliD_G1tvOuIc43mM7t5P7PU2KrDTfKX8swD28t7ENpc2O85rD9AVJ8hcyYuqMyfe3lYTgJRO7ExiLcDuYeL85MJohwrgrbFqZRg.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=pJgogUF2qOAQ7kNvwFbP2cF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjQyMzY1NzUzNjYwMDg4MTksImFzc2V0X2FnZV9kYXlzIjo1MDUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5sHX6bSdH3o6QVNAVRmTlTKFgy17__854TlYDB118ZYGEMrhnw1MAmnATUJLxQKIgYkRo7YXzqjiWDwnYIMjjnf0e4vHbRqtlDfyh2XFHuDVPAzfCEpEMscimc&oh=00_AQUMKWvkG2kvORSWGz6WsKqPmpGXfzIZQI3qudbt0Wrjgw&oe=6B27AD1A",
-    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/524308161_1027163829264105_1185377491840211361_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9DL97fnP5ysQ7kNvwGMqkwg&_nc_oc=AdrdwwVqFP9-nKOhmueR7JVCAsQkJRAYhjD2nitgk301ejxBBAzCXEWZjHcuyx_MiLU&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQXYgEI39ezw56KIs9R9GMn-_M2HjjYY_7WTAoI6HllNsw&oe=6B27B1BA",
+    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOyGCQliD_G1tvOuIc43mM7t5P7PU2KrDTfKX8swD28t7ENpc2O85rD9AVJ8hcyYuqMyfe3lYTgJRO7ExiLcDuYeL85MJohwrgrbFqZRg.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=pJgogUF2qOAQ7kNvwEdNiqx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjQyMzY1NzUzNjYwMDg4MTksImFzc2V0X2FnZV9kYXlzIjo1MDUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0xzxQU1JcmlYkkzsxF5eXtRTntMG-WapHuLW6HswFlGoxMm-EWLrr6OQRYx0wDrTmSGCOczBkFNT_ieKt9s30ExvKZCusf-bYcQwku94EcPr1qRYGbNJT2rx-c&oh=00_AQUNaTjnaTxlCQ5-VUOOY0TpGyQafBiEnqwPajylXTieUg&oe=6B27AD1A",
+    "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/524308161_1027163829264105_1185377491840211361_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9DL97fnP5ysQ7kNvwGDKkPP&_nc_oc=AdpjW8mU-fq8XHTE_s2RVQa1KKG_YKjrCNlBO7YEWglpvh-SLUQ4mefbQHc3pkZaFLA&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_ss=70389&oh=00_AQXx16v9JGOl1bUmN3n5pvoMBn8FZulGbr-tOtC-0b6jFA&oe=6B27B1BA",
     "library": "https://www.facebook.com/ads/library/?id=1341159554313567",
-    "country": "GB"
+    "country": "AU"
+   },
+   {
+    "page": "OrthoFlexx",
+    "domain": "orthoflexx.com",
+    "link": "https://orthoflexx.com/orthotics",
+    "title": null,
+    "text": "",
+    "cta": "Shop now",
+    "start": "2025-10-02",
+    "days": 439,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": null,
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/556916454_1886655961880810_8645597072092812040_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kS1zPulxmC4Q7kNvwHXldlR&_nc_oc=AdoHJXGqwdPLrlYA8Uc02CZ4YWyVEib_bzkXETdj_CH-YDLu8L65uoPVKhEyLUrP_aQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=rhncGIt2IFP_uF-aT86Cwg&_nc_ss=70389&oh=00_AQVGhV_35FvrgE_9y9ilAnBHGC1K2NllhsXiOV0sKPjkbQ&oe=6B279FED",
+    "library": "https://www.facebook.com/ads/library/?id=700755075654412",
+    "country": "AU"
    },
    {
     "page": "Worthy Always",
@@ -634,10 +808,122 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPrtkG9Jj88NuipK4sSCTD-xnyDo0XuuVXTAqfW5L7cON0BNSan8IjuBLy8BPqotqqSWK15LN5yN3HBnXiesQGHmP-hA0DABDofDWruFw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=bCIGlwhV1RgQ7kNvwE8RjY8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTM1ODg3NjU5MjI2NDg4MiwiYXNzZXRfYWdlX2RheXMiOjQzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_Wyyj4zyrkhGO6eImrR211PxF25E9nilPN8_OSb0pXvMPMCNph3h0VYP76bwFsdqC7MX20zf1RyRW4S5JRozKIn7uIb-6zjZycnAC_J-y03PRRQwimpkV3q8lc&oh=00_AQW43b3f44X2n5Q_rtXNxGa4MP--VkbV6r5G2D7__6V-4g&oe=6B27A677",
-    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/558216188_25863476343252477_721177936727508838_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SBDUpoGhzXMQ7kNvwFkmbZ9&_nc_oc=AdpnxRNbwCxHBQqD9Pv5T5BJH0F-6pEn7bVgI2GcaHZQGJyGCuBxAz3t9le0dTYpkq8&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_ss=70389&oh=00_AQUBrECPYBZuOV1OV9Jv60RWY-pqsk5SDvtmdutBfAAu8A&oe=6B27B8D8",
+    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPrtkG9Jj88NuipK4sSCTD-xnyDo0XuuVXTAqfW5L7cON0BNSan8IjuBLy8BPqotqqSWK15LN5yN3HBnXiesQGHmP-hA0DABDofDWruFw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=bCIGlwhV1RgQ7kNvwHtnTbD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTM1ODg3NjU5MjI2NDg4MiwiYXNzZXRfYWdlX2RheXMiOjQzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4dnt29-LnuRNmrFQSovuJHPFW_do-PPqvcCqUcMlRzWJk1k8z7ujQBjnG1yWgdLvLRB1FJeuP55dj0ie67LZsDj4Ox_RV4NXYGfXKnt2Pn-C02v4XQfp8e1xZA&oh=00_AQVXwuQ4Eu5Sn0Ui324LUhFeIiWnBaBStrN_GDq16yb5UA&oe=6B27A677",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/558216188_25863476343252477_721177936727508838_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SBDUpoGhzXMQ7kNvwHDGurQ&_nc_oc=AdrtcGGY2IXa7UPWgGDB1b1nXLlIZaSQ5Ofadd555qB1wrde2buMj-fGg7ghnTF_xFs&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_ss=70389&oh=00_AQXaX3i_b3IGAYjPU__3v7g-68iDlQwyYiWVPSsLFPSQww&oe=6B27B8D8",
     "library": "https://www.facebook.com/ads/library/?id=833977852400418",
+    "country": "AU"
+   },
+   {
+    "page": "Pro Playgrounds",
+    "domain": "proplaygrounds.com",
+    "link": "https://proplaygrounds.com/lp/playground-equipment-and-installations/",
+    "title": "Pro Playgrounds",
+    "text": "Pro Playgrounds offers turnkey solutions for all your playground and recreational needs, delivering affordable USA made equipment that is IPEMA certified and meets all ASTM safety standards. Our Playground Experts work with you to design a compliant, fun, and safe play area for your community, guara",
+    "cta": "Contact us",
+    "start": "2025-10-21",
+    "days": 420,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM"
+    ],
+    "video": null,
+    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/568722567_1624457915605063_9043913992903258291_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jCDbbSoh0J0Q7kNvwGXDclS&_nc_oc=AdqgGsBIFIyO1UKU9Xr2Jk1aZKfxzMq40xvbT98zZo_PYQq6WGUXXHo7HFzOzFes8cI&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=JVoCRmpSdnNplS-X1N552A&_nc_ss=70389&oh=00_AQWb4wzs9kHMtbQUD8ZrPigJQdWbpS988Qkgo7Lj0coSZQ&oe=6B27B0BD",
+    "library": "https://www.facebook.com/ads/library/?id=24935128726177904",
+    "country": "US"
+   },
+   {
+    "page": "Misty and Molly",
+    "domain": "mistyandmolly.com",
+    "link": "https://mistyandmolly.com/products/tulip-harmony-bracelet",
+    "title": null,
+    "text": "",
+    "cta": "Shop now",
+    "start": "2025-10-21",
+    "days": 420,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": null,
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/565711063_1153154156919934_313082770143329607_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=O_FTUSfiBdYQ7kNvwGdCZ8L&_nc_oc=AdqmWQ_JUG2kg4OqKm3-4-K8IYzjrUlJAZ5hfsJJgB98QdAd3WjqA_oW_SceKgIGLtU&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_ss=70389&oh=00_AQVLBuY6ChTwSFFYIuDGwZvApUhs9Lne_SMB9vq02rybQA&oe=6B278AB5",
+    "library": "https://www.facebook.com/ads/library/?id=1128547482758361",
     "country": "GB"
+   },
+   {
+    "page": "Pinauto Shop",
+    "domain": "pinauto-store.com",
+    "link": "https://pinauto-store.com/products/steering-wheel-protector-pinauto",
+    "title": "✨ Anti-slip",
+    "text": "🔥 Tired of burning hot or freezing cold steering wheels? Protect your hands in style!\n\n✅ Anti-slip, comfy material\n✅ Shields your wheel from wear and scratches\n✅ Universal fit for 99% of cars\n\n🎁 Free shipping + multiple color options!\n\n👉 https://pinauto-store.com/products/steering-wheel-protector-pi",
+    "cta": "Learn more",
+    "start": "2025-10-25",
+    "days": 416,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNnPZTA9gXEA7uvVnZ0YwJQR1ZYYT2znW51R4h4wTr2Wq_zfXiF9xlxTYDrvu9dO0P1YdOf91MlabuSX9o9H-e4.mp4?strext=1&_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=Mvb6U-K74Q0Q7kNvwEo8y4D&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTkyNDQ5MjQ1MTQxODU4OCwiYXNzZXRfYWdlX2RheXMiOjYwNiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=YkMyjh9X09jM14nRVjw3Ig&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0umAsqyVm7QBUXBCgA2WM0jHL7kNuC3jYpraxhFnhAz00PFfRPw71keWie2rEvobwRfzE9vcsKHaNSu4q7i5bl_QhGPyF4jLzwMYmk062cCKydFOpNEdukByUE&oh=00_AQVK4IaiTn4gECvjccDPFeoLILc2fzhc7LTmkjd_CaWKAw&oe=6B2798E8",
+    "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/558860094_796036799831826_3666192420724433578_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cD2aAvq7k8sQ7kNvwHhvy_w&_nc_oc=Adr-G5DrC-qRvdaiw-cmy4guwL7dy7I5DPj8p9FbiFCVIF9ty1IaApgO2j7cE5dbBco&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=YkMyjh9X09jM14nRVjw3Ig&_nc_ss=70389&oh=00_AQXFLJ4Cd9Ov8PA5pFSkSVF8S0oEvh2ZU54io903wK8BRA&oe=6B2796A4",
+    "library": "https://www.facebook.com/ads/library/?id=1132273625785586",
+    "country": "AU"
+   },
+   {
+    "page": "MooGoo Skin Care",
+    "domain": "moogoo.com.au",
+    "link": "https://moogoo.com.au/collections/anti-dandruff?utm_source=facebook&utm_medium=cpc&utm_campaign={{adset.name}}&utm_content={{ad.name}}",
+    "title": "💌 Free Shipping Over $50!",
+    "text": "Watch the transformation! Our NEW Flake Free Duo tackles flakes and Seborrheic Dermatitis with gentle, soothing care your scalp will love. 😍",
+    "cta": "Shop now",
+    "start": "2025-10-27",
+    "days": 414,
+    "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPbsiLPRDWnSS4-vF4H66i12f3nFFoh35tnQyHZ-3M7uqUDysnAL34bcMnyQBDsr9mGKl695Z39c6d7MjXf9Ek9BD2Rgcr8hNMHFgnIcw.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=jXhKP1hErkcQ7kNvwEQrgek&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjU5OTgwOTgyMzcxOTg3NCwiYXNzZXRfYWdlX2RheXMiOjQ2MywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4cfwl1Ya2fgdE4rA8YpADYhTl5cdO4-Q4zhiEEkD6HZvGXuO0w4PMNRQnRiv9E-tS5XQWjzCjpxAXWm2w2W1F7GS9wJS5DLliaCm4iVHKuAci-FhHQS64wv_Jk&oh=00_AQUmXUM3_XvI-s7rWdZV7n0LLViCKUoelBoWb8ZCE1ozLA&oe=6B27B984",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/544943802_1179514980753236_5231876058607844446_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4cdUR_eEtZQQ7kNvwGcr7qZ&_nc_oc=AdogPGm1tjbYsfQaU9AFGkusZ0Q4J30IMwDmmZAV68u-wj8EVZ3VygNH5HYp5iTp5kc&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_ss=70389&oh=00_AQXMo8Zh2-p1WYGc85kzos9pLtRdYxShOUCk19Py8qq93g&oe=6B279F7B",
+    "library": "https://www.facebook.com/ads/library/?id=1557119645653743",
+    "country": "AU"
+   },
+   {
+    "page": "Evolved Chargers",
+    "domain": "evolvedchargers.com",
+    "link": "https://evolvedchargers.com/products/magnetic-metal-case",
+    "title": "🔥 50% OFF – Ends Tonight",
+    "text": "🍊 Same color. Same finish. Same perfection.\nMagCase Metal completes your iPhone 17 Pro — real aluminum, flawless fit, and a cosmic orange glow to match.\n\n🛡️ Real metal armor\n📱 Ultra-slim design\n⚡ MagSafe ready\n\n🔥 50% OFF – limited stock today.",
+    "cta": "Shop now",
+    "start": "2025-10-31",
+    "days": 410,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-hou1-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN4A3tOH6yEkjD0VDQwSi6MDV6x_fdxH8Xow_hSaej5tchqwA9lNc_szNuztS_VGGsRh9CUjaaAf0aPjC5b7jtZYDitzB6smz5Qjpk1vA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-hou1-1.xx.fbcdn.net&_nc_ohc=hBQic7VeOaQQ7kNvwFJZgK6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQ4NjE4NDU3MjQzMDY5MCwiYXNzZXRfYWdlX2RheXMiOjQxMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzUuHRJiVPlC0jMy8GTauYZ8xJyqIuauMyxWwgUwiA2SYj87e-YiJjbWPLqlCvGAyQi0qekP5xyLYWkK8hwWYfAbSnWo6x8iJZsHXkfmNCdgj70ZfLtNJYU9zuo&oh=00_AQV-IPcWrZMD_o6pSZhVYuwdjZPXenz-SvkEKGWRuiPp2g&oe=6B278ACB",
+    "image": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.35426-6/574559123_1111041767896357_1687076734480977060_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=W0TIbMlmK68Q7kNvwFf7pcv&_nc_oc=AdpHlnLauultY39OMIQWSNfIBJ2-pC_bBIeSYi098TobzJPaWZK93N-R68_DfQf9RyY&_nc_zt=14&_nc_ht=scontent-hou1-1.xx&_nc_gid=tebEce_K6uJdi9j2a3fdLw&_nc_ss=70389&oh=00_AQWYLhIJKcga4zgbFZXWdxr8uew7Bbc1xXAJVyUgVVIuvw&oe=6B27ACD2",
+    "library": "https://www.facebook.com/ads/library/?id=25028632160161197",
+    "country": "US"
    },
    {
     "page": "Skiguard.com",
@@ -649,6 +935,29 @@
     "start": "2025-11-06",
     "days": 404,
     "active": true,
+    "copies": 2,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOVQf6j2r-ARMOaClIDH7x7tfXpXZgWJEBvhKhgXuVBxJkmPa7ZaNiOwb5mZ78cc4VY6eS0MZAt7PDL_xFdwA_ufFGgLqNkTA0q4LqhgA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=YmwZnF8f3p4Q7kNvwH88tSL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA3MDUwODMzNTAzODY5MywiYXNzZXRfYWdlX2RheXMiOjQwOCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1e_ZnoAJZpmIyzfQeJmpGC1kFk_-awWZl5JmchQZjRyf8JB_T4s0iEdKVYWKToM8Q7jummlC3kydGlLkt5qDgMcmgIiiPHFsCd2B3I_15OkxDbZ2nwWr_Ut_bg&oh=00_AQXOZLzrihOWn0ZWqXMUl1qM_pmU7-QXb6jKOxeh55vGsA&oe=6B27BB66",
+    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/575122135_1231133858853067_8173163088508258716_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mkeymje1rmEQ7kNvwEKmGhR&_nc_oc=Adp_3Xd9eCXA-Un7p2cTDi5kXvLtzOCH3c-xENQUZgi5iGnrR-KVc9ioTO5yJxUv7KQ&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=Gd3FyL7FYOS9FOuykEAatw&_nc_ss=70389&oh=00_AQUT9Vg07BazMJY-MiJ81d3d9tXXDA54LjhtNpIzmCV3Sg&oe=6B27B408",
+    "library": "https://www.facebook.com/ads/library/?id=836037995635427",
+    "country": "AU"
+   },
+   {
+    "page": "CARMOUNT",
+    "domain": "carmount.com.au",
+    "link": "https://carmount.com.au/clutch-x",
+    "title": "BUY 2 GET 1 FREE",
+    "text": "The mount that sticks on any surface. Try now risk free 👉 https://carmount.com.au/clutch-x/",
+    "cta": "Shop now",
+    "start": "2025-11-12",
+    "days": 398,
+    "active": true,
     "copies": 1,
     "platforms": [
      "FACEBOOK",
@@ -657,9 +966,55 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOVQf6j2r-ARMOaClIDH7x7tfXpXZgWJEBvhKhgXuVBxJkmPa7ZaNiOwb5mZ78cc4VY6eS0MZAt7PDL_xFdwA_ufFGgLqNkTA0q4LqhgA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=YmwZnF8f3p4Q7kNvwFP0Jdj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA3MDUwODMzNTAzODY5MywiYXNzZXRfYWdlX2RheXMiOjQwOCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9T0s-WKf8K5ernSew7H-f2yB5x8rQHiUxD0K-e2Ic3qce1MK1q9C5wgc5jxYpMkq2fcM6XbH_ePVNi9o-gzr4dGuqMoAVfZPLrtsBYOTEpkPas9LWXpT2GnmZ0&oh=00_AQUmjBJbXmzha88BmM6tV7O56FGNnSpVUKl3Rf1ThKM0Lg&oe=6B278326",
-    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/575122135_1231133858853067_8173163088508258716_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mkeymje1rmEQ7kNvwEeZXV5&_nc_oc=Ado1yQa78APbl0M0yXdMMJW7a9cyvPCH6UxUPkb5VI8l7LrxOP_ulx86-jAOyCPpBSM&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQWnBYfHYPCABeAeeD9WhDmNRpd_0-LeyqLyqoAMo9j8Yg&oe=6B27B408",
-    "library": "https://www.facebook.com/ads/library/?id=836037995635427",
+    "video": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMBX8tQVfyRQavEl9777k_cQ1lfoHGqdJlBYjlMbUvg8yqQ0qRPYdCvCoEvw84Q1qZ3h_24V3Umi7DZ3CLI2VnCB4LZ0OwJbQROc75FWQ.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=SG10ndazo44Q7kNvwGoAUUx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTM2MTYxNDQzNTQwODc5MSwiYXNzZXRfYWdlX2RheXMiOjM5OCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=rhncGIt2IFP_uF-aT86Cwg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwicuB5r794yuLAbnKNglQONRfFN_fmOCodhEE-qH1DqLIqUeByqE3wWVZTyOAp56RDjcoL3Yv2a6cTeickun0__CPrq1zMzYPFPgTCMw9o5ccN9v4e2enwfuGA&oh=00_AQVIxjqZ2NZWl0DlLgGX9HKEpicXLwFMnMRvTflrLwRcAA&oe=6B27AE72",
+    "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/582490230_838706535475523_7112814384322480747_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rwrEib_qcHQQ7kNvwHNmt1b&_nc_oc=Ado4SC02Cyr5jegFMQv1iYU_7sY1IbnqkPy7i-EI8sq3GBVIDtkRzXSkJ9El9Kpywl0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=rhncGIt2IFP_uF-aT86Cwg&_nc_ss=70389&oh=00_AQVNWvwmSu2cEQat8qoi9WSCVapaB_W2uNd5JP2X7HdFhQ&oe=6B27BC9F",
+    "library": "https://www.facebook.com/ads/library/?id=1242469441254499",
+    "country": "AU"
+   },
+   {
+    "page": "CARMOUNT",
+    "domain": "carmount.uk",
+    "link": "http://carmount.uk/clutch-x",
+    "title": "BUY 2 GET 1 FREE",
+    "text": "The mount that sticks on any surface. Try now risk free 🥵 👉 https://carmount.uk/clutch-x/",
+    "cta": "Shop now",
+    "start": "2025-11-12",
+    "days": 398,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOP9tgEhBvsStRyhe3oDUY3walgA60R9f2vNGeMdsamQShqk3kahNQ3Z1kJdi9KOCYzrt0lNzFZNoyt_C8ojKwObeKfrNsRel3Ra9vmPg.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=sbKzhT0QYqAQ7kNvwHllUlg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE1NDM2NjE5MDE3NTMwMywiYXNzZXRfYWdlX2RheXMiOjM5OCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3wH99uCWTfV0my_lmxiMoDJZkEkpf_-wy9n0JH1ABMNdLJmzX9Okhew1YftZYVfLHiCPF5pF0QnFyanTXKnOynMb_2rrPZ_AEGwhVuSyKkzKGYpqaY_arT0H2o&oh=00_AQXLnWQBNyg2IWmOoX5D080qvC67rJyMiv1gedPEqPKwZA&oe=6B2787B8",
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/580534699_1256857699537145_8530894078588849257_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sbZ-ubk2VgUQ7kNvwEOSASO&_nc_oc=AdqYuhf16vNM5rbgrtWmxo2XqpVI7POcntzNKqmJz1ksUfKh0-tuvBBEBxjzvswGEv0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_ss=70389&oh=00_AQWbVFjV_WWTm8r1HTGAcOFx3fDrtaraeTMzGUwmUglPXQ&oe=6B27A63A",
+    "library": "https://www.facebook.com/ads/library/?id=2018693885649857",
+    "country": "GB"
+   },
+   {
+    "page": "Alexander Lige",
+    "domain": "alexanderlige.com",
+    "link": "https://alexanderlige.com/products/monarch",
+    "title": "Last Chance: Buy One Get One Free",
+    "text": "🔥 Buy One, Get One FREE – Limited Time! 🔥\n\nStep into luxury without the $10,000 price tag:\n☑️ Chronograph Precision\n☑️ Water Resistance & Reinforced Glass\n☑️ Free Express Shipping\n☑️ Backed by 12-Month Warranty\n\nShop now and claim The Monarch before stock runs out!",
+    "cta": "Shop now",
+    "start": "2025-11-21",
+    "days": 389,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQPMLnzun07Fl2n8ZCaZLZEggBxg37NkyySdYoiqu2Piqa9giPATzR_34sc8pN8OI0tY2nVyHLC8BkgPpgOUYh0Ga8HJiIe058USvMI3RQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=0rUHwvaCceAQ7kNvwGQs1_J&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6ODcxMzExMDI4OTEyNzM5LCJhc3NldF9hZ2VfZGF5cyI6Mzg5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwyXxNnmyvJNgG0bLXTnmQi033leMtMlBrbA8f_WFrvNaiP3nkiaBBR2sbqXmSly5q76YIpgUn6IJ3q3sWLJN_ge2mIH5wLj50KX60rb7EyHLow-3R6swXlA-Vw&oh=00_AQUmNwGr9nx0qC82f3wg_ilZcfAz830Sc6nb_BQDvlV-LQ&oe=6B278C40",
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/587035493_1396797265376449_7221497275092781782_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FKM41imUJ_IQ7kNvwF4EjOq&_nc_oc=Adqw7w39i6AfNMtRsz0pjjL2ZwmTA09fIeoU2OhS1mQf2Q5qOuANAuaUPxVUL5cWzF0&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_ss=70389&oh=00_AQXInqdxwJ8pCF7m5R7rvV3YFlZz3HvXoensutTz6wpAXA&oe=6B27A874",
+    "library": "https://www.facebook.com/ads/library/?id=802130919529808",
     "country": "GB"
    },
    {
@@ -680,9 +1035,143 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMia7KZK4F9EwYaF5qqy1neXaqyU7H5k-OfrwFkTTrmTsM3bQOL7d68LUWrgjq7rnbFrYJvvV8AFwtJWUmUTVAM6fGlTj7sd0kJGNFNZQ.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=UTnUrva_hJsQ7kNvwGighC-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTk0MzI1ODE2MzczNzU3MCwiYXNzZXRfYWdlX2RheXMiOjM4NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxZF9GDQiQkESknqLkWg0wUTstJFqZZV0i0K-ubDWC62A4DovLwl26As3w54_88VeYW60BZ1O-w8mRCg5UWfSM7OcZwrxTsmIu7qY35AG0_70CPS5EHzTz57png&oh=00_AQX2tZ61sD6yj9RgA3W1XewrjPGyTTpUumcovKcEIiYbDg&oe=6B27A8AE",
-    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/588016826_1980164459220556_3451847355154341931_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ckLH8dmQBDYQ7kNvwEIed6N&_nc_oc=Adrue2k5E2gNgSvH7m3IekCXpCWCk0uxVw0cZUpO3TFkeK9tG6Hfhs0Ef4OTx_TixdY&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQXeiOaX6n0TqvQdm3OrCUQ_8lN5wxIysZ9jHu-ShHJs3Q&oe=6B27B463",
+    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQMia7KZK4F9EwYaF5qqy1neXaqyU7H5k-OfrwFkTTrmTsM3bQOL7d68LUWrgjq7rnbFrYJvvV8AFwtJWUmUTVAM6fGlTj7sd0kJGNFNZQ.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=UTnUrva_hJsQ7kNvwGPEbdH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTk0MzI1ODE2MzczNzU3MCwiYXNzZXRfYWdlX2RheXMiOjM4NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4c-piNS-W_OHQzD8_wbwWFMXVhaq3fjcZRf5TirAkajQOnU1bRFOxBGxNEhsh1Dv533bvCe3_3buFPWQihAHHaZ_MTEdzvlBXLNWEYhwTTW73ffTOjUxErPHg8&oh=00_AQXRb2zhpanmOBZCwBhIKBS-AeXeckfib6-ssjHmtbI8Bw&oe=6B27A8AE",
+    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/588016826_1980164459220556_3451847355154341931_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ckLH8dmQBDYQ7kNvwHfEh-s&_nc_oc=AdqoV8vfxyv4KXBw_P1ogrC7KmxRJIa7oyeMlpAvM5h0Xw1anmyhHm0q8iLr-91o8Pc&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_ss=70389&oh=00_AQUgHwc5_OyVd1TqGrodASeRbeB3TvAyZ87C-xufeqLjBQ&oe=6B27B463",
     "library": "https://www.facebook.com/ads/library/?id=1186950183342795",
+    "country": "AU"
+   },
+   {
+    "page": "Lakany Shop",
+    "domain": "lakany.com",
+    "link": "https://lakany.com/products/premium-car-keychain-with-logo",
+    "title": "🔥 Add Style to Your Keys",
+    "text": "🔥 What if your keys looked as good as your car?\n\n✅ Premium metal keychain\n✅ Your favorite car brand logo\n✅ Elegant and long-lasting finish\n\n🎁 Free shipping – a must-have for car lovers!\n\n👉 https://lakany.com/products/premium-car-keychain-with-logo",
+    "cta": "Learn more",
+    "start": "2025-11-25",
+    "days": 385,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNPFxSEd-o7Oh_Z2NdvgnW9QZuiI9be-AQITJzDb3k9L4aiZP_zGUC4UZw1aTDHRcy_J3LUCnjaktUAvtiNpjb-.mp4?strext=1&_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=mPGuS9d_gpsQ7kNvwEKHMBy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTIwMDEyMzU5ODIzNTcyMCwiYXNzZXRfYWdlX2RheXMiOjYwMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6jaNOLvVUv060Hn9pQJ56-4acWqVNTfD2GFAiKp-a3f8pMTKYSe7x0FicXcwjEuXTL6jUz3x2TwbIdZgsKv1E0Ur3kucEsPX8TEFg4iYtU7kxstxjIe7S6u2j8&oh=00_AQWbDiZm5na74s21rLOU1MFMc2xuRGkLw6WMuL9m6ZoiNQ&oe=6B27A43F",
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/589078413_1290880899472100_2552314837826274507_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WKhESUHJsnwQ7kNvwHxsXSU&_nc_oc=AdqKgw7dvtQUelAB8io2uFx7ba2WxxFIUf7s5JguWNJVRA-QDNpGKs8kXLxx3kxOtKA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_ss=70389&oh=00_AQVL-aYd_TK9ynlKVjwhUL4GImNq9JWtAJCBLOBLmjhXdA&oe=6B279F36",
+    "library": "https://www.facebook.com/ads/library/?id=3210494055786518",
+    "country": "GB"
+   },
+   {
+    "page": "PrayerSong",
+    "domain": "prayersong.com",
+    "link": "https://prayersong.com/",
+    "title": "Create Your Custom Christian Song Now",
+    "text": "He got a PrayerSong for his wife and she couldn't believe this PrayerSong was about her😭🥹 \n\nMake them a custom Christian song that makes them feel truly seen, appreciated, and loved ❤️\n\nThe most unique gift for Christians 🎁",
+    "cta": "Shop now",
+    "start": "2025-11-28",
+    "days": 382,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-bos5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMJr6EH2-lpBsbizXJEVIWMxA7dkSnZbLbi_dCwu2U0FAteAnG15a0i0u7PRyWALbBfSX_Z6ZwAsSdTwemzNSZ7OUW7OOns8wEsMxuF2A.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-bos5-1.xx.fbcdn.net&_nc_ohc=2Aj1-z4QNCIQ7kNvwEXqKi_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6ODIxMjM5OTU3NTY1NDI4LCJhc3NldF9hZ2VfZGF5cyI6MzgxLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTY4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwxmS9JdgFuqfrl5huV6ra6hvEyio4o2gmy_Obumsv_ClCd5NbnQCK5Vzf6yYrgW9uAN4e3dE001fjoxueCfVc3fQIo9PpRy_K_3mBFVHfo22-EZtl6-7LsUdZo&oh=00_AQVeQ9yDEXHtsc5akwJlDFilfbbz5xkVaveRYvMawDX2hQ&oe=6B278C22",
+    "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/591944635_1331443045427648_8325382868279714753_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Pc7lJUlPFhAQ7kNvwGgxzmK&_nc_oc=AdpEUbFJXIQImmYEXIRuuVgR2HgFQQiYBhu0Za5sIv6bsrn97RTTshDgptt3VczPUWU&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_ss=70389&oh=00_AQXFhy6biml-HAjoQ3GAXXurND7ttYLp2aQ8jlIiN40SkA&oe=6B278E50",
+    "library": "https://www.facebook.com/ads/library/?id=2112358646238423",
+    "country": "US"
+   },
+   {
+    "page": "PrayerSong",
+    "domain": "prayersong.com",
+    "link": "https://prayersong.com/",
+    "title": "Surprise them with a PrayerSong!",
+    "text": "He got a PrayerSong for her and she couldn't believe this Christian song was about her😭🥹 \n\nMake them a custom Christian song that makes them feel truly seen, appreciated, and loved ❤️\n\nThe most unique gift for Christians 🎁",
+    "cta": "Shop now",
+    "start": "2025-11-28",
+    "days": 382,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER",
+     "THREADS"
+    ],
+    "video": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMJgDEKpZj9qajjuO4CN0x8y9u28CZO35BRhfNEvgZNFCCXKILaX94RcDjXh147yW9oBB6NnW6PoMvzdq7EDqy933tLRRjVBL2uPnDndg.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Z9nPKSzGkWkQ7kNvwHeZ9rl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTMzNDg2MjU0ODE0NDUyMiwiYXNzZXRfYWdlX2RheXMiOjM5NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE4OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Joj0Mu2HTQBB-OQG553VqA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-nHbSGqZGnmcDZRd4mxXh5ALyoqv9Nbl-mabMTInHfKIYEgR66lZlP8nL_EOBBLQDPdtqXKyNyXde4dcFuUH7yOjkcu3JJ2Ip6PIC82b1r_wPrNP7Zvx3zosUc&oh=00_AQWsHk0KdqQ8odKsy7i4uX_Jm_0_w4grFaACeTMPyv8wUA&oe=6B278EDD",
+    "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/582034263_1499855807795369_7024395251449620073_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_RotzMt0PsEQ7kNvwHzXekj&_nc_oc=AdodJxZMoaEgND3-pxcJEJ336nEcSEPs7R6RY0Z1Yg-sqFCJ5EFAaUuS0LxuNMokjqY&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Joj0Mu2HTQBB-OQG553VqA&_nc_ss=70389&oh=00_AQUtGijAKHi1UUfaRhhHtlJpSFckdp1AcO9rpIkrH_-R-g&oe=6B279750",
+    "library": "https://www.facebook.com/ads/library/?id=1189611229185809",
+    "country": "US"
+   },
+   {
+    "page": "Iconic Puzzles",
+    "domain": "iconic-puzzles.co.uk",
+    "link": "https://iconic-puzzles.co.uk/collections/soccer",
+    "title": "XMAS SALE - Up to 70% OFF! 🔥",
+    "text": "Every Fan Will Love These Wooden Puzzles! ⚽️❤️🎄 Rated #1 2025 Xmas Gift Idea 🎁⭐️\n\n🧩 Precision-cut pieces featuring iconic celebrations and players-inspired shapes\n🪵 Made from 3mm premium, sustainable wood for enduring quality\n👨‍👩‍👧‍👦 Perfect for peaceful solo sessions or fun with friends and family\n",
+    "cta": "Shop now",
+    "start": "2025-11-30",
+    "days": 380,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "MESSENGER"
+    ],
+    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQM6TVsLbpX95mH9riBs2VFno3ht7dUL14KrPRVI6LWzBQGEKd-g20j4UMUZ0kCFvSeSa0xXK7BF8kwb973500Ma00njyfkpx4Vcp-Pk9A.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=lKJk5rYNZKoQ7kNvwFPs2CI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTU0OTcxMTMxMjk0MTIxMCwiYXNzZXRfYWdlX2RheXMiOjM4MCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjQxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=3gCmuk1cvDvD9-WLZxeRoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3DktWZYoXgRQD1kk1lb3AX6NKSK2MBFZSF6DKOKQY-101L_BcIcAKNeFPNkWxdy44LiTOrZYoL8PzosJ683Zj51bXh44ed2lMRZo6GjlQi4rNS_4VVoveRSrVs&oh=00_AQX-3Eitr-B3pf_0vB7HfClsOpnlihVj6VtoGBLsZVMZZQ&oe=6B27AEFE",
+    "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/591181641_1399883095051432_4354394259027200527_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ZyBp1-BXMtwQ7kNvwElJ3w7&_nc_oc=Adq1NwMyD8_vEppH1C5F6QsK4nHcnd2kbLze2reiKH_L79nZpa6knDvEVVvIm-W8FME&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=3gCmuk1cvDvD9-WLZxeRoQ&_nc_ss=70389&oh=00_AQVYw08dOqv5NoASTDP6vCNnB_cQiV8WmtzvQqcWnbBCwg&oe=6B2798E0",
+    "library": "https://www.facebook.com/ads/library/?id=1247895704038860",
+    "country": "GB"
+   },
+   {
+    "page": "Iluumi",
+    "domain": "iluumi.com.au",
+    "link": "https://iluumi.com.au/products/iluumi-pro-ipl-hair-removal-handset",
+    "title": "BLACK FRIDAY: Save $200 Today!",
+    "text": "⚡ BLACK FRIDAY SALE ⚡\n\nThe perfect gift for a loved one or yourself 🤭\n\n❌ No more painful waxing\n❌ No more razor burn\n✅ Just glowing confidence\n\n💸 $200 OFF – OUR BIGGEST SALE EVER\n🚚 Shipped from Sydney with FREE AUS/NZ delivery\n💯 90-day risk-free trial\n\nDon’t miss out, deal ends soon! ⏳\nhttps://iluum",
+    "cta": "Shop now",
+    "start": "2026-01-08",
+    "days": 341,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "THREADS"
+    ],
+    "video": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQN77_HHaP3F-lvkl0cav1Q0Ri9xqxGuIn5UdeUZ9VQxkAKRSxaN1ZmA8OvXnoIhkYf8D9ArXY1O0OjcVou_vJ1ltId92jD3QIIf9JpyEg.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=sGFq6wy3p8YQ7kNvwH6rzQ6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NzA1MzM5ODM4NTAzMzIyLCJhc3NldF9hZ2VfZGF5cyI6NDQ2LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=rhncGIt2IFP_uF-aT86Cwg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7ib7GFIAvVJPTiHT0PqdppdJyEzzqvRjT3fpds7GY2OGMx9ITdHMjRrFugDz5pPvNE5jo6qiQ75kNQsUtSyDj79wTjizL_8AKhptar7_p4iCE8tmOZF1ZgwMwQ&oh=00_AQX0gehixcXB_u6mNq_acrpU1rWf---bFOYoD9qHvGLjjA&oe=6B27AE37",
+    "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/552596444_1723319465005578_7520899600231807429_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wfTMfolLMyYQ7kNvwHRPXiT&_nc_oc=AdrqCbDmyhwgeCdsfObtd9iD__e2v_zL-laShsYXBeOqpts-3jrTebpZ7BWqMmOMwq4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=rhncGIt2IFP_uF-aT86Cwg&_nc_ss=70389&oh=00_AQUlcYhS3ZwqSt50-G2MjI8RvGkMglcGhZ8cXpNiAlUUBA&oe=6B27A056",
+    "library": "https://www.facebook.com/ads/library/?id=25271334719236098",
+    "country": "AU"
+   },
+   {
+    "page": "Johnson Plastics Plus",
+    "domain": "jpplus.com",
+    "link": "http://jpplus.com/what-is-sublimation",
+    "title": null,
+    "text": "",
+    "cta": "Shop now",
+    "start": "2026-01-10",
+    "days": 339,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK"
+    ],
+    "video": null,
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/279519968_529848138614900_4281937681182637096_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F8-4-PMTtH4Q7kNvwEefcbs&_nc_oc=AdoHXXBYe-nqoC5TslErDIRMVaysbI4G46oLjOt_kZes4SCCwHIYkxIPWXIpGXygBXY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_ss=70389&oh=00_AQVw74uTsCvMHrgydlS1Bb8I54KjhmzgLz_-oCtngsKk4w&oe=6B278E4A",
+    "library": "https://www.facebook.com/ads/library/?id=1562590714955405",
     "country": "GB"
    },
    {
@@ -703,132 +1192,20 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrkcmgETaNQ9hw-X6Uj4tm7sN2cy6zxQDzoGWSeJCqXy3v34fwNTLl7dPQgRZpwib_8dclojnU5rNXQbxtGTnSsKdjHbdoXWwuI2E2og.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=u5iljP2S63cQ7kNvwHo0Ldl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzgzNzMyMjQ2MzIzMjUyMywiYXNzZXRfYWdlX2RheXMiOjQ3NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0o9LjQxKf84Kd8uNbErn0qTj9nJtMjEzW11_uGLl-t1zc4Ti-AaPUWTSEg3pbKB8cKGIQjCsNpffX7XXHfWvxkn29u7wxQWn0hNZzqGnD5YRQ5j-_goZTDhN_w&oh=00_AQVbVoGwI8e11ZCOI0VjGPG48D3CX0QMmwOJzTQeqVUudg&oe=6B27A27B",
-    "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/546155479_1185376863366049_6223128276974042469_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WMogktDkpXYQ7kNvwHzzjNc&_nc_oc=Adrw-10144qLp33VgbmOyTTv1nL_vm_CScE7a_OETq7Qq6JcHKtFrJqkrhQlhofHTZQ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_ss=70389&oh=00_AQUKrPllpzgejN4ArKsq8jEkc15TYxAKEnIFZBmr5Jidew&oe=6B279F29",
+    "video": "https://video-bos5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrkcmgETaNQ9hw-X6Uj4tm7sN2cy6zxQDzoGWSeJCqXy3v34fwNTLl7dPQgRZpwib_8dclojnU5rNXQbxtGTnSsKdjHbdoXWwuI2E2og.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-bos5-1.xx.fbcdn.net&_nc_ohc=u5iljP2S63cQ7kNvwFHHGfP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MzgzNzMyMjQ2MzIzMjUyMywiYXNzZXRfYWdlX2RheXMiOjQ3NiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=znvCcw2qbtL_mskjtC4Giw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UykDClbX2CZ18jSkf3IL0Vk7KC8cCjGc3PPSSwmg5cZbGVn59gX0IbwXIblu12WpwPlj59DLcJdnh-I0vjHy_nnLjhvpv1Pc81ljgLpQI0tt931bsB_f_cGdb3c&oh=00_AQW7p8fVjegpHyZtgY41gSxoezP01aveKsO2rsNEnKmiDg&oe=6B27A27B",
+    "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/546155479_1185376863366049_6223128276974042469_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WMogktDkpXYQ7kNvwGNGwY_&_nc_oc=AdpwBtPWyWBxUqV1TOxAvg4WM1NQHQZQ8ErBlNtu_TR7lZx7GNg_SvgYUTYoDx00u74&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=znvCcw2qbtL_mskjtC4Giw&_nc_ss=70389&oh=00_AQU-iyDNJuiQ_w8FH3XotwCMK6MMmYWwTiALtX6TSd9thA&oe=6B279F29",
     "library": "https://www.facebook.com/ads/library/?id=2446149162509565",
     "country": "US"
    },
    {
-    "page": "Anthony Moll",
-    "domain": "mellowsleep.com",
-    "link": "https://mellowsleep.com/pages/gu-ad-1",
-    "title": "This Pillow Fixed My Neck Pain in a Week",
-    "text": "I used to wake up sore every morning. The Cloud Align Pillow keeps my neck supported so I don’t feel that tight pull anymore.",
-    "cta": "Shop now",
-    "start": "2026-01-26",
-    "days": 323,
-    "active": true,
-    "copies": 11,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP6QlGWE6Ta5KtrjBW6NOGQtNLzLszA6RoJj1cgC_ybDwt9vZElG81Zmv7sLWzvk2EFtT6je2B4ICp0vq1vQuuxSqmwRb_x1bHACQqNnA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=Rbkm5akyauQQ7kNvwFKXBDj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQwODA4NDA3NDEyMTMzOSwiYXNzZXRfYWdlX2RheXMiOjMyNywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEwOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1WPNtFHl9ou59Ryi9YV62FRxPZdsriCCwVyqHCGRJvr8hUNGpRCyQfnY7-8fNJv1-bQ3F8bX8qOKc3nGPQ3RRbMdkYmt-TqXjwKW4XSeNecl3vHJrbd5L-HD7c&oh=00_AQV4Qp7CNIbQPn9mxgwA30Qq4MKrfGVJE1PYeEUlgUSkEg&oe=6B27B2B4",
-    "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/617850825_911915857843120_6003633326975744947_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oW6AGlaRO5sQ7kNvwE5K8P9&_nc_oc=AdrqvBZmP4efZ45O9-plOZmzOq7EclvC2-wNnIY8tq3J5rcYTWR6NJmD4rn6-GNhAOQ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_ss=70389&oh=00_AQUMDtxj8tfnpcLQIzA7PaZ9wmJdT3lQ-HnklXbH_4CK3g&oe=6B2789C7",
-    "library": "https://www.facebook.com/ads/library/?id=1603358230680810",
-    "country": "US"
-   },
-   {
-    "page": "MotoHorn",
-    "domain": "motohorn.com",
-    "link": "https://motohorn.com/trainhorn/",
-    "title": null,
-    "text": "",
-    "cta": "Shop now",
-    "start": "2026-02-14",
-    "days": 304,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM"
-    ],
-    "video": null,
-    "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/634281435_1608192756874956_8646769985180325544_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3PILz_gd7A0Q7kNvwHO7Z2s&_nc_oc=Ado4vDIr95qTFT1CXHoJX4tnM6EkP5ghNv69chq3MHyQ9fFluH7wFEbm-PW4Lhp5G24&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_ss=70389&oh=00_AQV3xnkpQM1DyBD9K-bJF82utXiBcqlSl6kZ--MwPGT7KQ&oe=6B2784A0",
-    "library": "https://www.facebook.com/ads/library/?id=852751747780642",
-    "country": "US"
-   },
-   {
-    "page": "Levide Therapy",
-    "domain": "levidecupp.com",
-    "link": "https://levidecupp.com/products/levide%E2%84%A2-red-light-therapy-panel",
-    "title": "Customer Rating 4.8/5+ Stars!🌟150,000+ Reviews!",
-    "text": "Tired of stiff, aching knees slowing you down? Try the LEVIDE™ Knee Massager for 90 days risk-free and see why 150,000+ customers recommend and trust it for relief!  \n\n✓ Soothe knee pain, stiffness, & inflammation  \n✓ Boost circulation, mobility, & recovery  \n✓ FREE Shipping  \n✓ 90-day risk-free tri",
-    "cta": "Shop now",
-    "start": "2026-03-14",
-    "days": 276,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOYseRv6zQz0_JNiibMunPZqZSVVyaSJsum7FlSRGzR0pJSURRVhA38Mzvvi0hJ1z-Og4HN6jklV63f-yj9TXd6IMrrDcTScmjmVaY7AA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=Ctf3E5MdnzIQ7kNvwEOK4ha&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYyODk0MDU0MTQ1NTA3MSwiYXNzZXRfYWdlX2RheXMiOjI3NSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_yHplLQcXfzFcGGSaX_VPBCu21oKF4PuL_zE5xcae51HfBSlYI3h2F-BEeJJoveqQ6GUGRg-oEzUq6JCZ_cZw4AU7Qi9T9-7sEu4ALAwF-31m6-yF228OR1MvQ&oh=00_AQVeLUCErQtv7RBVNB7CIOW834HtzdrLMWllTWydW-_1bg&oe=6B27A368",
-    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/651213229_903102939154147_1906385731477305343_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0TePnRQU_ywQ7kNvwHa3y4a&_nc_oc=AdoJhHxwzmjw0P7pis2jibsriySj0R236s2HA35o2CDe1x1xCXvhQeDP9-pju8bveNw&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQVMUCVHB3ecl6SROJRJXBYZlcssVCczwEsXctt4skyn4w&oe=6B2799BC",
-    "library": "https://www.facebook.com/ads/library/?id=2850283748651243",
-    "country": "GB"
-   },
-   {
-    "page": "NexDrive",
-    "domain": "mynexdrive.com",
-    "link": "https://mynexdrive.com/products/nexdrive%E2%84%A2-afm-disabler",
-    "title": "🚨 50% Off Today — Protect Your V8 Before It's Too Late (Free Shipping)",
-    "text": "⚠️ If you own a GM truck between 07-22 with the V6 or V8 — your engine is damaging itself every time you drive it.\n\nGM's AFM system shuts down half your cylinders to save fuel. Sounds smart until you learn it destroys your lifters. The constant cycling wears them down trip after trip. By the time yo",
-    "cta": "Shop now",
-    "start": "2026-04-17",
-    "days": 242,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMS8XNjBFpAwPDJOU_TvliCUYjH21Ev4x9RkEMtNco4HkJ1rxCjA8gRsVWvP3k43C6s1QowjLjyOZvJsFshVShwmQFKhK24IylN3SGftQ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=01IVX8qYmkkQ7kNvwFTJycL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzU2LnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTY5Njg3NjMyNzAxNjAxLCJhc3NldF9hZ2VfZGF5cyI6MjQyLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwxoXEbwerA1yNRyXyHfPP_TUzEtntu4S08ApTbEjzHXu9wxL2ZcLvVXgZFF0adaS8WYZqoa-pVSV9tPToR-I_g5JvGIDJCTCgEAjB6xCvH7W_i7qkXNwFmWAB8&oh=00_AQUiFrGZVFZhIUymTl4ngB_gSTtpxdI0Cfoyj53vXTYTlA&oe=6B278840",
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/673508533_921139234305024_7269443541615363450_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BFeyG8ChMXgQ7kNvwERk3jM&_nc_oc=Adpr1x2znl9a4s5TtLhJZ92CcSaiFWpNKo97YmKhxmNPJr1k0a8P1EvFYjzb8Wh6veQ&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQWGKoBUSkQmnEBcFXQpHddFaQsp6TNFlSnB64KziD7EZg&oe=6B279B3F",
-    "library": "https://www.facebook.com/ads/library/?id=4524910794464933",
-    "country": "US"
-   },
-   {
-    "page": "Oasis Lighting",
-    "domain": "heyoasis.com",
-    "link": "http://heyoasis.com/",
-    "title": null,
-    "text": "",
+    "page": "Christian Art Workshop",
+    "domain": "christianartworkshop.com",
+    "link": "https://christianartworkshop.com/products/christianartworkshop-biblical-verse-cross-metal-wall-decor-daily-faith-reminder",
+    "title": "✝️HOLY SALE TODAY🌟NEW RELEASE",
+    "text": "✝️BIG SALE TODAY🌟NEW RELEASE\n🧘Embrace the spirit of christianity with our Christian Wall Decor!\n⏰Limited supply - get yours before it's gone! \n🚚FREE SHIPPING ON all orders over $79.99🔥BUY NOW!",
     "cta": "Order now",
-    "start": "2026-05-13",
-    "days": 216,
-    "active": true,
-    "copies": 3,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": null,
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/700378312_955309557277942_4424720999233806889_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=o-Z3eSMrySIQ7kNvwG_FNbv&_nc_oc=Adrvfxmwe3lQjWE4HVq-tD1oyYScX4Qa4cXhXD8Ee7fiZ74HFfKYTxGCdHd2UJbtgO0&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQXJQDYaENjfBchWHnz0Qu1JyKZ-W8YzKG-HFttr0-BkRQ&oe=6B2793F1",
-    "library": "https://www.facebook.com/ads/library/?id=1650279969626565",
-    "country": "US"
-   },
-   {
-    "page": "Iconic Puzzles",
-    "domain": "iconic-puzzles.com",
-    "link": "https://iconic-puzzles.com/collections/mlb-teams",
-    "title": "The Perfect Baseball Gift 🎁",
-    "text": "Every MLB™ Fan Will Love These Stadium Wooden Puzzles! ⚾️🏟️🎁\n\n🧩 Precision-cut pieces recreate legendary MLB™ stadiums in incredible detail\n🪵 Crafted from premium 1/5\" sustainable wood for a durable, high-quality finish\n💪🏻 A fun and rewarding challenge for baseball fans of all ages\n🖼️ Complete it, fr",
-    "cta": "Shop now",
-    "start": "2026-05-29",
-    "days": 200,
+    "start": "2026-01-15",
+    "days": 334,
     "active": true,
     "copies": 1,
     "platforms": [
@@ -838,365 +1215,75 @@
      "MESSENGER",
      "THREADS"
     ],
-    "video": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNJc5qIJdcPJSCggHWrXykd3oTbt3wLSJHMICpst47CxXSTaUMwe9Ciu83zgJ6KqI-4mZvbBeqLT_LjrJ8pVAyvfXwgIzciI_ex2ie4QQ.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=bOqq2DdqxzAQ7kNvwGVLj56&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY1NzAzNzIyMjIzMTM2NiwiYXNzZXRfYWdlX2RheXMiOjIwMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U13gqkz35YHJPVvUK6KdatcmwyxG_Dsu-c6Ld8TRufgnRZq_HcJssyF1gWh4ZjOTutnO0GZJcNN6efMpdL3xtcbYmVh1zR6s3WJHsR3v0YMIixvoB4CjjuaW_0k&oh=00_AQVTJAasqcMsG8PcuIlnMj2SCX7M37PSC7yk36ZcMS4D-Q&oe=6B27AEA1",
-    "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/709014429_1348949010631130_7471008856289427279_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wlpkRiE3XOIQ7kNvwG8uoih&_nc_oc=AdpzMBprdhYPgceeePit_FMvScguB75r1rbVPbcF2T0WD_wj8LfwL_l8atNgX2CWDME&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=_uCG8C2sxAXQ3yeAVms47w&_nc_ss=70389&oh=00_AQXShwojC2tfPVVFjdt8PrfglJ6nWiWkjI0FtgoE0UKKAg&oe=6B27B695",
-    "library": "https://www.facebook.com/ads/library/?id=1611534363279076",
-    "country": "US"
-   },
-   {
-    "page": "Pestie",
-    "domain": "pestie.com",
-    "link": "https://pestie.com/",
-    "title": "DIY Pest Control",
-    "text": "Getting rid of bugs doesn't have to cost you hundreds. Pestie is the DIY cost-effective solution that only takes minutes to apply! ✅\n\n💰 1/4 the cost of pest control companies\n⚡️ Spray only 4x a year\n🕷 Works on 100+ types of bugs\n🏡 Family & pets friendly\n🙌 Easy to apply & works indoors\n\n\"I used one a",
-    "cta": "Shop now",
-    "start": "2026-06-04",
-    "days": 194,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO7FLlX1igCTe194nukRUu1yG11Yfdmg1vkeYslFi8EN7JafjYfTwBXfP_EfgxFa-Kbq2AnxCNEz9m0R2yuk1rSJHagd_q_aJxWyshlrA.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=xt936Pd_jO0Q7kNvwHbYuxW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTMxNzUyOTI1MDIzODIxMCwiYXNzZXRfYWdlX2RheXMiOjIyOSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CCwcFQYAAAA&_nc_enc=U2MxT81LXTcx36ldGU7UmAWG5U22njtXWcD7z38_rS1vKgLMHXY4Q5EKfMHEd8FAuwZt0UdYOnv3yBIhgRgYCLGWlqpCaDoxXvORpV9qwxDgLozwibuNFgT-sDs&oh=00_AQVjAzyGqMnGJ6Is0-ovC5Z0633Wx927WZgVMiS5e3koVQ&oe=6B27A0E6",
-    "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.35426-6/684866581_1106010815928526_4545238910851573218_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vMxICvAbV7QQ7kNvwHkW4ci&_nc_oc=Adq0VRdlFi85i8enzzfGExRModMxpMVmYjJCdIJK_MdyDpoOxb6moQSi0_3BbiMlQqk&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQUD8GyMxbLoj6PxXkdDp-QBYoOXnpE9DCFHTVGkW9PdoA&oe=6B279198",
-    "library": "https://www.facebook.com/ads/library/?id=1011164318018186",
-    "country": "US"
-   },
-   {
-    "page": "Emma Mattress",
-    "domain": "emma-sleep.in",
-    "link": "https://www.emma-sleep.in/",
-    "title": "Europe's Bestselling Mattress, Now in India!",
-    "text": "Experience unparalleled comfort with Europe's bestselling mattress, now in India! 🌟 Enjoy huge discounts on our website. 🛒 Don't miss out—buy now and sleep better!",
-    "cta": "Shop now",
-    "start": "2026-06-16",
-    "days": 182,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOjArW7ZGlprxn7sovtcOi7pRitE52JXDZAdv6FmTl9MyalHTHyfCdV1PeOw7Q2s-AFmwc28fgeSKvXtgFXyski.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=Q8FJb0CzFxIQ7kNvwGICBSm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTI4ODYzNjE2MjExNjQwOSwiYXNzZXRfYWdlX2RheXMiOjg2NSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0iHcdjtcAN5s5ipavV4DMl01d7QyvAFIJi4CoqVGA4mImzEtJNmTxTdMZ6sE6HFA3Ms_mi_BN6AP9XAJY34Zi6y35ZEdxoClRKrdw-Is-zQJohX3xrbNeTgmZA&oh=00_AQXwKEG2hBBhGxFfBEPlQXqf76uP5cdCeh9kUyvCuTEkVg&oe=6B27B7A8",
-    "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/723126715_2222726958523011_585619235379770753_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F6g_9W5pB1YQ7kNvwGFuCMO&_nc_oc=AdqnnBtosAWZnx6GXsiPBzIrAXVGcQDSsGlTjdrQod3ACoPLTiSkljn9diyY3htXTSA&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=4jkwKNNDK88IiYDrobzQ5g&_nc_ss=70389&oh=00_AQXAhYdfZNvZEHQUogyjYTLw9Lro-a-t65NXMxzt4blz2g&oe=6B27992A",
-    "library": "https://www.facebook.com/ads/library/?id=1332882328983392",
-    "country": "GB"
-   },
-   {
-    "page": "Cherish These",
-    "domain": "cherishthese.com",
-    "link": "https://cherishthese.com/products/to-my-son-never-alone-braided-bracelet-set",
-    "title": "Give Him a Reason to Smile ❤️",
-    "text": "When my son opened this gift, he paused… and then hugged me tighter than ever.\" 🎁❤️\n\nThis genuine leather bracelet with \"I love you forever\" engraved is the ultimate gift to show him just how much he means to you. Beautifully designed and built to last forever.\n\n⭐ Celebrate your son's special day al",
-    "cta": "Shop now",
-    "start": "2026-06-17",
-    "days": 181,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQM1pwMUgHS8r6tv-DYhzyP6xeZQjcJ9J2OO-IYOOhxUg8C96QwG9I8gw2-fnJ1lUUgreuIlyhCZd-nmllAQ4dySUK36tCdXtJvPWDBeDA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-lax3-2.xx.fbcdn.net&_nc_ohc=CUNPiEi8uNgQ7kNvwEQSpj4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTAyOTY5NzI2MTUwNzg2LCJhc3NldF9hZ2VfZGF5cyI6MTgyLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_FsM9dJXzJEV3D7x_Nj-YHGZTFaPkusW8OpIngNtcJvfDTdUu2wqjMG48fGZ1eGLMspZoyhQZ1GV9n47b30I3tX51g3CGlilpNWGADh37q5hkLM1bfD1EwOvc4&oh=00_AQWFYgtP8E2qkxwKAw0Y4y5ThExEHEzjfGiEDIfa0x3TOg&oe=6B278537",
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/724143233_1584218959789315_6991741467319019284_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1tXEqGvgG70Q7kNvwFqdLDS&_nc_oc=Adp4CdkVu5b-tXc_0NugpSywuXTZc4hFU7_n4wkB-IWgbGplHQKAWYRfUTN9VpVx3Wo&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQUeET-xGXa7eOpqcK8YAvqlsmvenA_gx4zwUe1Nmzmy2w&oe=6B27A175",
-    "library": "https://www.facebook.com/ads/library/?id=1335186535479801",
-    "country": "US"
-   },
-   {
-    "page": "KURU Footwear",
-    "domain": "kurufootwear.com",
-    "link": "https://www.kurufootwear.com/pages/outbreak",
-    "title": null,
-    "text": "",
-    "cta": "Shop now",
-    "start": "2026-07-21",
-    "days": 147,
-    "active": true,
-    "copies": 3,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK"
-    ],
-    "video": null,
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/751021705_903725645467691_1034703804057659811_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4uxRR5eqt2QQ7kNvwEdKAk4&_nc_oc=AdqSS1wdvbEfHvMWzEqhBzhyUKFn7yQmFz7VzP9M-JfZpfJm-FOwdkqS-qNgi4aqPGo&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQWQRHO9ipiyM1ZU9Jd7n6gAZ5NlZDlMg1C-VVsK4ku1gg&oe=6B27A034",
-    "library": "https://www.facebook.com/ads/library/?id=1747158169634497",
-    "country": "US"
-   },
-   {
-    "page": "Scratchlight",
-    "domain": "scratchlight.com",
-    "link": "https://scratchlight.com/products/scratch-art-kit",
-    "title": "The calmest 90 minutes of your week",
-    "text": "The calmest my brain gets all week.\n\nYou scratch a city out of a black card, the color comes up under the stick, and about 90 minutes later the evening is somehow gone and you actually made something. No screen, no skill, no wrong pace.\n\nMost people start with three cities. Shipping is free on 3 or ",
-    "cta": "Shop now",
-    "start": "2026-07-22",
-    "days": 146,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPWzdjGU5PmTbGhTA1Bb_GcZQr4d-tnWAlLsCNU4Q-8j1xTDfd6_ApaE61i2WUGjoCym7392rUy1Cgocl0pF6rDE6YoceqA867ONImlfw.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=YyqOcoMMeqIQ7kNvwFlZu9J&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTE3MDU4NzQzODYxODk1MywiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2gMv1xEVGEEMlQBOuT3uK5AFyYEXG3i9Tl54N9I8pP7uhD9AXfrQku4z8kPwgW9KxdK5lJDVrHUn26wEIeU-doW6cjvfJz89ktwkwfuO6rtWQCzSm1H1vER-Ps&oh=00_AQUST9z0qZ72apffPhw9xtBp_0k7BcyGTJvuiJ2iZ5hkVA&oe=6B27A3AF",
-    "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.35426-6/753306534_884004157656910_1773174696378499024_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Ssb_0Wet3KcQ7kNvwFUnynX&_nc_oc=AdpKgL7EiGV10Iq9lawa9-zArSjtyCRkzB08JLsMeD6_tURZkoD0LGyA2fyMu8UsaM4&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQXZ7ViHzkWE8axSsX6Fu1288NMG6hRZBI-1kJYKBhIXAQ&oe=6B2799DC",
-    "library": "https://www.facebook.com/ads/library/?id=1326202099582496",
-    "country": "US"
-   },
-   {
-    "page": "Tire Agent",
-    "domain": "tireagent.com",
-    "link": "https://tireagent.com/",
-    "title": null,
-    "text": "",
-    "cta": "Shop now",
-    "start": "2026-08-10",
-    "days": 127,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": null,
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/473523749_622974190180512_409189348799378070_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=va1IAyeRPhsQ7kNvwErKRkh&_nc_oc=AdotAvJI2WeWS5kFLCyId3WfjTTaDWQFH93k179so9v3FTMTlvz0RpHhfZLXNavoaTI&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQW1tZxGg2xpq91QPV66htdGqZXW9fV6enRfolV-wahFdg&oe=6B27AE20",
-    "library": "https://www.facebook.com/ads/library/?id=935692028781256",
-    "country": "US"
-   },
-   {
-    "page": "Westmore Beauty",
-    "domain": "westmorebeauty.com",
-    "link": "https://westmorebeauty.com/pages/60secondeyeeffects-specialoffer",
-    "title": "Free Gift With Order",
-    "text": "Younger-looking eyes in one minute! 60-Second Eye Effects:\n✨ Visibly firms lines & puffiness\n✨ Feels ultra-lightweight\n✨ Color-corrects & brightens\n✨ Lasts for hours\n\nShop our Summer Sale at up to 40% OFF plus a free gift! ☀️",
-    "cta": "Shop now",
-    "start": "2026-08-10",
-    "days": 127,
-    "active": true,
-    "copies": 2,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMruqjCJ65Y2VCXG6jGgBqaGuSqow-14DPSavYWf4md_WP2c-o6-PxZJEUMl2zrpJ01pGTwmzBNXyhUQHKBZFmQcBZNj4lovQH-90z0CQ.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=MTU_Fnle00UQ7kNvwFG98Z7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTAxMzM0MTUwNDkwOTUwNywiYXNzZXRfYWdlX2RheXMiOjEzMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjc4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CCwcFQYAAAA&_nc_enc=U5LfU_4nZBGsouNbZnwNNZHB7fRr1CCb4Zkcpue_DTzRdoXqbXxPHrhbvw1qqUEKZBwyKOv98Eee2nRBn2rdelxdejVtCLlDMB7goDt8pFQJzL5UuHv26vbzgu4&oh=00_AQVy1dGxKM8CqxXbsyB5eesH0tSZQxmy9xScG1DctuPcPg&oe=6B279275",
-    "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.35426-6/768172895_1571402091058074_3549224431863796238_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2j5rdziNfTYQ7kNvwFmzZhH&_nc_oc=AdrArjz92hgJsJGXwICMCeTCyPIL_KXeRAPsxMiW1CePjgNy74DyaFOG7aIsWUVsGHU&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQVG-bLmEfuVV6f4Z5ICeSTWKObKIMA9ApXRn3C0bzlitQ&oe=6B2782B9",
-    "library": "https://www.facebook.com/ads/library/?id=1695675421484552",
-    "country": "US"
-   },
-   {
-    "page": "Idris Ali",
-    "domain": "mellowsleep.com",
-    "link": "https://mellowsleep.com/products/ploof-pillow",
-    "title": "This Pillow Does Everything",
-    "text": "Waterproof. cool to the touch all night. dual-layer fill that never goes flat. machine washable. hypoallergenic. $29. i don't know what else to tell you, the ploof pillow just handles everything and costs less than most pillows that do half as much.",
-    "cta": "Shop now",
-    "start": "2026-08-17",
-    "days": 120,
-    "active": true,
-    "copies": 3,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax7-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOjJ84hCOZaMHV8xSMUp8Q7QIfZMnEPaPdt-ILJ3cfvbHEWSo_RYss1lNrThFA6sq_cNWEPWu-sP7jLODKq7UDUUu5yLKShsxlPZ2ItPg.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-lax7-1.xx.fbcdn.net&_nc_ohc=ZGq53v6FZakQ7kNvwH6pemt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTAzMDc4OTMzOTgxODc5MiwiYXNzZXRfYWdlX2RheXMiOjE0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjY4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9iuh5_5vUk_kBpV95gzm20s7HhQTik2NO1Bjg2F6h1LRjeOiGdfTNjK5kiKNltJV71BujDvRNHSjeLmfGxwA9CY-HBQBpDiR232ZR8xIEjSz237LkAqPpxQnBU&oh=00_AQUcZn0aXVaqjHjESO2ta3kkxJs-sjzyGWMQrPCRuZE3EA&oe=6B278277",
-    "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.35426-6/778901466_1601540568315326_8914284270123765756_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=byy5a2JbyicQ7kNvwGCTANa&_nc_oc=AdpIyloxXTYM7Kzv95thBvEGGWQusjHOQlQVByJWwuwCumz8Kwc_Byv6Zvv4R4ZtzgY&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQXnlPH1ZUeKbpr5_Qb12kvteYf8XY1SbBjhB2iYHHDd_A&oe=6B27AD99",
-    "library": "https://www.facebook.com/ads/library/?id=1108598304856027",
-    "country": "US"
-   },
-   {
-    "page": "The Flower Letters",
-    "domain": "theflowerletters.com",
-    "link": "https://theflowerletters.com/pages/get-started",
-    "title": "Up to $60 Off Your Summer Escape",
-    "text": "ANNIVERSARY SALE 💌 Up to $60 Off + Free Shipping\n\n24 illustrated letters, mailed twice a month, for a year. The kind of gift she keeps coming back to — and calling you about.\n\n✔ 24 letters across 12 months\n✔ Six stories to choose from\n✔ Cancellable anytime\n\nPick her story.",
-    "cta": "Shop now",
-    "start": "2026-08-17",
-    "days": 120,
-    "active": true,
-    "copies": 2,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQQnNxO_eLjanstwx_AhpMkATRr-0s-QXSDgx8Q_KaqIj1SJaLvM7ydpPRnomDuoIVBqvPOio96zDF2TLp06T-bz36l17jAR6KjEmowQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=zLdcEoBTYu8Q7kNvwGzfBnW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6OTc4MjkzMDA4NjAxOTk1LCJhc3NldF9hZ2VfZGF5cyI6MTIwLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NDAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzMTUwG_89IH3858H-ZqDMN6S4aZdonZK4Jh7gEqS5q-8pHLksW1mYsURePiz_tuBj_YKzZ25i77oxpxaN1wT4R4AAHsz2R2tGX05nilw_uDU_5nS0X7csI4OPc&oh=00_AQUVYtKBta1pjMcV7PXZcl4KVgjbQW4NYSUGBkjYtKZpMg&oe=6B279198",
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/779816520_1074782901674893_5492548763839074044_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zAqSDtNrbysQ7kNvwHSR4Hw&_nc_oc=Adr-nynMAUbY6zbenPKo7WFPQUDqv7ItFegrR6HYhO6f85D51trMz8pv351-l8JUqvs&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=l7bWPp0rICouRws7ePQBQw&_nc_ss=70389&oh=00_AQWnAw_aXkGiBUrOtoFA_aKkBMYzFSyyRjVajRuSRH4tWg&oe=6B279484",
-    "library": "https://www.facebook.com/ads/library/?id=954355460398070",
-    "country": "US"
-   },
-   {
-    "page": "Hope Rings",
-    "domain": "hoperings.com",
-    "link": "https://hoperings.com/products/dad-daughter-hug-ring?trybe=868e0c14",
-    "title": "Dad & Daughter Hug Ring",
-    "text": "Dads, there's nothing like the bond you share with your daughter ❤️ Give her this Hug Ring with \"Love, Dad\" hidden inside.\n\n🕊️ Hidden \"Love, Dad\" Engraving\n🕊️ Free Gift Box & Heartfelt Message Card\n🕊️ Tarnish-Free & Hypoallergenic\n🕊️ Adjustable (One Size Fits All)\n🕊️ Hassle-Free 90-Day Returns\n\nLove",
-    "cta": "Shop now",
-    "start": "2026-09-07",
-    "days": 99,
-    "active": true,
-    "copies": 2,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "MESSENGER",
-     "WHATSAPP",
-     "THREADS"
-    ],
-    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNBhCMgZASll_PJ-kj8dsQL_-4ivAI5sihCBI2Ety0Elq0ke7jDGjiwiSt6ycKLsn88hby-nGMaNiYdEnJXwstBwBidd5LMurHOsSqrUQ.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=snr4RlJzPWIQ7kNvwFMdMWU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA2ODc3MDc5OTI5MjgyNiwiYXNzZXRfYWdlX2RheXMiOjk5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7vnedjqUloX48U9edhnvrT63GnHk0KOxE_apcytwodYnwwoGSdkQqrUv_TODvaGGwLgr94xqMVwAz_paaU3-drDu0TLVlN4-JOgTd4Dm6jxjxYYAHzAzhl5gcU&oh=00_AQW5FQV5Aw-g9wd3xefG-eqhFs-w7emAyjIWSreslBQp9g&oe=6B278ABD",
-    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/792158064_1641050154304819_5711811488390733411_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C6MMu4dHSm8Q7kNvwFLWxXi&_nc_oc=Ado3m4xokdm6IGQhy8XE-s-aayqSsuQbhY-Qb9ZUJu2I35K1ltUwCYT6OsptSDttfjY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQX9JoLilQg4WawtyhaJpC9jsPkEaVwWnvv8l9OTIjiwCA&oe=6B27A63E",
-    "library": "https://www.facebook.com/ads/library/?id=1630911981962107",
-    "country": "GB"
-   },
-   {
-    "page": "Better sleep",
-    "domain": "getquietlab.com",
-    "link": "https://secure.getquietlab.com/sp-m1",
-    "title": "How to stop snoring in 7 seconds 🤫",
-    "text": "Constantly exhausted and foggy, no matter how much you sleep?\nIt's not because you're just \"getting older\" and it's not your fault. \nIt's actually caused by snoring. \nMost people think it's just an annoying noise, but snoring makes deep, restful sleep impossible. \nThat's why you can \"sleep\" 10 hours",
-    "cta": "Shop now",
-    "start": "2026-09-17",
-    "days": 89,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "MESSENGER",
-     "THREADS"
-    ],
-    "video": "https://video-lax7-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNrNjB7K5cfpxvObtexB0PSSZRPMzBAFSiZxrQWydMK0w5AutsQAyyLtHc2Mylg4L0nVPQr79LnRs9CmJRKarY0OffF3AYKtRQBxQPWzQ.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-lax7-1.xx.fbcdn.net&_nc_ohc=lb2nWM5QKCwQ7kNvwFiJVID&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjgxNzYzNjQ1NzE5OTEyOTgsImFzc2V0X2FnZV9kYXlzIjo5MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1-4qtw34U0Lr64x2LE54wf7_yv1ZUo1MoILMM5v_B86Vr21KXZhdiU1b5JApWWgNYQY312-UKvKivcB56pgnnLT2_XSOKYzWHXqi3WBWjMzAKCBxQ-qZdQIFo0&oh=00_AQWmlQ882p3HYx8MaGjM7aliuRnUG8K6LFlqv9bEhUBBxQ&oe=6B27B005",
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/813966152_1839444464078627_7027612164744575213_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=n7L3EGZKqbYQ7kNvwFsquUn&_nc_oc=AdoI2KaXhDA8vjqiIlZpAy03gArFyBt571OFQxAMdMwX5qsi7IDiBK20MBWdIFGtsgs&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQWyFoUQwRMAoGR1zIZYXYNu0kUtAmpueH0nCJod1qMSfw&oe=6B279D63",
-    "library": "https://www.facebook.com/ads/library/?id=1823267245466803",
-    "country": "US"
-   },
-   {
-    "page": "Uproot Clean",
-    "domain": "uprootclean.com",
-    "link": "https://order.uprootclean.com/main/wmtabs/wmt004-1",
-    "title": null,
-    "text": "You can’t see it, but your washer could be hiding dangerous bacteria, mold, and buildup that transfer onto your clothes and into the air you breathe. To solve similar problems in space, NASA developed powerful enzyme technology that breaks down organic grime at a microscopic level. Now, that same br",
-    "cta": "Shop now",
-    "start": "2026-10-21",
-    "days": 55,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPfZgAfRBKPrzcMAIv5XLlyWqlH_lRiiGwe-qtNQYs7tKY2Is97LhcAMpQy85BocSBPtzpGcwOfz8NKLga39zYgcRe9Wk5n2JvyUeYZ2A.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=IycBiz-usiYQ7kNvwEVZXuD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjAxNDQ2MDYzNTg3MjIzMCwiYXNzZXRfYWdlX2RheXMiOjE3NSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjg0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4ZNcfUR2EymbCB0K7CpW1z3dnMgIr4r73-5-3jRLeDyNf0HoXYTXP4uMDk-c6DQqRcC-G9xZ2Tpq6lPJKzhlHbXZ5GEXgzeP1r3yqXIzDitu26XDzYiA0eT-bU&oh=00_AQVs-mKiEJLq0LIil9vinIA6eIlBz-2EAyxeRWHouUssFg&oe=6B27AFD5",
-    "image": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.35426-6/857610325_2118025422156991_3994023746525414484_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=t7Ar2Iw9RxgQ7kNvwEiTZ4t&_nc_oc=AdoZFPd2ATiTI9dY0jKoJbgku8trQl78I5ZuoMr2CitY3Y2b7FL4QqzL0qNeL0m18ls&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_ss=70389&oh=00_AQWbcZ9LG5sJ9szHF5HcfVz2UTGSX_DJBzO5Ltmn6YYbzg&oe=6B2785C3",
-    "library": "https://www.facebook.com/ads/library/?id=976247582206357",
-    "country": "US"
-   },
-   {
-    "page": "Universal Yums",
-    "domain": "universalyums.com",
-    "link": "https://www.universalyums.com/landing/gift-an-adventure",
-    "title": "🎁 Taste the World With Every Box!",
-    "text": "Take your taste buds on an adventure with snacks from a different country in every box!",
-    "cta": "Shop now",
-    "start": "2026-10-22",
-    "days": 54,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "AUDIENCE_NETWORK",
-     "WHATSAPP",
-     "THREADS"
-    ],
-    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPoxYjvoJAGkIWJoYQfqQlr2Yr3MFxxnAbe9Is96OgOddPUJLLrufX_zYNuvtVB0o4zSSl_GtlQBw2QLIK8HGuUziqXC-95xWYdVLGeTA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=bhbb-XGPjpoQ7kNvwHHJu8u&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTIxNzQ3MTE3NzEyNDU1NywiYXNzZXRfYWdlX2RheXMiOjI3MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7-YyqDXxgwr1oKXPE-uP_LII331Zfd1KUNXx6HDvN84ONEhN_PTz1QgttqolOFkJ5Nc0Kz0FYhm2ndvXb0cmq510U_nlsZJO2KcnzQOdYnMHQiMWfikYpS5mUY&oh=00_AQWKdLJsf-tOMfo9FgORleK3x8j0WdvO6zlETPsBetjh3g&oe=6B278E0F",
-    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/835529995_1147657371165998_8007031205433315902_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TzyNuDMQL8wQ7kNvwHYPD-o&_nc_oc=AdorEGFUQEVSTe0IBIxPcSVcFG-BkeclXpyCcftBjX922_jVTL-4CqA09hvechqW1lY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQUeffGTmkKDGTpHGyp52Fhx3s_jYResQdLkkKyxewPqAA&oe=6B279DF6",
-    "library": "https://www.facebook.com/ads/library/?id=1752751119283530",
-    "country": "GB"
-   },
-   {
-    "page": "Uproot Clean",
-    "domain": "uprootclean.com",
-    "link": "https://cc.uprootclean.com/main/phr",
-    "title": null,
-    "text": "That musty smell in your house isn't your dog. It's what's buried in your carpet. 🤢\nPet hair locks between carpet fibers using microscopic hooks. Foot traffic pushes it deeper. Static holds it tighter. Your vacuum only touches the surface - suction pulls up, but embedded hair is stuck sideways.\n\nWit",
-    "cta": "Shop now",
-    "start": "2026-10-23",
-    "days": 53,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM"
-    ],
-    "video": "https://video-lax7-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQO14L8VLONpjBDOhxiSPxxCbGNC4K_olfU39UwVkWe_1KeOdEouD-zvD7_czIsv5cZIni3MI0MqFar-tyn5cefAkRIeFedqZRo8Qa6xNw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-lax7-1.xx.fbcdn.net&_nc_ohc=NwuCA0dI3wUQ7kNvwF2YpUS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjE4NTUwNTQyNTUxNzM5NSwiYXNzZXRfYWdlX2RheXMiOjE5NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0meGmSetlC7Ri5lAzrzRq2oimeatekJ9KJkaIxOhDnGSgg7AgA6MY2NlOj0JI2gR9WIgUKixOlH37DE8AvUS99SjzgGiefSlcfAl7hFCYtLqD0uVlkwzyhvPQI&oh=00_AQX-45ZCo7CD7tPSqFLKi0Rs5CrxBX7BVIgg3eLKK0WjOw&oe=6B27A24B",
-    "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.35426-6/863414242_2291478158296910_132980986828485200_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5NtyTyZr8fMQ7kNvwFYjxTH&_nc_oc=AdpTpiAt9ca4Fh819Xkl18jhGomwJQVz7gn-fDqXf89SLGKbeArTC3jozmlPECe4Wvw&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_ss=70389&oh=00_AQXDr1OPYznQA2gkRwrQq2aF3XKpvzmsBvWJMKCGkcOQnA&oe=6B278B86",
-    "library": "https://www.facebook.com/ads/library/?id=4546541612250472",
-    "country": "US"
-   },
-   {
-    "page": "Uproot Clean",
-    "domain": "uprootclean.com",
-    "link": "https://order.uprootclean.com/wmt008-l4v2-mustyclothes",
-    "title": "Get Rid of Bacteria & Pet Odor from Your Washer",
-    "text": "If you've ever rewashed the same load twice because it still smelled like your pet, read this. 👇\nThe smell isn't on your clothes. It's inside your washing machine.\n\nPet hair and dander leave oils that build up in your washer and feed bacteria. Those bacteria form biofilm, a protective coating on you",
-    "cta": "Shop now",
-    "start": "2026-10-28",
-    "days": 48,
-    "active": true,
-    "copies": 2,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM",
-     "MESSENGER"
-    ],
-    "video": "https://video-lax3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNVf-rSMGwWx3PyELiZrwlqN9wcUDf6n7Rb_hq5d9R2IbgHu8LPuF3Q6edeG7nuklKK7hh0AZ5gp1fpOjb1TaIhNEGIatAe1kUoltSljw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-lax3-1.xx.fbcdn.net&_nc_ohc=6t_TdW28j8QQ7kNvwFKNN3P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEwNDY2ODk0NTg3NzQ3NCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjgzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0B3gNgvi12WmCQVoq47Uh48bUSZWtXhEK_fwVoNK9WVEzBcxxC1AEs00emvKzBwDjsPqr5Azgq1hURNMndZW7My6Dm-YDrvvU9kB8IfADr33j5IYp7xwQTL6Qo&oh=00_AQXIvmKohk1ga0-VNfJtM7w93MJ8V4Fkm4H84XA3JfzK8w&oe=6B278AEB",
-    "image": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.35426-6/870868205_1144357988154055_8174796319482257434_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LvaWGRjOBQAQ7kNvwHCPzkq&_nc_oc=Adq46i6_E4LRKy3Q7JnJ1YPHptTIBgxWxX7XsXC5mrYMVm1oG66RY0RCiTXcTMdF0Pc&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=i8Jt3fBJqkQ9SWdqKfQ_dw&_nc_ss=70389&oh=00_AQVOmycfxcxNbaumewGFkLxO-F4PoULRpH1_ko9kmVDKwg&oe=6B27A0D7",
-    "library": "https://www.facebook.com/ads/library/?id=1459169818917096",
-    "country": "US"
-   },
-   {
-    "page": "Uproot Clean",
-    "domain": "uprootclean.com",
-    "link": "https://order.uprootclean.com/main/wmtabs/wmt004-1",
-    "title": null,
-    "text": "If you've ever rewashed the same load twice because it still smelled like your pet, read this. 👇\nThe smell isn't on your clothes. It's inside your washing machine.\n\nPet hair and dander leave oils that build up in your washer and feed bacteria. Those bacteria form biofilm, a protective coating on you",
-    "cta": "Shop now",
-    "start": "2026-11-13",
-    "days": 32,
-    "active": true,
-    "copies": 1,
-    "platforms": [
-     "FACEBOOK",
-     "INSTAGRAM"
-    ],
-    "video": "https://video-lax3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQYxEvupNaKmagQn0QCBNBUK43rqnRflaaU5frW44zzao_deDJAWdcyAtXP4gTZiK0DQqBXriOXdax75MyvXiQOLOm6UgxZB6irrq5YA.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-lax3-2.xx.fbcdn.net&_nc_ohc=BLmZGHfDuB4Q7kNvwHq1-B3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzIuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYzNDM3MzkyODE2NzI4MCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz-Cbz9X_AZk0-h5agoKtD0Xgda9CmxITxvVZ3_O6tPY4pG0S8WEVBlG-vzXqLTpAmWwYOdX7xUbPYMmLbHolWYMoDWEhVdRXd6R0GDu6krAAGCx3berQ_71-y8&oh=00_AQU6COIlYYeiMXAVWe0pZBEeGJRcqNusyWJytOWova59-Q&oe=6B278871",
-    "image": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.35426-6/904809437_1351060053681575_246497735796501318_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=p_ARgLEL-3MQ7kNvwHaz0U3&_nc_oc=AdrjfUoAANdICCr0GiFhjnYSepYmujY3xiOd0Cj_qP7ujiXf3uMJCGdkQdR8311-vg0&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=Rm4qAXGwrnUNDj7a2_d89w&_nc_ss=70389&oh=00_AQU0_JaySwg2inuCnKfUcmDe21-tZ1BbsBKkKKqzLh_T9w&oe=6B27B6E3",
-    "library": "https://www.facebook.com/ads/library/?id=2405668423506971",
-    "country": "US"
+    "video": "https://video-atl3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPIu3uA9Wwtok1n8Xdqqy8Z1CXkOCQrxtEBkbk1nPEtAiqhc95xgP-OPm97nXs7infpuM2objZTq9LZnqnxopHiTylexKbcGC1JGpFh-A.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-atl3-1.xx.fbcdn.net&_nc_ohc=OXZoULdbVsMQ7kNvwF_t5t0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjAxODUyMjc5NTY2MzI2MCwiYXNzZXRfYWdlX2RheXMiOjMzNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-0-y6Tf4aSHU5WLX3Ky0taDVkldVGBeDNhUFKhh6jjSavfwWCyFP90utv7PUz0TSU0UClUGRGXA7-FZecX1ZCIBRFEAwnxijlyc3ftMyAMafMib-ULCQz1cyRc&oh=00_AQX0fXZFypTfIEMijlpdlo_I1nd1fu3u-KECrkJb9C3q0Q&oe=6B27BA29",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/616781619_859553256919044_3083323993653832_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=pL7O8n8-SngQ7kNvwHMD8Ec&_nc_oc=AdozU3hkb0Q7WtlHkF_p61fWk453CSVPz3a8wPEsmHrElBIAZeBGoTBV-KPWHZF4JNo&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_ss=70389&oh=00_AQVe4fVkv4CH5trD5Av45TFoSVXx6xfO15uuKdnmw8w-ow&oe=6B27B7DE",
+    "library": "https://www.facebook.com/ads/library/?id=1418496486526084",
+    "country": "AU"
    }
   ],
   "new": [
+   {
+    "page": "Auk",
+    "domain": "auk.com",
+    "link": "https://www.auk.com/",
+    "title": "The Scandinavian smart garden",
+    "text": "For the mom who loves to cook: fresh basil, parsley and mint, right where she needs them. No green thumb needed.",
+    "cta": "Order now",
+    "start": "2026-12-02",
+    "days": 13,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "AUDIENCE_NETWORK",
+     "THREADS"
+    ],
+    "video": null,
+    "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/925265280_1830975271484213_584474679869343440_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-fGsdBrFE6MQ7kNvwGM4S7A&_nc_oc=Adq_jiswD0KI_aAz0R57ZRblzsUkdmIIJSlaS1x3Z2Gdx07RYbSbGXnMH5k3jrJbuE8&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=3gCmuk1cvDvD9-WLZxeRoQ&_nc_ss=70389&oh=00_AQXhjMcnTPW8-sWY6rYLhlqrb82pFfCriwOpGNSvJk6R2Q&oe=6B27BCCF",
+    "library": "https://www.facebook.com/ads/library/?id=2025070614856289",
+    "country": "GB"
+   },
+   {
+    "page": "Poshmark",
+    "domain": "play.google.com",
+    "link": "http://play.google.com/store/apps/details?id=com.poshmark.app",
+    "title": "Poshmark: Shop & Sell Fashion",
+    "text": "Rudolph's got your shipping covered. New Poshmark shoppers get free shipping on their first 3 purchases. Terms apply.",
+    "cta": "Install now",
+    "start": "2026-11-27",
+    "days": 18,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM"
+    ],
+    "video": null,
+    "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/935653771_1142182535075576_2156331493147150183_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k1bBWc05z-0Q7kNvwFcyCKq&_nc_oc=Adp971ZTGTi1Vrzxe_dXUFki2eF3ppAFycBn9or-RNkWkdBpIVRKXUHxG1BLELNynb8&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=pS8TqbjnGgXPd0y6cLXxBQ&_nc_ss=70389&oh=00_AQUr0EGiBAp5ypXl3vLMnuHYY_tm4qA0Njp-G9MpNtuWoA&oe=6B2787BD",
+    "library": "https://www.facebook.com/ads/library/?id=1519110366788233",
+    "country": "GB"
+   },
+   {
+    "page": "Auren",
+    "domain": "au-ren.com",
+    "link": "https://au-ren.com/products/serene-light-reading-screen",
+    "title": "Black Friday: up to 60% off",
+    "text": "Black Friday is here: up to 60% off the Serene Light.\nSoft, even light across your page in warm, natural or cool, with a 99-minute timer that switches off if you fall asleep. Free shipping and a 30-day guarantee.",
+    "cta": "Shop now",
+    "start": "2026-11-27",
+    "days": 18,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM"
+    ],
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQN_Z5qDYYYk5N6IE59nDK2QYj5gn9O8k-RDsY9qx5mcfV3JBUtjVBvUM-vhULKFoJw0AwQgGdCYDYNu7o6zXJo8pE154lLrGbB9ouNd6A.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=eqO8uhLo248Q7kNvwHmZ06q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjIxMjUwNzcyMzAwNTI3OSwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0ZsdybgUfPL-Yb9HX9jHszxTM_x3Pxq_9_WnLzgh90fEXHGSwj7_-SB9rC5mvgrrfWq4UrpcwaLwmZTMWWQKZTrvD4Aw1Zj2DGK86srfymX8qRaa5rJiarp57k&oh=00_AQURk16IXkrajWOBNgtWKqaxv-cfLmkJP5z7K7f6eD6a9g&oe=6B279E99",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/935878870_1471229078538638_2072961834219301317_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=M2GMDHftjWcQ7kNvwFjBGR4&_nc_oc=Adr_UTY7rdbFPYI6Q3i2xrBOU-d6AJoz0b6taItvnLDLonW39E1O7DFw6JR2wemW0CY&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=8WU4Es2KlEnnvC6X2NA7xg&_nc_ss=70389&oh=00_AQWlKqJy1BBDWIRQ6z-EK2Ete4MZL68GJedmQwoXkEwidA&oe=6B27A63D",
+    "library": "https://www.facebook.com/ads/library/?id=2283580522499243",
+    "country": "GB"
+   },
    {
     "page": "Kindred Press",
     "domain": "kindredpress.com",
@@ -1215,10 +1302,74 @@
      "WHATSAPP",
      "THREADS"
     ],
-    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQNAvZrSkBhjaw0EboYIjvS23khRGeJNpiXxdEOs8rQEUwqF0Ty5PVLWO0_6dP6roWNyw7FuA8zy3UzWe_maujtaqOUHLsAbdTusp3M2aQ.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=i2XhgB_OVicQ7kNvwHO6qHG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTM4OTEzMjY2NjA4NDc0OCwiYXNzZXRfYWdlX2RheXMiOjEwMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3v_-VRvO9ddM3rpZk9Pm1GEP-KXivs6QZk8V5rVx_CENAdSyNj_3644Wpxp77_d2wuOGd3WUNhwe7gBeza0bO20Nq4JYxomn3-1SLwXqX9tSkWJkLuqytbyDq4&oh=00_AQWgV3Wu_3d2qxVGBdlIh8bIjqmPQwUI7xJwHwrml7V83w&oe=6B27B69A",
-    "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/867286192_1168692822470670_6973981854849117198_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FJnolLtrYX4Q7kNvwFsZDzS&_nc_oc=Adoc-8v4LGsR-E--cy18k9DGznRkomWOfvNON1wjVmhMkOMivE4iKnBwp6bOupBXcW0&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=HEnUgzphymNNDwyX9S6pHA&_nc_ss=70389&oh=00_AQXtXOBxdyWAsd7CngVAnD7ojvN_JVWU7p-BgMhV1SX-Jw&oe=6B278541",
+    "video": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQNAvZrSkBhjaw0EboYIjvS23khRGeJNpiXxdEOs8rQEUwqF0Ty5PVLWO0_6dP6roWNyw7FuA8zy3UzWe_maujtaqOUHLsAbdTusp3M2aQ.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=i2XhgB_OVicQ7kNvwEJ7-gc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTM4OTEzMjY2NjA4NDc0OCwiYXNzZXRfYWdlX2RheXMiOjEwMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0Z0WO2ZUE-TABDKeZj4EpniPmDla2wRm6c5w5yPIowr7YpuprvSyfRH4swrBB9CYLk8VeoVn2a-SX7MGwhKdznwArDfg_AEIgQ7WiqsQHKRmE1Y8XuINBRELK8&oh=00_AQU50_W0Yumah2aeYUfSKcFkFfIOCfBbv3EGl7l79tQU7w&oe=6B27B69A",
+    "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/867286192_1168692822470670_6973981854849117198_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FJnolLtrYX4Q7kNvwG13qzO&_nc_oc=AdogUfA5P3PpKPmOc7b1mEos8m-S1EMNAsgf8a7ox52K8jIrSzmjTYQ84_qm4MRVUPU&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=CBdIVng2CCVcENtZF5Sl9A&_nc_ss=70389&oh=00_AQWkGEEBCJowd2VSqPp2lHuktol9hrmsbmFgMweuSxe-ow&oe=6B27BD81",
     "library": "https://www.facebook.com/ads/library/?id=1799592824426031",
-    "country": "GB"
+    "country": "AU"
+   },
+   {
+    "page": "Uber",
+    "domain": "rides.sng.link",
+    "link": "https://rides.sng.link/Aw5zn/ymlx?_dl=uber%3A%2F%2F%3Faction%3DapplyPromo%26client_id%3Duber%26promo%3DTRY50COURIER&_smtype=3&_forward_params=1&pcn=dr_us_r_off_flyer_a_w&pscn=dr_usca_r_off_flyer_UBRg6dqbxo48j8zzdmdf3wp",
+    "title": "Uber Courier",
+    "text": "Get 50% off your next Uber Courier trip this holiday season! Terms apply.",
+    "cta": "Order now",
+    "start": "2026-11-25",
+    "days": 20,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM"
+    ],
+    "video": null,
+    "image": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/928812305_1457988772655669_101918454365046803_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5wAhFMh623wQ7kNvwGFrthb&_nc_oc=Ado9NvyQVU73bMlfoxdZozCRnuOJrpM9B-YT4nowYr91KvxiusODT3gQMbfRYnRDlfg&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=DxJdao1GUPXFb2axQX37pQ&_nc_ss=70389&oh=00_AQWRsAaTNFC8yqPQaNVXMsXt1nvcSyWefIbIvCWGVXn4IQ&oe=6B278718",
+    "library": "https://www.facebook.com/ads/library/?id=1019559694532266",
+    "country": "US"
+   },
+   {
+    "page": "Eskiin",
+    "domain": "eskiin.com",
+    "link": "https://eskiin.com/pages/holiday-flip-game?pg=wm-hh",
+    "title": "America's #1 Filtered Showerhead",
+    "text": "🔥 BLACK FRIDAY SALE — UP TO 60% OFF WITH FIVE FREE GIFTS\n\neskiin will give you your best skin & hair — guaranteed.\n\nThe only high-performance filtered showerhead with 2.5x pressure and a 15-stage filtration system that filters chlorine, heavy metals, and other harsh contaminants.\n\nHere’s what 100,00",
+    "cta": "Shop now",
+    "start": "2026-11-23",
+    "days": 22,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "video": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQOTVwrpGD-v2cEzhinRd8NduuPONNZkAgiIlisbGzi6vIKJcz2HL56KtBhJaxZ_FRn1JbmLCYtsU5fFnCE1IM2a3nNNhRBf_h_aBMwUxg.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=ggbqOHnBO6gQ7kNvwGBpffp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYxMTM5MDg4MDY2NTk1OCwiYXNzZXRfYWdlX2RheXMiOjc3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTkzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=vmyjYOQLY64uJQQfYKdJCg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5Euezz2MrfPxLUVga8cFp6I8yqSPfK2FIFKyl5cOHcn1UFOk4sZbTrcjwIOAI8UmbjzYYLYTRlsQtRcFj-_HEzQtaeiLlqxC2DqzVxu7g1dAyUCN3Btf4Jw72I&oh=00_AQUtm6qDhBUw9zEv-VlFg8RzUyQmbdKrMF7WG7u9NjFbrA&oe=6B27B3D5",
+    "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/927732330_2191233924832548_5439273276985780752_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=J4tBIybbImkQ7kNvwGDJA5b&_nc_oc=AdpjDzpP3SO6rWL652iXNIhh9NWt9PthGvm6cFPuNS6EpOmp2Y44v0y1rXhnwsaQziw&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=vmyjYOQLY64uJQQfYKdJCg&_nc_ss=70389&oh=00_AQU9cDFOk1u7zYqyNz_-BrOWc_XGrPmQEUbFtlIVHEjBEQ&oe=6B27A7FE",
+    "library": "https://www.facebook.com/ads/library/?id=3748340445328596",
+    "country": "US"
+   },
+   {
+    "page": "Cherish These",
+    "domain": "cherishthese.com",
+    "link": "https://cherishthese.com/products/to-my-wife-forever-always-heart-necklace?variant=47121863934139",
+    "title": "Bring her closer again. ❤️",
+    "text": "❤️ Love isn’t perfect—and neither are we.\nBut even when we mess up, forget things, or say the wrong words…\nthe love is still there.\n\nThis heart pendant shines with a crystal at its center—\na reminder that even through moods and moments,\nyour bond stays unbreakable.\n\n💫 A simple way to say “I’m not pe",
+    "cta": "Shop now",
+    "start": "2026-11-22",
+    "days": 23,
+    "active": true,
+    "copies": 1,
+    "platforms": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "video": "https://video-atl3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQOtd-qmCAEaWmfxRiSJa54UfdHmLbz7bF4wuOY5vKqdU-p1iTNk8dzlJQfqrESmg4-hrLtdyJoZWV2J1oH_IxdBTDG7T2L0B8GpOmdOow.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-atl3-2.xx.fbcdn.net&_nc_ohc=9KJjig57iE4Q7kNvwGy3LVO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6NDY1MTY1MzgzNTEyMjY3MiwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4vGGr5Kfy1o9l-CWsqorzXWO03L4okyvyRlGLBx5zHW7Cr0sMPtBoeBYjR-WDp5QxdCuZVMc1wM5I3P8nH7efOx4v0V526FMunTQHTUxcBl6fe3zGQxEIczqWk&oh=00_AQV843s9IhEtR7p1sSYUrODLLs9RxxoNehdjeZFbjFDJug&oe=6B27B26C",
+    "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/920678939_3692335264263820_3371715349077835624_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1rbflYC5jXAQ7kNvwGp7xOk&_nc_oc=Adqn2ATzykUo9ZWHD9CjcfY5CFuQ7V53U5eo1TdiaXF-ELeD5En1KroiZ3AU8eUhsm0&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=O16GsiqNMM1bDLxCNtqBuQ&_nc_ss=70389&oh=00_AQXOFfyrVjKC4OwAmsy5M8rnwfgW90Wvd66jiAqaqKJgBw&oe=6B27A6FE",
+    "library": "https://www.facebook.com/ads/library/?id=1135220752209942",
+    "country": "AU"
    }
   ],
   "advertisers": [
@@ -1226,25 +1377,121 @@
     "domain": "uprootclean.com",
     "page": "Uproot Clean",
     "ads": 11,
-    "copies": 13,
+    "copies": 12,
     "oldest_days": 55,
     "newest_days": 15
    },
    {
+    "domain": "hoperings.com",
+    "page": "Hope Rings",
+    "ads": 7,
+    "copies": 9,
+    "oldest_days": 175,
+    "newest_days": 32
+   },
+   {
     "domain": "worthyalways.com",
     "page": "Worthy Always",
-    "ads": 3,
-    "copies": 3,
+    "ads": 6,
+    "copies": 6,
     "oldest_days": 435,
-    "newest_days": 387
+    "newest_days": 43
+   },
+   {
+    "domain": "cherishthese.com",
+    "page": "Cherish These",
+    "ads": 6,
+    "copies": 7,
+    "oldest_days": 214,
+    "newest_days": 23
+   },
+   {
+    "domain": "baby-knits.com",
+    "page": "Baby Knits",
+    "ads": 4,
+    "copies": 6,
+    "oldest_days": 642,
+    "newest_days": 551
    },
    {
     "domain": "skiguards.com",
     "page": "Skiguard.com",
-    "ads": 2,
-    "copies": 2,
+    "ads": 4,
+    "copies": 7,
     "oldest_days": 404,
     "newest_days": 404
+   },
+   {
+    "domain": "qomfortco.com",
+    "page": "Qomfort Co.",
+    "ads": 4,
+    "copies": 15,
+    "oldest_days": 254,
+    "newest_days": 91
+   },
+   {
+    "domain": "diy-artclub.com",
+    "page": "Diy Art Club",
+    "ads": 4,
+    "copies": 7,
+    "oldest_days": 132,
+    "newest_days": 49
+   },
+   {
+    "domain": "corazongiftco.com",
+    "page": "Elise Morrow",
+    "ads": 3,
+    "copies": 8,
+    "oldest_days": 702,
+    "newest_days": 542
+   },
+   {
+    "domain": "coverland.com",
+    "page": "Coverland Car & Seat Covers",
+    "ads": 3,
+    "copies": 3,
+    "oldest_days": 201,
+    "newest_days": 132
+   },
+   {
+    "domain": "magicjohn.com",
+    "page": "MAGIC JOHN",
+    "ads": 2,
+    "copies": 3,
+    "oldest_days": 547,
+    "newest_days": 519
+   },
+   {
+    "domain": "creative.lighting",
+    "page": "Creative.Lighting",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 488,
+    "newest_days": 302
+   },
+   {
+    "domain": "carmount.uk",
+    "page": "CARMOUNT",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 486,
+    "newest_days": 398
+   },
+   {
+    "domain": "evolvedchargers.com",
+    "page": "Evolved Chargers",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 410,
+    "newest_days": 410
+   },
+   {
+    "domain": "prayersong.com",
+    "page": "PrayerSong",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 382,
+    "newest_days": 382
    },
    {
     "domain": "mellowsleep.com",
@@ -1255,12 +1502,156 @@
     "newest_days": 120
    },
    {
+    "domain": "levidecupp.com",
+    "page": "Levide Therapy",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 323,
+    "newest_days": 276
+   },
+   {
+    "domain": "tireagent.com",
+    "page": "Tire Agent",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 291,
+    "newest_days": 127
+   },
+   {
+    "domain": "scentbird.com",
+    "page": "Scentbird",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 222,
+    "newest_days": 222
+   },
+   {
+    "domain": "heyoasis.com",
+    "page": "Oasis Lighting",
+    "ads": 2,
+    "copies": 5,
+    "oldest_days": 216,
+    "newest_days": 82
+   },
+   {
+    "domain": "koalacloth.com",
+    "page": "KoalaCloth",
+    "ads": 2,
+    "copies": 4,
+    "oldest_days": 196,
+    "newest_days": 196
+   },
+   {
+    "domain": "cookunity.com",
+    "page": "Fabio Viviani",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 168,
+    "newest_days": 168
+   },
+   {
+    "domain": "kurufootwear.com",
+    "page": "KURU Footwear",
+    "ads": 2,
+    "copies": 6,
+    "oldest_days": 151,
+    "newest_days": 147
+   },
+   {
+    "domain": "viktorias.com",
+    "page": "Viktorias",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 121,
+    "newest_days": 117
+   },
+   {
+    "domain": "m.uber.com",
+    "page": "Uber",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 55,
+    "newest_days": 55
+   },
+   {
+    "domain": "au-ren.com",
+    "page": "Auren",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 51,
+    "newest_days": 18
+   },
+   {
+    "domain": "factor75.com",
+    "page": "Factor_",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 47,
+    "newest_days": 47
+   },
+   {
+    "domain": "kindredpress.com",
+    "page": "Kindred Press",
+    "ads": 2,
+    "copies": 2,
+    "oldest_days": 19,
+    "newest_days": 19
+   },
+   {
+    "domain": "sienasleep.com",
+    "page": "Siena Sleep",
+    "ads": 1,
+    "copies": 2,
+    "oldest_days": 991,
+    "newest_days": 991
+   },
+   {
+    "domain": "cloudheadcollections.com",
+    "page": "Cloudhead Collections",
+    "ads": 1,
+    "copies": 1,
+    "oldest_days": 958,
+    "newest_days": 958
+   },
+   {
     "domain": "lifeinbox.co",
     "page": "LifeInbox",
     "ads": 1,
     "copies": 1,
     "oldest_days": 804,
     "newest_days": 804
+   },
+   {
+    "domain": "axzenia.com",
+    "page": "Axzenia",
+    "ads": 1,
+    "copies": 2,
+    "oldest_days": 775,
+    "newest_days": 775
+   },
+   {
+    "domain": "pawluxgems.com",
+    "page": "Paw Lux Gems",
+    "ads": 1,
+    "copies": 1,
+    "oldest_days": 763,
+    "newest_days": 763
+   },
+   {
+    "domain": "forge-wallet.com",
+    "page": "Forge Wallet Accessoires",
+    "ads": 1,
+    "copies": 4,
+    "oldest_days": 717,
+    "newest_days": 717
+   },
+   {
+    "domain": "julietstallwoodcakesandbiscuits.co.uk",
+    "page": "Juliet Stallwood Biscuits",
+    "ads": 1,
+    "copies": 1,
+    "oldest_days": 643,
+    "newest_days": 643
    },
    {
     "domain": "thatcove.com",
@@ -1271,169 +1662,857 @@
     "newest_days": 595
    },
    {
-    "domain": "baby-knits.com",
-    "page": "Baby Knits",
+    "domain": "darkacademias.com",
+    "page": "Darkacademiasus",
+    "ads": 1,
+    "copies": 1,
+    "oldest_days": 515,
+    "newest_days": 515
+   },
+   {
+    "domain": "masongenie.com",
+    "page": "Mason Genie",
     "ads": 1,
     "copies": 2,
-    "oldest_days": 562,
-    "newest_days": 562
+    "oldest_days": 509,
+    "newest_days": 509
    },
    {
-    "domain": "orelinajewelry.com",
-    "page": "Orélina Jewelry",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 453,
-    "newest_days": 453
-   },
-   {
-    "domain": "offer.rapidradios.com",
-    "page": "Rapid Radios",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 335,
-    "newest_days": 335
-   },
-   {
-    "domain": "motohorn.com",
-    "page": "MotoHorn",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 304,
-    "newest_days": 304
-   },
-   {
-    "domain": "levidecupp.com",
-    "page": "Levide Therapy",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 276,
-    "newest_days": 276
-   },
-   {
-    "domain": "mynexdrive.com",
-    "page": "NexDrive",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 242,
-    "newest_days": 242
-   },
-   {
-    "domain": "heyoasis.com",
-    "page": "Oasis Lighting",
-    "ads": 1,
-    "copies": 3,
-    "oldest_days": 216,
-    "newest_days": 216
-   },
-   {
-    "domain": "iconic-puzzles.com",
-    "page": "Iconic Puzzles",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 200,
-    "newest_days": 200
-   },
-   {
-    "domain": "pestie.com",
-    "page": "Pestie",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 194,
-    "newest_days": 194
-   },
-   {
-    "domain": "emma-sleep.in",
-    "page": "Emma Mattress",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 182,
-    "newest_days": 182
-   },
-   {
-    "domain": "cherishthese.com",
-    "page": "Cherish These",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 181,
-    "newest_days": 181
-   },
-   {
-    "domain": "kurufootwear.com",
-    "page": "KURU Footwear",
-    "ads": 1,
-    "copies": 3,
-    "oldest_days": 147,
-    "newest_days": 147
-   },
-   {
-    "domain": "scratchlight.com",
-    "page": "Scratchlight",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 146,
-    "newest_days": 146
-   },
-   {
-    "domain": "tireagent.com",
-    "page": "Tire Agent",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 127,
-    "newest_days": 127
-   },
-   {
-    "domain": "westmorebeauty.com",
-    "page": "Westmore Beauty",
+    "domain": "beautifulearthboutique.com",
+    "page": "Beautiful Earth Boutique",
     "ads": 1,
     "copies": 2,
-    "oldest_days": 127,
-    "newest_days": 127
+    "oldest_days": 472,
+    "newest_days": 472
    },
    {
-    "domain": "theflowerletters.com",
-    "page": "The Flower Letters",
-    "ads": 1,
-    "copies": 2,
-    "oldest_days": 120,
-    "newest_days": 120
-   },
-   {
-    "domain": "hoperings.com",
-    "page": "Hope Rings",
-    "ads": 1,
-    "copies": 2,
-    "oldest_days": 99,
-    "newest_days": 99
-   },
-   {
-    "domain": "getquietlab.com",
-    "page": "Better sleep",
+    "domain": "violegrace.com",
+    "page": "Viole Grace",
     "ads": 1,
     "copies": 1,
-    "oldest_days": 89,
-    "newest_days": 89
-   },
-   {
-    "domain": "universalyums.com",
-    "page": "Universal Yums",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 54,
-    "newest_days": 54
-   },
-   {
-    "domain": "kindredpress.com",
-    "page": "Kindred Press",
-    "ads": 1,
-    "copies": 1,
-    "oldest_days": 19,
-    "newest_days": 19
+    "oldest_days": 459,
+    "newest_days": 459
    }
   ]
  },
+ "google_trends": [
+  {
+   "geo": "US",
+   "term": "isabel may",
+   "traffic": "500+",
+   "news_title": "Isabel May shares how she got Tim McGraw to shatter during emotional '1883' death scene",
+   "news_url": "https://www.foxnews.com/outkick-culture/isabel-may-shares-how-she-got-tim-mcgraw-shatter-emotional-1883-death-scene",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=isabel%20may"
+  },
+  {
+   "geo": "US",
+   "term": "sunshine protection act blocked",
+   "traffic": "200+",
+   "news_title": "Rick Scott isn’t giving up his crusade to ‘lock the clock’",
+   "news_url": "https://www.politico.com/live-updates/2026/12/15/congress/scott-fails-to-lock-the-clock-01212584",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=sunshine%20protection%20act%20blocked"
+  },
+  {
+   "geo": "US",
+   "term": "panthers vs bruins",
+   "traffic": "5000+",
+   "news_title": "Need to Know: Bruins vs. Panthers | Boston Bruins",
+   "news_url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-panthers-x2409",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=panthers%20vs%20bruins"
+  },
+  {
+   "geo": "US",
+   "term": "lightning vs penguins",
+   "traffic": "2000+",
+   "news_title": "Nuts & Bolts: Rematch against the Pens",
+   "news_url": "https://www.nhl.com/lightning/news/nuts-bolts-rematch-against-the-pens-dec-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=lightning%20vs%20penguins"
+  },
+  {
+   "geo": "US",
+   "term": "rangers vs devils",
+   "traffic": "1000+",
+   "news_title": "Rangers at Devils projected lineups",
+   "news_url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-preview-december-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=rangers%20vs%20devils"
+  },
+  {
+   "geo": "US",
+   "term": "hurricanes vs blue jackets",
+   "traffic": "1000+",
+   "news_title": "Projected Lineup: December 15 at Columbus",
+   "news_url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-15-at-columbus",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=hurricanes%20vs%20blue%20jackets"
+  },
+  {
+   "geo": "US",
+   "term": "flames vs sabres",
+   "traffic": "1000+",
+   "news_title": "Flames' Jonathan Huberdeau (hip) to make season debut Tuesday",
+   "news_url": "https://www.espn.com/nhl/story/_/id/50790959/flames-huberdeau-hip-surgery-make-season-debut",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=flames%20vs%20sabres"
+  },
+  {
+   "geo": "US",
+   "term": "house defense bill vote fails",
+   "traffic": "1000+",
+   "news_title": "Pentagon policy bill goes down in flames",
+   "news_url": "https://www.politico.com/news/2026/12/15/pentagon-ndaa-fail-01212915",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=house%20defense%20bill%20vote%20fails"
+  },
+  {
+   "geo": "US",
+   "term": "valerie bertinelli",
+   "traffic": "200+",
+   "news_title": "Valerie Bertinelli Shares Sweet 1990s Vacation Photo Alongside Young Son Wolfgang Van Halen",
+   "news_url": "https://people.com/valerie-bertinelli-shares-sweet-throwback-photo-with-son-wolfgang-12382927",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=valerie%20bertinelli"
+  },
+  {
+   "geo": "US",
+   "term": "anthropic ceo frontier ai risks",
+   "traffic": "200+",
+   "news_title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says",
+   "news_url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=anthropic%20ceo%20frontier%20ai%20risks"
+  },
+  {
+   "geo": "GB",
+   "term": "denis villeneuve",
+   "traffic": "100+",
+   "news_title": "« Dune. Troisième partie » : la saga de Denis Villeneuve s’ensable dans un final monumental",
+   "news_url": "https://www.lemonde.fr/culture/article/2026/12/15/dune-troisieme-partie-la-saga-de-denis-villeneuve-s-ensable-dans-un-final-monumental_6821855_3246.html",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=denis%20villeneuve"
+  },
+  {
+   "geo": "GB",
+   "term": "meghan, duchess of sussex",
+   "traffic": "20000+",
+   "news_title": "Prince Harry and Meghan Markle unveil family portrait for their annual Christmas card",
+   "news_url": "https://www.independent.co.uk/news/uk/home-news/prince-harry-meghan-markle-christmas-card-family-portrait-b3103174.html",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=meghan%2C%20duchess%20of%20sussex"
+  },
+  {
+   "geo": "GB",
+   "term": "the sticks netflix",
+   "traffic": "100+",
+   "news_title": "Michelle Monaghan Leads a High School Hockey Team Following Tragedy in First Trailer for ‘The Sticks’",
+   "news_url": "https://www.hollywoodreporter.com/tv/tv-news/the-sticks-hockey-drama-netflix-trailer-1236776638/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=the%20sticks%20netflix"
+  },
+  {
+   "geo": "GB",
+   "term": "alejandro balde",
+   "traffic": "100+",
+   "news_title": "Mendes: \"Lamine es el mejor del mundo con mucha diferencia sobre el siguiente\"",
+   "news_url": "https://www.marca.com/futbol/barcelona/2026/12/14/mendes-hay-clubes-esperando-balde.html",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=alejandro%20balde"
+  },
+  {
+   "geo": "GB",
+   "term": "greta gerwig",
+   "traffic": "100+",
+   "news_title": "A majestic Aslan is front and center in new Magician’s Nephew trailer",
+   "news_url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=greta%20gerwig"
+  },
+  {
+   "geo": "GB",
+   "term": "john ramsey",
+   "traffic": "100+",
+   "news_title": "Where JonBenét Ramsey’s Family Is Now As Her Father Continues To Search For Her Killer",
+   "news_url": "https://www.forbes.com/sites/monicamercuri/2026/12/11/where-jonbent-ramseys-family-is-now-as-her-father-continues-to-search-for-her-killer/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=john%20ramsey"
+  },
+  {
+   "geo": "GB",
+   "term": "marco rubio",
+   "traffic": "200+",
+   "news_title": "G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine",
+   "news_url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=marco%20rubio"
+  },
+  {
+   "geo": "GB",
+   "term": "multipail bucket",
+   "traffic": "100+",
+   "news_title": "The Multipail: how the world went wild for a new kind of bucket",
+   "news_url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/the-multipail-how-the-world-went-wild-for-a-new-kind-of-bucket",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=multipail%20bucket"
+  },
+  {
+   "geo": "GB",
+   "term": "sevilla",
+   "traffic": "100+",
+   "news_title": "Cartagena 1 (0-2) 1 Sevilla: resumen, goles y resultado",
+   "news_url": "https://as.com/futbol/copa_del_rey/cartagena-sevilla-en-directo-dieciseisavos-de-final-de-la-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=sevilla"
+  },
+  {
+   "geo": "GB",
+   "term": "labour mp adam jogee",
+   "traffic": "2000+",
+   "news_title": "Labour MP asked to leave Commons for wearing jeans",
+   "news_url": "https://www.telegraph.co.uk/news/2026/12/15/labour-mp-kicked-commons-jeans/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=labour%20mp%20adam%20jogee"
+  },
+  {
+   "geo": "CA",
+   "term": "feu",
+   "traffic": "200+",
+   "news_title": "Un chauffe-eau à l’origine d’un feu d’habitation dans le Sud-Sarthe, une vingtaine de pompiers mobilisés",
+   "news_url": "https://www.ouest-france.fr/faits-divers/incendie/un-chauffe-eau-a-lorigine-dun-feu-dhabitation-dans-le-sud-sarthe-une-vingtaine-de-pompiers-mobilises-bb6957fe-f8cf-11f1-bc35-f5b0b2963f67",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=feu"
+  },
+  {
+   "geo": "CA",
+   "term": "will ferrell",
+   "traffic": "100+",
+   "news_title": "Tuscaloosa Christian School principal dresses as Will Ferrell’s ‘Elf’ character",
+   "news_url": "https://www.wbrc.com/2026/12/14/tuscaloosa-christian-school-principal-dresses-will-ferrells-elf-character/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=will%20ferrell"
+  },
+  {
+   "geo": "CA",
+   "term": "prince harry meghan markle",
+   "traffic": "1000+",
+   "news_title": "Meghan Markle and Prince Harry Reveal Christmas Card with Rare New Photo of Prince Archie and Princess Lilibet",
+   "news_url": "https://people.com/meghan-markle-prince-harry-reveal-christmas-card-new-photo-prince-archie-princess-lilibet-12382100",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=prince%20harry%20meghan%20markle"
+  },
+  {
+   "geo": "CA",
+   "term": "lightning vs penguins",
+   "traffic": "500+",
+   "news_title": "Lightning at Penguins projected lineups",
+   "news_url": "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-preview-december-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=lightning%20vs%20penguins"
+  },
+  {
+   "geo": "CA",
+   "term": "panthers vs bruins",
+   "traffic": "1000+",
+   "news_title": "NHL On Tap: Marchand pays second visit to Boston with Panthers",
+   "news_url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=panthers%20vs%20bruins"
+  },
+  {
+   "geo": "CA",
+   "term": "hurricanes vs blue jackets",
+   "traffic": "200+",
+   "news_title": "Hurricanes at Blue Jackets projected lineups",
+   "news_url": "https://www.nhl.com/news/carolina-hurricanes-columbus-blue-jackets-game-preview-december-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=hurricanes%20vs%20blue%20jackets"
+  },
+  {
+   "geo": "CA",
+   "term": "flames vs sabres",
+   "traffic": "500+",
+   "news_title": "Huberdeau to make season debut for Flames at Sabres",
+   "news_url": "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=flames%20vs%20sabres"
+  },
+  {
+   "geo": "CA",
+   "term": "britney spears",
+   "traffic": "500+",
+   "news_title": "Justin Timberlake was ‘angry’ to be asked about Britney Spears after her memoir, doc director says",
+   "news_url": "https://ew.com/why-justin-timberlake-angry-asked-about-britney-spears-doc-12380557",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=britney%20spears"
+  },
+  {
+   "geo": "CA",
+   "term": "olivia kim quinn",
+   "traffic": "100+",
+   "news_title": "‘We need justice’: Mother mourns daughter killed by off-duty federal officer in San Francisco",
+   "news_url": "https://www.latimes.com/california/story/2026-12-13/olivia-kim-quinn-mourned-san-francisco",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=olivia%20kim%20quinn"
+  },
+  {
+   "geo": "CA",
+   "term": "ncis",
+   "traffic": "200+",
+   "news_title": "NCIS: New York Takes Holiday Break—New Episodes Return January 12, 2027",
+   "news_url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/ncis-york-takes-holiday-break-183100784.html",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=ncis"
+  },
+  {
+   "geo": "AU",
+   "term": "mohammad khatami",
+   "traffic": "100+",
+   "news_title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+   "news_url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=mohammad%20khatami"
+  },
+  {
+   "geo": "AU",
+   "term": "bread",
+   "traffic": "100+",
+   "news_title": "Bread recalled after aluminum fragments found. See affected products",
+   "news_url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/15/breads-recalled-over-aluminum-contamination-see-products/93242818007/",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bread"
+  },
+  {
+   "geo": "AU",
+   "term": "queen mary princess josephine engagement",
+   "traffic": "100+",
+   "news_title": "Like mother, like daughter: Queen Mary and Josephine stun",
+   "news_url": "https://www.dailytelegraph.com.au/entertainment/celebrity-life/royals/queen-mary-shines-at-danish-christmas-concert/news-story/364ed7856d36fd04b4d500e3e6eb6218",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=queen%20mary%20princess%20josephine%20engagement"
+  },
+  {
+   "geo": "AU",
+   "term": "oba femi",
+   "traffic": "200+",
+   "news_title": "The Vision's Future Being Discussed Following Bronson Reed's Death",
+   "news_url": "https://www.si.com/fannation/wrestling/wwe/the-vision-future-being-discussed-following-bronson-reed-death",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=oba%20femi"
+  },
+  {
+   "geo": "AU",
+   "term": "adelaide test",
+   "traffic": "100+",
+   "news_title": "Swepson's evolution puts spinner on cusp of 19-year first",
+   "news_url": "https://www.cricket.com.au/news/4623929/spinners-swepson-kuhnemann-australia-new-zealand-second-test-adelaide",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=adelaide%20test"
+  },
+  {
+   "geo": "AU",
+   "term": "sydney",
+   "traffic": "100+",
+   "news_title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+   "news_url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=sydney"
+  },
+  {
+   "geo": "AU",
+   "term": "antequera vs villarreal",
+   "traffic": "100+",
+   "news_title": "Antequera vs Villarreal: Copa del Rey stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/c6q8l1gqnxj9t",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=antequera%20vs%20villarreal"
+  },
+  {
+   "geo": "AU",
+   "term": "king charles unscripted speech remarks",
+   "traffic": "200+",
+   "news_title": "King Charles Voices His Frustration in Rare Unscripted Moment: ‘I’m Fed Up with Talking’",
+   "news_url": "https://people.com/king-charles-voices-frustration-rare-unscripted-moment-fed-up-with-talking-12379496",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=king%20charles%20unscripted%20speech%20remarks"
+  },
+  {
+   "geo": "AU",
+   "term": "sydney sixers beat brisbane heat",
+   "traffic": "200+",
+   "news_title": "‘Absolute calamity’: Marnus run out in farcical fashion",
+   "news_url": "https://www.nine.com.au/sport/cricket/news-bbl-marnus-labuschagne-run-out-video-sydney-sixers-brisbane-heat-result-jack-edwards-josh-philippe-innings-20261215-p61mqx.html",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=sydney%20sixers%20beat%20brisbane%20heat"
+  },
+  {
+   "geo": "AU",
+   "term": "dow jones industrial average",
+   "traffic": "200+",
+   "news_title": "Morning Wrap: ASX 200 to fall, S&P 500 wobbles and Dow flips negative for 2026",
+   "news_url": "https://www.marketindex.com.au/news/morning-wrap-asx-200-to-fall-s-and-p-500-wobbles-and-dow-flips-negative",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=dow%20jones%20industrial%20average"
+  },
+  {
+   "geo": "DE",
+   "term": "melina bauer sucht frau 2026",
+   "traffic": "500+",
+   "news_title": "Folge 12 - Bauer sucht Frau - Staffel 22",
+   "news_url": "https://plus.rtl.de/bauer-sucht-frau-p_2412/video/folge-12-c_2229807",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=melina%20bauer%20sucht%20frau%202026"
+  },
+  {
+   "geo": "DE",
+   "term": "rotten tomatoes",
+   "traffic": "100+",
+   "news_title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+   "news_url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=rotten%20tomatoes"
+  },
+  {
+   "geo": "DE",
+   "term": "kyle anderson",
+   "traffic": "1000+",
+   "news_title": "Game Recap: Hornets 110, Raptors 99 (Dec. 14)",
+   "news_url": "https://www.nba.com/watch/video/game-recap-hornets-110-raptors-99-dec-14",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=kyle%20anderson"
+  },
+  {
+   "geo": "DE",
+   "term": "hamid mossadegh",
+   "traffic": "500+",
+   "news_title": "Zwischen Hypercars und Crash: Hamid Mossadeghs riskantes Leben im Luxus",
+   "news_url": "https://www.braunschweiger-zeitung.de/wirtschaft/Presseportal/article413918318/zwischen-hypercars-und-crash-hamid-mossadeghs-riskantes-leben-im-luxus.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=hamid%20mossadegh"
+  },
+  {
+   "geo": "DE",
+   "term": "maik meuser",
+   "traffic": "200+",
+   "news_title": "Nachfolgerin für Maik Meuser beim \"RTL Nachtjournal\" gefunden",
+   "news_url": "https://m.dwdl.de/a/108957",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=maik%20meuser"
+  },
+  {
+   "geo": "DE",
+   "term": "daniel radcliffe",
+   "traffic": "200+",
+   "news_title": "Daniel Radcliffe Gave This One Key Piece of Advice to New Harry Potter Dominic McLaughlin (Exclusive)",
+   "news_url": "https://people.com/daniel-radcliffe-gave-key-piece-advice-new-harry-potter-dominic-mclaughlin-exclusive-12363048",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=daniel%20radcliffe"
+  },
+  {
+   "geo": "DE",
+   "term": "mindestlohn 2027",
+   "traffic": "200+",
+   "news_title": "Der britische Mindestlohn wird im April 2027 erneut steigen: So hoch wird dein Monatslohn sein",
+   "news_url": "https://secretldn.com/de/der-britische-mindestlohn-steigt-im-april-2027-erneut-monatslohn/",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=mindestlohn%202027"
+  },
+  {
+   "geo": "DE",
+   "term": "markus lanz heute gäste zdf",
+   "traffic": "500+",
+   "news_title": "Markus Lanz am heutigen Dienstag, 15.12. – die Talk-Gäste",
+   "news_url": "https://www.stern.de/kultur/tv/markus-lanz-am-heutigen-dienstag--15-12----die-talk-gaeste-38703932.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=markus%20lanz%20heute%20g%C3%A4ste%20zdf"
+  },
+  {
+   "geo": "DE",
+   "term": "peter wright",
+   "traffic": "200+",
+   "news_title": "Two-time world champion Peter Wright on proving doubters wrong",
+   "news_url": "https://www.bbc.com/sport/darts/videos/cx1l0y3pemzlo",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=peter%20wright"
+  },
+  {
+   "geo": "DE",
+   "term": "nvda",
+   "traffic": "100+",
+   "news_title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+   "news_url": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=nvda"
+  }
+ ],
+ "competitors": [
+  {
+   "domain": "diy-artclub.com",
+   "url": "https://diy-artclub.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 500,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "6 Mini Paintings - Cats on Chore Duty Set",
+     "handle": "6-mini-paintings-cats-on-chore-duty-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2246_-_Cats_on_Chore_Duty_Set.png?v=1796621750",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-cats-on-chore-duty-set"
+    },
+    {
+     "title": "6 Mini Paintings - China River Postcards Set",
+     "handle": "6-mini-paintings-china-river-postcards-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2248_-_China_River_Postcards_Set.png?v=1796621751",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-china-river-postcards-set"
+    },
+    {
+     "title": "6 Mini Paintings - Cherry Sweethearts Set",
+     "handle": "6-mini-paintings-cherry-sweethearts-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2247_-_Cherry_Sweethearts_Set.png?v=1796621751",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-cherry-sweethearts-set"
+    },
+    {
+     "title": "6 Mini Paintings - Citrus Mahjong Club Set",
+     "handle": "6-mini-paintings-citrus-mahjong-club-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2249_-_Citrus_Mahjong_Club_Set.png?v=1796621750",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-citrus-mahjong-club-set"
+    },
+    {
+     "title": "6 Mini Paintings - Cobalt Sunday Market Set",
+     "handle": "6-mini-paintings-cobalt-sunday-market-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2250_-_Cobalt_Sunday_Market_Set.png?v=1796621751",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-cobalt-sunday-market-set"
+    },
+    {
+     "title": "6 Mini Paintings - Cold Drinks, Warm Days Set",
+     "handle": "6-mini-paintings-cold-drinks-warm-days-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2251_-_Cold_Drinks_Warm_Days_Set.png?v=1796621751",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-cold-drinks-warm-days-set"
+    },
+    {
+     "title": "6 Mini Paintings - Cool Critters in Shades Set",
+     "handle": "6-mini-paintings-cool-critters-in-shades-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2253_-_Cool_Critters_in_Shades_Set.png?v=1796621752",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-cool-critters-in-shades-set"
+    },
+    {
+     "title": "6 Mini Paintings - Conservatory Cats Set",
+     "handle": "6-mini-paintings-conservatory-cats-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2252_-_Conservatory_Cats_Set.png?v=1796621752",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-conservatory-cats-set"
+    },
+    {
+     "title": "6 Mini Paintings - Creole Cottages in Bloom Set",
+     "handle": "6-mini-paintings-creole-cottages-in-bloom-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2254_-_Creole_Cottages_in_Bloom_Set.png?v=1796621751",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-creole-cottages-in-bloom-set"
+    },
+    {
+     "title": "6 Mini Paintings - Dachshund Valentines Set",
+     "handle": "6-mini-paintings-dachshund-valentines-set",
+     "price": 34.95,
+     "compare_at": 90.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2255_-_Dachshund_Valentines_Set.png?v=1796621752",
+     "type": "Mini Paintings",
+     "link": "https://diy-artclub.com/products/6-mini-paintings-dachshund-valentines-set"
+    }
+   ]
+  },
+  {
+   "domain": "magicjohn.com",
+   "url": "https://magicjohn.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 112,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "iPhone Duo Matte Case & AR-HD Screen Protector Set",
+     "handle": "iphone-duo-matte-case-ar-hd-screen-protector-set",
+     "price": 49.99,
+     "compare_at": null,
+     "created": "2026-12-09",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/Duo-Set-3-4.jpg?v=1793684677",
+     "type": "Phone Case",
+     "link": "https://magicjohn.com/products/iphone-duo-matte-case-ar-hd-screen-protector-set"
+    },
+    {
+     "title": "iPhone Duo Matte Case & AR-Privacy Screen Protector Set",
+     "handle": "iphone-duo-matte-case-ar-privacy-screen-protector-set",
+     "price": 49.99,
+     "compare_at": null,
+     "created": "2026-12-09",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/Duo-Set-3-1.jpg?v=1793684677",
+     "type": "Phone Case",
+     "link": "https://magicjohn.com/products/iphone-duo-matte-case-ar-privacy-screen-protector-set"
+    },
+    {
+     "title": "iPhone 17 K130 Full Protection Magnetic Stand Case",
+     "handle": "iphone-17-k130-full-protection-magnetic-stand-case",
+     "price": 29.99,
+     "compare_at": null,
+     "created": "2026-12-03",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/17-K130-2.png?v=1796350140",
+     "type": "Phone Case",
+     "link": "https://magicjohn.com/products/iphone-17-k130-full-protection-magnetic-stand-case"
+    },
+    {
+     "title": "MAGIC JOHN E-Gift Card",
+     "handle": "magic-john-e-gift-card",
+     "price": 50.0,
+     "compare_at": null,
+     "created": "2026-11-30",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/MAGIC-JOHN-E-Gift-Card-50-Black.png?v=1796198892",
+     "type": null,
+     "link": "https://magicjohn.com/products/magic-john-e-gift-card"
+    },
+    {
+     "title": "Nintendo Switch 2 HD Screen Protector",
+     "handle": "nintendo-switch-2-hd-screen-protector",
+     "price": 26.99,
+     "compare_at": 30.99,
+     "created": "2026-11-27",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/1_7e4b0f1c-af99-490f-b31f-b209c048f568.png?v=1752934487",
+     "type": "Screen Protector",
+     "link": "https://magicjohn.com/products/nintendo-switch-2-hd-screen-protector"
+    },
+    {
+     "title": "Apple Watch Ultra 1/2/3/4 Screen Protector",
+     "handle": "apple-watch-ultra-screen-protector",
+     "price": 19.99,
+     "compare_at": 13.99,
+     "created": "2026-11-24",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/M66-3.jpg?v=1795592450",
+     "type": "Screen Protector",
+     "link": "https://magicjohn.com/products/apple-watch-ultra-screen-protector"
+    },
+    {
+     "title": "iPhone 17 K6 Camera Cover Stand Case",
+     "handle": "iphone-17-k6-camera-cover-stand-case",
+     "price": 12.99,
+     "compare_at": 38.99,
+     "created": "2026-11-22",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/17-K6-m1.png?v=1795773316",
+     "type": "Phone Case",
+     "link": "https://magicjohn.com/products/iphone-17-k6-camera-cover-stand-case"
+    },
+    {
+     "title": "iPhone Duo Sapphire Camera Lens Protector",
+     "handle": "iphone-duo-sapphire-camera-lens-protector",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-11-17",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/M47-Duo-B1.jpg?v=1794982056",
+     "type": "Lens Protector",
+     "link": "https://magicjohn.com/products/iphone-duo-sapphire-camera-lens-protector"
+    },
+    {
+     "title": "iPhone 17 Gen 2 Matte Screen Protector",
+     "handle": "iphone-17-gen-2-matte-screen-protector",
+     "price": 26.99,
+     "compare_at": null,
+     "created": "2026-11-16",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/18-M63-10.png?v=1794980510",
+     "type": "Screen Protector",
+     "link": "https://magicjohn.com/products/iphone-17-gen-2-matte-screen-protector"
+    },
+    {
+     "title": "iPad Mini M62 Easy Install Screen Protector",
+     "handle": "ipad-mini-m62-easy-install-screen-protector",
+     "price": 32.99,
+     "compare_at": 21.99,
+     "created": "2026-11-16",
+     "image": "https://cdn.shopify.com/s/files/1/0612/9241/3147/files/M62-1.jpg?v=1791785463",
+     "type": "Screen Protector",
+     "link": "https://magicjohn.com/products/ipad-mini-m62-easy-install-screen-protector"
+    }
+   ]
+  },
+  {
+   "domain": "worthyalways.com",
+   "url": "https://worthyalways.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 84,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "Breathe You've Got This Bracelet",
+     "handle": "breathe-youve-got-this-bracelet",
+     "price": 24.95,
+     "compare_at": 40.0,
+     "created": "2026-12-13",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/breathe-youve-got-this-bracelet-01-v3.jpg?v=1797300123",
+     "type": "bracelet",
+     "link": "https://worthyalways.com/products/breathe-youve-got-this-bracelet"
+    },
+    {
+     "title": "Dino Chomp Hauler Truck Set",
+     "handle": "dino-chomp-hauler-truck-set",
+     "price": 89.95,
+     "compare_at": 180.0,
+     "created": "2026-11-27",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/wa-dino-chomp-hauler-truck-set-1.jpg?v=1795837137",
+     "type": "toy",
+     "link": "https://worthyalways.com/products/dino-chomp-hauler-truck-set"
+    },
+    {
+     "title": "Color Rush Ring Stacking Race Game",
+     "handle": "color-rush-ring-stacking-race-game",
+     "price": 39.95,
+     "compare_at": 99.9,
+     "created": "2026-11-27",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/wa-color-rush-ring-stacking-race-game-1.jpg?v=1795837137",
+     "type": "game",
+     "link": "https://worthyalways.com/products/color-rush-ring-stacking-race-game"
+    },
+    {
+     "title": "Dual Light-Up Sword",
+     "handle": "dual-light-up-sword",
+     "price": 59.95,
+     "compare_at": 120.0,
+     "created": "2026-11-27",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/wa-dual-light-up-sword-3.jpg?v=1795837423",
+     "type": "toy",
+     "link": "https://worthyalways.com/products/dual-light-up-sword"
+    },
+    {
+     "title": "Farty Unicorn Go-Fish Card Game",
+     "handle": "farty-unicorn-go-fish-card-game",
+     "price": 24.95,
+     "compare_at": 49.9,
+     "created": "2026-11-27",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/wa-farty-unicorn-go-fish-card-game-g01_5f16575c-fb2b-4213-ba50-56c0a9367a58.jpg?v=1795840242",
+     "type": "game",
+     "link": "https://worthyalways.com/products/farty-unicorn-go-fish-card-game"
+    },
+    {
+     "title": "To My Sister Puzzle Plaque",
+     "handle": "to-my-sister-puzzle-plaque",
+     "price": 24.95,
+     "compare_at": 50.0,
+     "created": "2026-11-18",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/to-my-sister-puzzle-plaque-1.jpg?v=1795053954",
+     "type": "plaque",
+     "link": "https://worthyalways.com/products/to-my-sister-puzzle-plaque"
+    },
+    {
+     "title": "I Love You Blanket",
+     "handle": "i-love-you-blanket",
+     "price": 39.95,
+     "compare_at": 120.0,
+     "created": "2026-11-18",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/i-love-you-blanket-1.jpg?v=1795054477",
+     "type": "blanket",
+     "link": "https://worthyalways.com/products/i-love-you-blanket"
+    },
+    {
+     "title": "Red Cardinal Bird Bracelet (Holy Water)",
+     "handle": "red-cardinal-bird-bracelet-holy-water",
+     "price": 24.95,
+     "compare_at": 50.0,
+     "created": "2026-11-18",
+     "image": "https://cdn.shopify.com/s/files/1/0842/1615/2369/files/red-cardinal-bird-bracelet-gold_5ff16d3d-d2f5-4130-b55d-6f487097af92.jpg?v=1795053605",
+     "type": "bracelet",
+     "link": "https://worthyalways.com/products/red-cardinal-bird-bracelet-holy-water"
+    }
+   ]
+  },
+  {
+   "domain": "uprootclean.com",
+   "url": "https://uprootclean.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 101,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "hoperings.com",
+   "url": "https://hoperings.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 500,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "cherishthese.com",
+   "url": "https://cherishthese.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 500,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "baby-knits.com",
+   "url": "https://baby-knits.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 72,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "skiguards.com",
+   "url": "https://skiguards.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 14,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "qomfortco.com",
+   "url": "https://qomfortco.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 19,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "corazongiftco.com",
+   "url": "https://corazongiftco.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 27,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "creative.lighting",
+   "url": "https://creative.lighting",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 316,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  },
+  {
+   "domain": "evolvedchargers.com",
+   "url": "https://evolvedchargers.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-16",
+   "products_count": 68,
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": []
+  }
+ ],
  "meta": {
-  "errors": [],
-  "skipped": []
+  "errors": [
+   "tiktok: 'str' object has no attribute 'get'",
+   "reddit: r/shutupandtakemymoney: HTTP Error 403: Blocked; r/INEEDIT: HTTP Error 403: Blocked; r/DidntKnowIWantedThat: HTTP Error 403: Blocked"
+  ],
+  "skipped": [],
+  "instagram_count": 24,
+  "tiktok_count": 32,
+  "ads_count": 160,
+  "google_trends_count": 50,
+  "reddit_count": 0,
+  "competitors_count": 12
  }
 }
