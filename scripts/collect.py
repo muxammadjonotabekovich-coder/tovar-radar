@@ -165,11 +165,13 @@ def feed_instagram(items):
         views = i.get("videoPlayCount") or i.get("videoViewCount") or i.get("igPlayCount")
         out.append({
             "url": i.get("url"),
-            "image": i.get("displayUrl"),
+            "image": i.get("displayUrl") or ((i.get("images") or [None])[0]),
+            "video": i.get("videoUrl"),
             "caption": (i.get("caption") or "")[:220],
             "views": views,
             "likes": i.get("likesCount"),
             "comments": i.get("commentsCount"),
+            "shares": i.get("sharesCount"),
             "author": i.get("ownerUsername"),
             "posted": (i.get("timestamp") or "")[:10] or None,
             "age_days": days_since(i.get("timestamp")),
@@ -207,12 +209,16 @@ def rank_videos(rows):
     for r in rows:
         age = max(1, r.get("age_days") or 30)
         r["views_per_day"] = int((r.get("views") or 0) / age)
+        # ko'rish soni yo'q bo'lsa, like bo'yicha saralash (taxminan 1 like = 25 ko'rish)
+        r["_rank"] = r["views_per_day"] or int((r.get("likes") or 0) * 25 / age)
     rows = [r for r in rows if r.get("url")]
     seen, uniq = set(), []
-    for r in sorted(rows, key=lambda r: r["views_per_day"], reverse=True):
+    for r in sorted(rows, key=lambda r: r["_rank"], reverse=True):
         if r["url"] not in seen:
             seen.add(r["url"])
             uniq.append(r)
+    for r in uniq:
+        r.pop("_rank", None)
     return uniq
 
 

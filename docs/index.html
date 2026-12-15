@@ -128,6 +128,36 @@
   .scn .kv { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; margin-top: 8px; font-size: 14px; }
   .scn .kv span:nth-child(odd) { color: var(--hint); }
   .scn .kv span:nth-child(even) { font-weight: 700; text-align: right; }
+
+  /* ---------- animatsiya */
+  @keyframes rise { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+  @keyframes slideIn { from { opacity: 0; transform: translateX(22px); } to { opacity: 1; transform: none; } }
+  @keyframes slideBack { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { 0% { transform: scale(.6); opacity: 0; } 70% { transform: scale(1.08); } 100% { transform: scale(1); opacity: 1; } }
+  @keyframes shimmer { from { background-position: -320px 0; } to { background-position: 320px 0; } }
+  @keyframes wave { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-10deg); } 75% { transform: rotate(10deg); } }
+  @keyframes grow { from { width: 0; } }
+  .anim > *, .anim .grid > * { animation: rise .42s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * 45ms); }
+  .anim.fwd > *:first-child { animation-name: slideIn; }
+  .anim.back > *:first-child { animation-name: slideBack; }
+  .score { animation: pop .5s cubic-bezier(.3,1.4,.5,1) both; animation-delay: .25s; }
+  .bar i { animation: grow .8s cubic-bezier(.2,.8,.2,1) both; }
+  .tile { transition: transform .15s ease, box-shadow .2s ease; }
+  .tile:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .tile:active { transform: scale(.96); opacity: 1; }
+  .tile:hover .em { animation: wave .6s ease; }
+  .tile .em { display: inline-block; }
+  .card { transition: transform .15s ease; }
+  .seg button { transition: background .2s ease, color .2s ease, transform .1s ease; }
+  .seg button:active, .back:active, a.lnk:active { transform: scale(.95); }
+  details[open] > *:not(summary) { animation: rise .3s ease both; }
+  img { transition: opacity .35s ease; }
+  img.ld { opacity: 0; }
+  .skel { height: 96px; border-radius: var(--radius);
+    background: linear-gradient(90deg, var(--bg) 0, var(--bg2) 50%, var(--bg) 100%) var(--bg);
+    background-size: 640px 100%; animation: shimmer 1.2s linear infinite; }
+  .skel.s { height: 60px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -138,7 +168,7 @@
     <select id="date" aria-label="Sana"></select>
   </div>
 </header>
-<main id="view"><div class="empty">Yuklanmoqda…</div></main>
+<main id="view"><div class="skel s"></div><div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div><div class="skel"></div><div class="skel"></div></main>
 
 <script>
 const tg = window.Telegram && window.Telegram.WebApp;
@@ -163,7 +193,10 @@ const money0 = (v) => (v === null || v === undefined || isNaN(v)) ? "—" : "$" 
 const big = (n) => !n ? "—" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : n;
 const scoreColor = (t) => t >= 70 ? "var(--good)" : t >= 50 ? "var(--mid)" : "var(--low)";
 const lnk = (url, title) => url ? `<a class="lnk" href="#" data-url="${esc(url)}">${esc(title || "Ochish")} ›</a>` : "";
-const img = (src, cls = "thumb") => src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : "";
+// Instagram/TikTok rasmlari tez va ishonchli ochilishi uchun kichraytirib (wsrv.nl orqali) olinadi
+const px = (u, w = 200, h = 260) => !u ? "" : /fbcdn\.net/.test(u) ? u : `https://wsrv.nl/?url=${encodeURIComponent(u)}&w=${w}&h=${h}&fit=cover&output=webp`;
+const IMG_ERR = "if(this.dataset.raw&&this.src!==this.dataset.raw){this.src=this.dataset.raw}else{this.style.display='none'}";
+const img = (src, cls = "thumb") => src ? `<img class="${cls} ld" src="${esc(px(src))}" data-raw="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="this.classList.remove('ld')" onerror="${IMG_ERR}">` : "";
 const chip = (t, cls = "") => t ? `<span class="chip ${cls}">${esc(t)}</span>` : "";
 const empty = (t) => `<div class="card empty">${t}</div>`;
 const intro = (t) => `<div class="card intro">${t}</div>`;
@@ -328,14 +361,16 @@ function sectionFromReport(key) {
 /* ------------------------------------------------ videolar */
 
 function videoCard(v) {
+  const thumb = v.image ? img(v.image, "thumb v")
+    : v.video ? `<video class="thumb v" style="margin:0" muted playsinline preload="metadata" src="${esc(v.video)}#t=0.5"></video>` : "";
   return `<article class="card"><div class="row">
-      ${img(v.image, "thumb v")}
+      ${thumb}
       <div style="flex:1;min-width:0">
         <div class="sub">${esc(v.author ? "@" + v.author : "")}${v.posted ? " · " + uzDate(v.posted) : ""}</div>
         <p style="margin:4px 0 0">${esc(v.caption || "")}</p>
         <div class="chips">
-          ${chip("👁 " + big(v.views))}
-          ${chip("⚡ kuniga " + big(v.views_per_day), "g")}
+          ${v.views ? chip("👁 " + big(v.views)) : ""}
+          ${v.views_per_day ? chip("⚡ kuniga " + big(v.views_per_day), "g") : ""}
           ${v.age_days != null ? chip(v.age_days + " kun oldin") : ""}
           ${v.likes ? chip("❤️ " + big(v.likes)) : ""}
           ${v.shares ? chip("↗ " + big(v.shares)) : ""}
@@ -458,7 +493,7 @@ function renderGoogle() {
   if (!rows.length) return html;
   const geos = ["ALL", ...new Set(rows.map((r) => r.geo))];
   const list = rows.filter((r) => state.gt === "ALL" || r.geo === state.gt);
-  html += `<div class="seg">${geos.map((g) => `<button class="${state.gt === g ? "on" : ""}" onclick="state.gt='${g}';show()">${g === "ALL" ? "Hammasi" : g}</button>`).join("")}</div>`;
+  html += `<div class="seg">${geos.map((g) => `<button class="${state.gt === g ? "on" : ""}" onclick="state.gt='${g}';window.__lastId=null;show()">${g === "ALL" ? "Hammasi" : g}</button>`).join("")}</div>`;
   html += `<div class="card"><table><tr><th>So'z</th><th>Davlat</th><th>Qidiruv</th></tr>${list.map((r) =>
     `<tr><td><a class="lnk" href="#" data-url="${esc(r.link)}">${esc(r.term)}</a>${r.news_title ? `<div class="sub">${esc(r.news_title)}</div>` : ""}</td><td>${esc(r.geo)}</td><td>${esc(r.traffic)}</td></tr>`
   ).join("")}</table></div>`;
@@ -477,7 +512,7 @@ function renderReddit() {
 }
 
 function compItem(p, extra) {
-  return `<div class="it">${p.image ? `<img src="${esc(p.image)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ""}
+  return `<div class="it">${p.image ? `<img src="${esc(px(p.image, 100, 100))}" data-raw="${esc(p.image)}" loading="lazy" referrerpolicy="no-referrer" onerror="${IMG_ERR}">` : ""}
     <div class="tx"><div><b>${esc(p.title)}</b></div><div class="sub">${extra || ""}</div></div>
     <a class="lnk" href="#" data-url="${esc(p.link)}">›</a></div>`;
 }
@@ -509,7 +544,7 @@ function renderAds() {
   const a = feed?.ads;
   if (!a) return empty("Bugun reklama ma'lumoti yo'q.");
   const tabs = [["long", `⏳ Uzoq yurgan (${a.long_running.length})`], ["new", `🆕 Yangi (${a.new.length})`], ["sellers", `🏪 Sotuvchilar (${a.advertisers.length})`]];
-  let html = `<div class="seg">${tabs.map(([k, t]) => `<button class="${state.ads === k ? "on" : ""}" onclick="state.ads='${k}';show()">${t}</button>`).join("")}</div>`;
+  let html = `<div class="seg">${tabs.map(([k, t]) => `<button class="${state.ads === k ? "on" : ""}" onclick="state.ads='${k}';window.__lastId=null;show()">${t}</button>`).join("")}</div>`;
   if (state.ads === "long") html += a.long_running.map(adCard).join("") || empty("Uzoq yurgan reklama topilmadi.");
   if (state.ads === "new") html += a.new.map(adCard).join("") || empty("Yangi reklama topilmadi.");
   if (state.ads === "sellers") {
@@ -605,7 +640,7 @@ function renderHome() {
     return pre + `<button class="tile ${s.wide ? "wide" : ""}" data-go="${s.id}">
       <span class="em">${s.em}</span>
       <span><span class="t">${s.t}</span>${s.wide ? `<br><span class="d">${s.d}</span>` : ""}</span>
-      ${s.wide ? "" : `<span class="d">${s.d}</span><span class="n">${n ? n + " ta" : "—"}</span>`}
+      ${s.wide ? "" : `<span class="d">${s.d}</span><span class="n" ${n ? `data-count="${n}"` : ""}>${n ? "0 ta" : "—"}</span>`}
     </button>`;
   }).join("") + "</div>";
   const ap = feed?.apify;
@@ -631,6 +666,22 @@ window.addEventListener("hashchange", show);
 $("back").onclick = () => history.length > 1 ? history.back() : go("home");
 if (tg && tg.BackButton) tg.BackButton.onClick(() => history.back());
 
+let lastDepth = 0;
+function animate(view, depth) {
+  view.classList.remove("anim", "fwd", "back");
+  [...view.children].forEach((el, i) => el.style.setProperty("--i", Math.min(i, 12)));
+  view.querySelectorAll(".grid").forEach((g) => [...g.children].forEach((el, i) => el.style.setProperty("--i", i)));
+  void view.offsetWidth;
+  view.classList.add("anim", depth > lastDepth ? "fwd" : depth < lastDepth ? "back" : "x");
+  lastDepth = depth;
+  // bosh sahifadagi sonlar 0 dan sanab chiqadi
+  view.querySelectorAll("[data-count]").forEach((el) => {
+    const n = +el.dataset.count, t0 = performance.now();
+    const step = (t) => { const k = Math.min(1, (t - t0) / 700); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + " ta"; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+
 function show() {
   const { id, params } = route();
   const view = $("view");
@@ -649,6 +700,9 @@ function show() {
     view.innerHTML = (sec.info ? intro(sec.info) : "") + (body || empty("Bu bo'limda bugun ma'lumot yo'q. Ertangi hisobotda chiqadi."));
     if (id === "calc") bindCalc();
   }
+  const depth = isHome ? 0 : 1;
+  if (window.__lastId !== id) { animate(view, depth); window.scrollTo(0, 0); }
+  window.__lastId = id;
 }
 
 /* ------------------------------------------------ yuklash */
@@ -663,8 +717,8 @@ async function load(date) {
     getJSON(date ? `data/feeds/${date}.json` : "data/feeds/latest.json"),
   ]);
   if (!feed && date) feed = null;
+  window.__lastId = null;
   show();
-  window.scrollTo(0, 0);
 }
 async function init() {
   const [dates, b] = await Promise.all([getJSON("data/index.json"), getJSON("data/benchmarks.json")]);
