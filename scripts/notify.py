@@ -76,6 +76,22 @@ def build_message(report):
         lines.append("")
     lines.append(f"Jami: {len(report.get('trend_products', []))} ta trend + "
                  f"{len(report.get('problem_products', []))} ta muammo-yechim tovar.")
+    try:
+        with open(os.path.join(ROOT, "docs", "data", "feeds", "latest.json"), encoding="utf-8") as f:
+            feed = json.load(f)
+        comp = feed.get("competitors") or []
+        new_n = sum(len(s.get("new_today", [])) for s in comp)
+        price_n = sum(len(s.get("price_changes", [])) for s in comp)
+        if comp:
+            lines.append(f"👀 Raqobatchilar ({len(comp)} do'kon): {new_n} ta yangi tovar, {price_n} ta narx o'zgardi.")
+        tt = feed.get("tiktok") or []
+        if tt:
+            lines.append(f"🎵 TikTok: {len(tt)} ta tez o'sayotgan video.")
+        long_ads = ((feed.get("ads") or {}).get("long_running")) or []
+        if long_ads:
+            lines.append(f"📺 {len(long_ads)} ta reklama 30 kundan ko'p yuryapti.")
+    except Exception:
+        pass
     if report.get("summary"):
         lines += ["", report["summary"]]
     return "\n".join(lines)

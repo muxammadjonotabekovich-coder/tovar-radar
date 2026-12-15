@@ -11,14 +11,20 @@ Today's date: use the date in Asia/Tashkent time (UTC+5). Call it `DATE` (YYYY-M
 ## Inputs
 
 1. `raw/DATE/instagram.json` — Instagram Reels from product-discovery hashtags (Apify).
-2. `raw/DATE/ads.json` — active Facebook/Instagram video ads from the Meta Ad Library,
-   started within the last ~2 months (Apify).
-3. `raw/DATE/meta.json` — counts and collection errors. If a file is missing, say so in
+2. `raw/DATE/tiktok.json` — TikTok videos from product hashtags (Apify).
+3. `raw/DATE/ads.json` — active Facebook/Instagram video ads from the Meta Ad Library (Apify).
+4. `raw/DATE/google_trends.json` — today's trending searches in US, GB, CA, AU, DE.
+5. `raw/DATE/reddit.json` — top weekly posts from product subreddits.
+6. `docs/data/feeds/DATE.json` — the same data already cleaned for the mini app:
+   ranked videos (`views_per_day`), long-running ads with days running, advertisers with
+   ad counts, and `competitors` (Shopify stores: new products today, price changes,
+   products added in the last 30 days).
+7. `raw/DATE/meta.json` — counts and collection errors. If a file is missing, say so in
    `notes` and rely more on web research.
-4. Your own web research (WebSearch / WebFetch): Amazon Best Sellers / Movers & Shakers,
+8. Your own web research (WebSearch / WebFetch): Amazon Best Sellers / Movers & Shakers,
    TikTok trends and TikTok Shop best sellers, Google Trends, news about viral products,
    AliExpress and 1688 listings, holiday calendars.
-5. Previous reports in `docs/data/*.json` (last 14 days) — **do not repeat** a product
+9. Previous reports in `docs/data/*.json` (last 14 days) — **do not repeat** a product
    that already appeared in the last 14 days unless something big changed (then say what).
 
 Field names in the raw Apify files are not guaranteed. Read them flexibly (e.g. view
@@ -62,16 +68,58 @@ ones (e.g. Valentine's Day, Mother's Day UK, Boxing Day, Black Friday, Super Bow
 - 3–5 `product_ideas` that fit that occasion (seasonal, gift-able), with price range
 Sort by date. Skip occasions whose shipping window has already passed, or mark them clearly.
 
+### D) Source sections (`sections`)
+The mini app has a separate page for each source. Fill `sections.<key>` with
+`{ "summary": "1–2 short Uzbek sentences", "items": [ ITEM ] }`. Max 10 items each,
+best first. Only real products/links you actually saw — never invent.
+
+- `tiktok` — from `tiktok.json` (+ web): which **products** appear in the fastest-growing
+  videos (`views_per_day`). One item per product, link to the best video, chips like
+  "⚡ 120K/kun", "5 ta video".
+- `amazon` — WebFetch Amazon **Movers & Shakers** (amazon.com/gp/movers-and-shakers and
+  amazon.co.uk/gp/movers-and-shakers, categories: Home & Kitchen, Beauty, Pet, Sports,
+  Toys, Kitchen, Automotive, Health). Pick products that fit Shopify dropshipping (not
+  books, groceries, big brands). Chips: rank jump like "+1 250%", category, price.
+  If Amazon blocks the fetch, use web search results and say so in `summary`.
+- `aliexpress` — products with fast-growing orders on AliExpress (search, "hot products",
+  "top selling" pages). Chips: orders, rating. Set `price_usd` and, if found, `china_1688_usd`.
+- `google_trends` — from `google_trends.json` pick only **product-related** searches (skip
+  sports, news, people). Add product interest you find via web search for today's
+  products (e.g. "search interest up 3x in 30 days"). Chips: country, traffic.
+- `pinterest` — Pinterest trends (trends.pinterest.com, Pinterest Predicts, recent
+  articles): rising searches for home, gifts, decor, seasonal items. Chips: "+%".
+- `reddit` — from `reddit.json`: posts that show a real problem or "I need this"
+  demand. `title_uz` = the problem in simple Uzbek, `note` = product idea.
+- `competitors` — only `summary`: what the tracked stores changed (new products, price
+  drops), which change matters and why. Also add the Shopify store domains of the best
+  products you found today to `config.json → competitors.stores` (max 5 new per day, no
+  duplicates, only real stores) so they are tracked from tomorrow. Commit that change too.
+
+ITEM:
+```json
+{ "title": "English", "title_uz": "Uzbek", "note": "why it matters, simple Uzbek",
+  "chips": ["short facts"], "price_usd": null, "china_1688_usd": null,
+  "image": null, "link": "https://…", "link_title": "Ochish", "links": [] }
+```
+
 ## Analysis per product
 
 For each product research and fill (use `null` when you truly don't know — never invent
 numbers; mark estimates with `is_estimate: true`):
 
 - **Sell price** in target markets (what competitors charge).
-- **China price**: AliExpress price (with link) and 1688 / agent price. 1688 and Taobao
-  often need login or a captcha — never try to bypass it. If you cannot see a 1688 price,
-  estimate it as roughly 40–60% of the AliExpress price and set `is_estimate: true`.
-- **Margin estimate** after product + shipping, before ads.
+- **China price — 1688 first.** Muhammadjon wants the **1688.com** price (factory price in
+  CNY → convert to USD at today's rate, write the rate in `notes`). Search 1688 for the
+  product (Chinese keywords help, e.g. 便携电热饭盒). Put a 1688 link in
+  `china_price.links` when you have one. 1688 and Taobao often need login or a captcha —
+  never try to bypass it. If you cannot see a 1688 price, estimate it as roughly 40–60%
+  of the AliExpress price and set `is_estimate: true`. Also give the AliExpress price.
+- **Shipping** `shipping_usd_est` — cost per unit to the main market via agent/ePacket
+  (light item $3–6, medium $6–10, heavy/bulky more). Estimate is fine.
+- **Margin estimate** `margin_usd_est` = sell price − 1688 price − shipping − ~6% payment
+  fees, before ads. The mini app computes cost per customer (CPA) for each country by
+  itself from `sell_price_usd`, `china_price` and `shipping_usd_est`, so these three
+  must be filled whenever possible.
 - **Ads**: is it running paid ads? Since when (`first_seen`), how many different advertisers,
   links to Ad Library entries if available.
 - **Organic**: reels found, highest views, accounts posting it, rough posts per day across
@@ -115,10 +163,13 @@ Also write for every product:
   "date": "YYYY-MM-DD",
   "generated_at": "ISO datetime with +05:00",
   "summary": "2–3 short Uzbek sentences: today's main insight",
-  "sources_status": { "instagram": 0, "ads": 0, "errors": [] },
+  "sources_status": { "instagram": 0, "tiktok": 0, "ads": 0, "errors": [] },
   "trend_products": [ PRODUCT ],
   "problem_products": [ PRODUCT ],
   "holidays": [ HOLIDAY ],
+  "sections": { "tiktok": SECTION, "amazon": SECTION, "aliexpress": SECTION,
+                "google_trends": SECTION, "pinterest": SECTION, "reddit": SECTION,
+                "competitors": { "summary": "" } },
   "notes": [ "short Uzbek notes, e.g. which data was missing" ]
 }
 ```
@@ -139,6 +190,7 @@ PRODUCT:
     "aliexpress_usd": 0, "agent_1688_usd": 0, "is_estimate": true,
     "links": [ { "title": "AliExpress", "url": "" } ]
   },
+  "shipping_usd_est": 0,
   "margin_usd_est": 0,
   "ads": { "verdict": "ikkalasi", "running": true, "total_ads": 0, "first_seen": "YYYY-MM-DD",
            "days_active": 0, "advertisers": 0, "links": [] },

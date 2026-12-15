@@ -25,29 +25,42 @@
   }
   header {
     position: sticky; top: 0; z-index: 5; background: var(--bg);
-    padding: 12px 14px 0; border-bottom: 1px solid rgba(127,127,127,.15);
+    padding: 10px 14px; border-bottom: 1px solid rgba(127,127,127,.15);
   }
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  h1 { font-size: 19px; margin: 0; letter-spacing: -.2px; }
-  select {
+  .top { display: flex; align-items: center; gap: 10px; }
+  h1 { font-size: 18px; margin: 0; letter-spacing: -.2px; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .back {
+    border: 0; background: var(--bg2); color: var(--text); font: inherit; font-weight: 600;
+    border-radius: 10px; padding: 6px 12px; cursor: pointer; flex: none;
+  }
+  select, input {
     font: inherit; color: var(--text); background: var(--bg2); border: 0;
     border-radius: 10px; padding: 7px 10px;
   }
-  .summary { color: var(--hint); font-size: 13.5px; margin: 8px 0 0; }
-  .tabs { display: flex; gap: 4px; margin-top: 10px; }
-  .tab {
-    flex: 1; border: 0; background: none; color: var(--hint); font: inherit; font-weight: 600;
-    padding: 10px 4px; border-bottom: 2.5px solid transparent; cursor: pointer;
-  }
-  .tab.active { color: var(--text); border-bottom-color: var(--btn); }
-  .tab .count { font-weight: 500; opacity: .7; }
-  main { padding: 12px 12px 40px; display: grid; gap: 10px; }
+  main { padding: 12px 12px 48px; display: grid; gap: 10px; }
   .card { background: var(--bg); border-radius: var(--radius); padding: 14px; }
-  .row { display: flex; gap: 12px; align-items: flex-start; }
-  .thumb {
-    width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex: none;
-    background: var(--bg2);
+  .intro { color: var(--hint); font-size: 13.5px; }
+  .intro b { color: var(--text); }
+
+  /* bosh sahifa */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile {
+    background: var(--bg); border-radius: var(--radius); padding: 12px; cursor: pointer;
+    border: 0; text-align: left; color: var(--text); font: inherit; display: flex; flex-direction: column; gap: 3px;
+    min-height: 104px;
   }
+  .tile:active { opacity: .7; }
+  .tile .em { font-size: 24px; line-height: 1; }
+  .tile .t { font-weight: 700; font-size: 15px; }
+  .tile .d { color: var(--hint); font-size: 12px; line-height: 1.3; }
+  .tile .n { margin-top: auto; font-size: 12px; font-weight: 600; color: var(--btn); }
+  .tile.wide { grid-column: span 2; min-height: 0; flex-direction: row; align-items: center; gap: 12px; }
+  .grp { font-size: 12.5px; color: var(--hint); font-weight: 700; text-transform: uppercase; letter-spacing: .4px; margin: 6px 4px -2px; }
+
+  /* kartalar */
+  .row { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex: none; background: var(--bg2); }
+  .thumb.v { width: 72px; height: 96px; }
   .name { font-weight: 650; font-size: 16px; margin: 0 0 2px; }
   .sub { color: var(--hint); font-size: 13px; }
   .score {
@@ -61,11 +74,11 @@
   .num span { color: var(--hint); font-size: 11.5px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .chip { background: var(--bg2); border-radius: 20px; padding: 4px 10px; font-size: 12.5px; }
+  .chip.g { background: rgba(31,157,85,.14); color: var(--good); font-weight: 600; }
+  .chip.r { background: rgba(214,69,69,.12); color: var(--low); font-weight: 600; }
   .why { margin: 10px 0 0; }
   details { margin-top: 10px; }
-  summary {
-    cursor: pointer; color: var(--link); font-weight: 600; list-style: none; padding: 4px 0;
-  }
+  summary { cursor: pointer; color: var(--link); font-weight: 600; list-style: none; padding: 4px 0; }
   summary::-webkit-details-marker { display: none; }
   .sec { margin-top: 12px; }
   .sec h4 { margin: 0 0 4px; font-size: 13px; color: var(--hint); font-weight: 600; text-transform: uppercase; letter-spacing: .3px; }
@@ -74,32 +87,58 @@
   .bars { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 8px; align-items: center; font-size: 13px; }
   .bar { height: 6px; background: var(--bg2); border-radius: 4px; overflow: hidden; }
   .bar i { display: block; height: 100%; background: var(--btn); border-radius: 4px; }
-  a.lnk { color: var(--link); text-decoration: none; cursor: pointer; }
-  .links { display: flex; flex-wrap: wrap; gap: 6px 12px; }
-  .hol-date { font-weight: 700; }
+  a.lnk { color: var(--link); text-decoration: none; cursor: pointer; font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
   .left { margin-left: auto; flex: none; text-align: right; }
   .left b { font-size: 20px; display: block; line-height: 1; }
   .left span { color: var(--hint); font-size: 11.5px; }
   .idea { background: var(--bg2); border-radius: 10px; padding: 8px 10px; margin-top: 6px; }
   .idea b { display: block; }
-  .empty { text-align: center; color: var(--hint); padding: 50px 20px; }
+  .empty { text-align: center; color: var(--hint); padding: 40px 20px; }
   .notes { color: var(--hint); font-size: 13px; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+  .seg button {
+    border: 0; border-radius: 20px; padding: 7px 12px; font: inherit; font-size: 13.5px; font-weight: 600;
+    background: var(--bg); color: var(--hint); cursor: pointer;
+  }
+  .seg button.on { background: var(--btn); color: var(--btn-text); }
+  video { width: 100%; max-height: 420px; border-radius: 10px; background: #000; margin-top: 10px; }
+  .adimg { width: 100%; max-height: 300px; object-fit: cover; border-radius: 10px; margin-top: 10px; background: var(--bg2); }
+  .cpa { background: var(--bg2); border-radius: 10px; padding: 9px 10px; margin-top: 10px; font-size: 13.5px; }
+  .cpa b { font-weight: 700; }
+  .mini { display: grid; gap: 8px; margin-top: 8px; }
+  .mini .it { display: flex; gap: 10px; align-items: center; background: var(--bg2); border-radius: 10px; padding: 8px; }
+  .mini img { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; flex: none; }
+  .mini .tx { flex: 1; min-width: 0; font-size: 13.5px; }
+  .mini .tx div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* kalkulyator */
+  .form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .form label { display: grid; gap: 4px; font-size: 12.5px; color: var(--hint); font-weight: 600; }
+  .form label.full { grid-column: span 2; }
+  .form input, .form select { width: 100%; font-size: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: right; padding: 7px 4px; border-bottom: 1px solid rgba(127,127,127,.15); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--hint); font-weight: 600; font-size: 12px; }
+  .ok { color: var(--good); font-weight: 700; }
+  .bad { color: var(--low); font-weight: 700; }
+  .scn { border-radius: 12px; padding: 12px; background: var(--bg2); }
+  .scn h3 { margin: 0 0 2px; font-size: 15px; }
+  .scn .kv { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; margin-top: 8px; font-size: 14px; }
+  .scn .kv span:nth-child(odd) { color: var(--hint); }
+  .scn .kv span:nth-child(even) { font-weight: 700; text-align: right; }
 </style>
 </head>
 <body>
 <header>
   <div class="top">
-    <h1>🛍 Tovar Radar</h1>
+    <button class="back" id="back" hidden>‹ Orqaga</button>
+    <h1 id="title">🛍 Tovar Radar</h1>
     <select id="date" aria-label="Sana"></select>
   </div>
-  <p class="summary" id="summary"></p>
-  <nav class="tabs">
-    <button class="tab active" data-tab="trend">🔥 Trend <span class="count" id="c-trend"></span></button>
-    <button class="tab" data-tab="problem">💡 Muammo <span class="count" id="c-problem"></span></button>
-    <button class="tab" data-tab="holiday">🎉 Bayram <span class="count" id="c-holiday"></span></button>
-  </nav>
 </header>
-<main id="list"><div class="empty">Yuklanmoqda…</div></main>
+<main id="view"><div class="empty">Yuklanmoqda…</div></main>
 
 <script>
 const tg = window.Telegram && window.Telegram.WebApp;
@@ -112,15 +151,22 @@ const SCORE_NAMES = {
 };
 const VERDICT = { reklama: "📢 Reklama", organik: "🌱 Organik", "ikkalasi": "📢 + 🌱 Ikkalasi", "noma'lum": "❔ Noma'lum" };
 
-let report = null;
-let tab = "trend";
+let report = null, feed = null, bench = null, curDate = null;
+const state = { ads: "long", gt: "ALL", calc: null };
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const uzDate = (iso) => { if (!iso) return "—"; const [y, m, d] = iso.split("-"); return `${+d}-${MONTHS[+m - 1]}`; };
-const money = (v) => (v === null || v === undefined || v === "") ? "—" : "$" + (Math.round(v * 10) / 10);
+const THIS_YEAR = new Date().getFullYear();
+const uzDate = (iso) => { if (!iso) return "—"; const [y, m, d] = String(iso).slice(0, 10).split("-"); return `${+d}-${MONTHS[+m - 1]}${+y && +y !== THIS_YEAR && +y !== THIS_YEAR + 1 ? " " + y : ""}`; };
+const money = (v) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : "$" + (Math.round(v * 10) / 10);
+const money0 = (v) => (v === null || v === undefined || isNaN(v)) ? "—" : "$" + Math.round(v);
 const big = (n) => !n ? "—" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : n;
 const scoreColor = (t) => t >= 70 ? "var(--good)" : t >= 50 ? "var(--mid)" : "var(--low)";
+const lnk = (url, title) => url ? `<a class="lnk" href="#" data-url="${esc(url)}">${esc(title || "Ochish")} ›</a>` : "";
+const img = (src, cls = "thumb") => src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : "";
+const chip = (t, cls = "") => t ? `<span class="chip ${cls}">${esc(t)}</span>` : "";
+const empty = (t) => `<div class="card empty">${t}</div>`;
+const intro = (t) => `<div class="card intro">${t}</div>`;
 
 function openLink(url) {
   if (!url) return;
@@ -128,25 +174,67 @@ function openLink(url) {
 }
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a.lnk");
-  if (a) { e.preventDefault(); openLink(a.dataset.url); }
+  if (a) { e.preventDefault(); openLink(a.dataset.url); return; }
+  const t = e.target.closest("[data-go]");
+  if (t) { e.preventDefault(); go(t.dataset.go); }
 });
 
-function links(list) {
-  if (!list || !list.length) return "";
-  return `<div class="links">${list.map((l) => {
-    const url = typeof l === "string" ? l : l.url;
-    const title = typeof l === "string" ? "Havola" : (l.title || "Havola");
-    return url ? `<a class="lnk" href="#" data-url="${esc(url)}">${esc(title)}</a>` : "";
-  }).join("")}</div>`;
+/* ------------------------------------------------ mijoz narxi hisobi */
+
+function priceFactor(price) {
+  for (const p of bench.price_factor) if (price <= p.max) return p.f;
+  return 0.45;
 }
+function calcScenario(country, price, china, ship, key) {
+  const c = bench.countries[country], s = bench.scenarios[key], f = bench.fees;
+  const cvr = s.cvr * priceFactor(price);
+  const cpc = c.cpm / (1000 * s.ctr);
+  const cpa = c.cpm / (1000 * s.ctr * cvr);
+  const fees = price * (f.payment_pct + f.refund_reserve_pct) + f.payment_fixed;
+  const beforeAds = price - china - ship - fees;
+  const profit = beforeAds - cpa;
+  return { cpm: c.cpm, cpc, cpa, fees, beforeAds, profit, roas: price / cpa, cvr, test: cpa * 3 };
+}
+function productPrice(p) {
+  const s = p.sell_price_usd || {};
+  if (s.min && s.max) return (s.min + s.max) / 2;
+  return s.min || s.max || null;
+}
+function productChina(p) {
+  const cp = p.china_price || {};
+  return cp.agent_1688_usd ?? cp.aliexpress_usd ?? null;
+}
+function productCountry(p) {
+  const m = (p.markets || []).find((x) => bench && bench.countries[x]);
+  return m || "US";
+}
+function cpaBlock(p) {
+  if (!bench) return "";
+  const price = productPrice(p), china = productChina(p);
+  if (!price) return "";
+  const c = productCountry(p), cc = bench.countries[c];
+  const ship = p.shipping_usd_est ?? cc.ship;
+  const st = calcScenario(c, price, china || 0, ship, "standard");
+  const gd = calcScenario(c, price, china || 0, ship, "good");
+  const q = `calc?c=${c}&p=${Math.round(price * 100) / 100}&k=${china ?? ""}&s=${ship}`;
+  return `<div class="cpa">${cc.flag} <b>Mijoz narxi (taxmin):</b> standart ~${money0(st.cpa)} · kuchli ~${money0(gd.cpa)}<br>
+    Bitta sotuvdan foyda: standart <span class="${st.profit >= 0 ? "ok" : "bad"}">${money0(st.profit)}</span> ·
+    kuchli <span class="${gd.profit >= 0 ? "ok" : "bad"}">${money0(gd.profit)}</span>
+    <div class="links"><a href="#" data-go="${esc(q)}" class="lnk">Kalkulyatorda ochish ›</a></div></div>`;
+}
+
+/* ------------------------------------------------ tovar kartasi */
 
 function listBlock(title, items) {
   if (!items || !items.length) return "";
   return `<div class="sec"><h4>${title}</h4><ul>${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>`;
 }
-
 function textBlock(title, text) {
   return text ? `<div class="sec"><h4>${title}</h4><p>${esc(text)}</p></div>` : "";
+}
+function links(list) {
+  if (!list || !list.length) return "";
+  return `<div class="links">${list.map((l) => typeof l === "string" ? lnk(l, "Havola") : lnk(l.url, l.title || "Havola")).join("")}</div>`;
 }
 
 function productCard(p) {
@@ -158,7 +246,7 @@ function productCard(p) {
   const fr = p.freshness || {};
   const sell = p.sell_price_usd || {};
   const sellTxt = sell.min || sell.max ? (sell.min === sell.max || !sell.max ? money(sell.min || sell.max) : `${money(sell.min)}–${money(sell.max)}`) : "—";
-  const china = cp.agent_1688_usd ?? cp.aliexpress_usd;
+  const china = productChina(p);
 
   const chips = [
     VERDICT[ads.verdict] || VERDICT["noma'lum"],
@@ -168,17 +256,15 @@ function productCard(p) {
     org.top_views ? `👁 ${big(org.top_views)}` : null,
     fr.first_seen ? `🆕 ${uzDate(fr.first_seen)} dan` : null,
     (p.markets || []).join(" · ") || null,
-  ].filter(Boolean).map((c) => `<span class="chip">${esc(c)}</span>`).join("");
+  ].map((c) => chip(c)).join("");
 
   const bars = Object.keys(SCORE_NAMES).map((k) =>
     `<span>${SCORE_NAMES[k]}</span><span class="bar"><i style="width:${(s[k] || 0) * 10}%"></i></span><b>${s[k] ?? "—"}</b>`
   ).join("");
 
-  const img = p.image ? `<img class="thumb" src="${esc(p.image)}" alt="" loading="lazy" onerror="this.style.display='none'">` : "";
-
   return `<article class="card">
     <div class="row">
-      ${img}
+      ${img(p.image)}
       <div>
         <p class="name">${esc(p.name_uz || p.name)}</p>
         <div class="sub">${esc(p.name && p.name_uz ? p.name : "")}${p.category ? " · " + esc(p.category) : ""}</div>
@@ -187,9 +273,10 @@ function productCard(p) {
     </div>
     <div class="nums">
       <div class="num"><b>${sellTxt}</b><span>Sotuv narxi</span></div>
-      <div class="num"><b>${money(china)}${cp.is_estimate ? "*" : ""}</b><span>Xitoy narxi</span></div>
-      <div class="num"><b>${money(p.margin_usd_est)}</b><span>Taxminiy foyda</span></div>
+      <div class="num"><b>${money(china)}${cp.is_estimate ? "*" : ""}</b><span>${cp.agent_1688_usd != null ? "1688 narxi" : "Xitoy narxi"}</span></div>
+      <div class="num"><b>${money(p.margin_usd_est)}</b><span>Reklamagacha foyda</span></div>
     </div>
+    ${cpaBlock(p)}
     <div class="chips">${chips}</div>
     ${p.why_now ? `<p class="why">${esc(p.why_now)}</p>` : ""}
     <details>
@@ -203,11 +290,11 @@ function productCard(p) {
       ${textBlock("Yangiligi", fr.evidence)}
       <div class="sec"><h4>Reklama / organik</h4>
         <p>Reklama: ${ads.running === true ? "ha" : ads.running === false ? "yo'q" : "noma'lum"}${ads.total_ads ? ", ~" + ads.total_ads + " ta faol reklama" : ""}${ads.first_seen ? ", " + uzDate(ads.first_seen) + " dan beri" : ""}${ads.advertisers ? ", " + ads.advertisers + "+ sotuvchi" : ""}.
-        Organik: ${org.reels_found == null ? "ma'lumot yo'q" : org.reels_found + " ta reels"}${org.top_views ? ", eng ko'pi " + big(org.top_views) + " ko'rish" : ""}${org.posts_per_day_est ? ", kuniga ~" + org.posts_per_day_est + " ta post" : ""}${org.accounts && org.accounts.length ? " (" + esc(org.accounts.slice(0, 4).join(", ")) + ")" : ""}.</p>
+        Organik: ${org.reels_found == null ? "ma'lumot yo'q" : org.reels_found + " ta video"}${org.top_views ? ", eng ko'pi " + big(org.top_views) + " ko'rish" : ""}${org.posts_per_day_est ? ", kuniga ~" + org.posts_per_day_est + " ta post" : ""}${org.accounts && org.accounts.length ? " (" + esc(org.accounts.slice(0, 4).join(", ")) + ")" : ""}.</p>
         ${links([...(ads.links || []), ...(org.links || [])])}
       </div>
       <div class="sec"><h4>Xitoy narxi</h4>
-        <p>AliExpress: ${money(cp.aliexpress_usd)} · 1688 / agent: ${money(cp.agent_1688_usd)}${cp.is_estimate ? " (taxmin)" : ""}</p>
+        <p>1688: ${money(cp.agent_1688_usd)} · AliExpress: ${money(cp.aliexpress_usd)}${p.shipping_usd_est != null ? " · Yetkazish: ~" + money(p.shipping_usd_est) : ""}${cp.is_estimate ? " (taxmin)" : ""}</p>
         ${links(cp.links)}
       </div>
       <div class="sec"><h4>Ballar</h4><div class="bars">${bars}</div></div>
@@ -215,6 +302,76 @@ function productCard(p) {
     </details>
   </article>`;
 }
+
+/* ------------------------------------------------ umumiy element (Amazon, AliExpress, ...) */
+
+function itemCard(it, i) {
+  return `<article class="card"><div class="row">
+      ${img(it.image)}
+      <div style="flex:1;min-width:0">
+        <p class="name">${i != null ? (i + 1) + ". " : ""}${esc(it.title_uz || it.title)}</p>
+        ${it.title_uz && it.title ? `<div class="sub">${esc(it.title)}</div>` : ""}
+      </div>
+    </div>
+    ${(it.chips || []).length ? `<div class="chips">${it.chips.map((c) => chip(c)).join("")}</div>` : ""}
+    ${it.price_usd != null || it.china_1688_usd != null ? `<div class="chips">${chip(it.price_usd != null ? "Narx " + money(it.price_usd) : "")}${chip(it.china_1688_usd != null ? "1688 ~" + money(it.china_1688_usd) : "", "g")}</div>` : ""}
+    ${it.note ? `<p class="why">${esc(it.note)}</p>` : ""}
+    <div class="links">${lnk(it.link, it.link_title || "Ochish")}${(it.links || []).map((l) => lnk(l.url, l.title)).join("")}</div>
+  </article>`;
+}
+function sectionFromReport(key) {
+  const s = report && report.sections && report.sections[key];
+  if (!s) return "";
+  return (s.summary ? intro(`<b>Bugungi xulosa:</b> ${esc(s.summary)}`) : "") + (s.items || []).map(itemCard).join("");
+}
+
+/* ------------------------------------------------ videolar */
+
+function videoCard(v) {
+  return `<article class="card"><div class="row">
+      ${img(v.image, "thumb v")}
+      <div style="flex:1;min-width:0">
+        <div class="sub">${esc(v.author ? "@" + v.author : "")}${v.posted ? " · " + uzDate(v.posted) : ""}</div>
+        <p style="margin:4px 0 0">${esc(v.caption || "")}</p>
+        <div class="chips">
+          ${chip("👁 " + big(v.views))}
+          ${chip("⚡ kuniga " + big(v.views_per_day), "g")}
+          ${v.age_days != null ? chip(v.age_days + " kun oldin") : ""}
+          ${v.likes ? chip("❤️ " + big(v.likes)) : ""}
+          ${v.shares ? chip("↗ " + big(v.shares)) : ""}
+          ${v.is_ad ? chip("📢 reklama") : ""}
+        </div>
+        <div class="links">${lnk(v.url, "Videoni ko'rish")}</div>
+      </div>
+    </div></article>`;
+}
+
+/* ------------------------------------------------ reklama */
+
+function adCard(a) {
+  const media = a.video
+    ? `<video controls preload="none" playsinline ${a.image ? `poster="${esc(a.image)}"` : ""} src="${esc(a.video)}"></video>`
+    : (a.image ? `<img class="adimg" src="${esc(a.image)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : "");
+  return `<article class="card">
+    <div class="row"><div style="flex:1;min-width:0">
+      <p class="name">${esc(a.page || a.domain || "Reklama")}</p>
+      <div class="sub">${esc(a.domain || "")}${a.country ? " · " + esc(a.country) : ""}</div>
+    </div>
+    <div class="left"><b>${a.days ?? "—"}</b><span>kundan beri</span></div></div>
+    <div class="chips">
+      ${a.start ? chip("Boshlangan: " + uzDate(a.start)) : ""}
+      ${a.copies > 1 ? chip(a.copies + " ta nusxa", "g") : ""}
+      ${a.active ? chip("Hozir ham yuryapti", "g") : ""}
+      ${a.cta ? chip(a.cta) : ""}
+    </div>
+    ${media}
+    ${a.title ? `<p class="why"><b>${esc(a.title)}</b></p>` : ""}
+    ${a.text ? `<p class="sub" style="margin:6px 0 0">${esc(a.text)}</p>` : ""}
+    <div class="links">${lnk(a.link, "Saytini ochish")}${lnk(a.library, "Ads Library")}</div>
+  </article>`;
+}
+
+/* ------------------------------------------------ bayram */
 
 function holidayCard(h) {
   const ideas = (h.product_ideas || []).map((i) =>
@@ -225,7 +382,7 @@ function holidayCard(h) {
     <div class="row">
       <div>
         <p class="name">${esc(h.name_uz || h.name)}</p>
-        <div class="sub"><span class="hol-date">${uzDate(h.date)}</span> · ${esc((h.countries || []).join(", "))} · ${h.official ? "rasmiy" : "norasmiy"}${known ? " · " + known : ""}</div>
+        <div class="sub"><b>${uzDate(h.date)}</b> · ${esc((h.countries || []).join(", "))} · ${h.official ? "rasmiy" : "norasmiy"}${known ? " · " + known : ""}</div>
       </div>
       <div class="left"><b>${h.days_left ?? "—"}</b><span>kun qoldi</span></div>
     </div>
@@ -235,54 +392,289 @@ function holidayCard(h) {
   </article>`;
 }
 
-function render() {
-  const list = $("list");
-  if (!report) { list.innerHTML = `<div class="empty">Hali hisobot yo'q.<br>Birinchi hisobot tayyor bo'lgach, shu yerda chiqadi.</div>`; return; }
-  $("summary").textContent = report.summary || "";
-  $("c-trend").textContent = (report.trend_products || []).length || "";
-  $("c-problem").textContent = (report.problem_products || []).length || "";
-  $("c-holiday").textContent = (report.holidays || []).length || "";
+/* ------------------------------------------------ bo'limlar */
 
-  let html = "";
-  if (tab === "trend") html = (report.trend_products || []).map(productCard).join("");
-  if (tab === "problem") html = (report.problem_products || []).map(productCard).join("");
-  if (tab === "holiday") html = (report.holidays || []).map(holidayCard).join("");
-  if (!html) html = `<div class="empty">Bu bo'limda bugun ma'lumot yo'q.</div>`;
-  if (report.notes && report.notes.length && tab !== "holiday") {
-    html += `<div class="card notes"><b>Izohlar</b><ul>${report.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul><p>* — taxminiy narx</p></div>`;
-  }
-  list.innerHTML = html;
+const SECTIONS = [
+  { id: "trend", em: "🔥", t: "Trend tovarlar", d: "Hozir eng ko'p e'tibor olayotgan 10 tovar", grp: "Asosiy",
+    n: () => (report?.trend_products || []).length,
+    info: "Hozir reklamada va videolarda eng ko'p chiqayotgan tovarlar. Ball qancha baland bo'lsa, shuncha yaxshi.",
+    render: () => (report?.trend_products || []).map(productCard).join("") },
+  { id: "problem", em: "💡", t: "Muammo yechadigan", d: "Aniq og'riqni yo'qotadigan 10 tovar", grp: "Asosiy",
+    n: () => (report?.problem_products || []).length,
+    info: "Odamni qiynaydigan bitta aniq muammoni hal qiladigan tovarlar. Bunday tovar oson sotiladi.",
+    render: () => (report?.problem_products || []).map(productCard).join("") },
+  { id: "holiday", em: "🎉", t: "Bayramlar", d: "90 kun ichidagi bayramlar va nima sotish", grp: "Asosiy",
+    n: () => (report?.holidays || []).length,
+    info: "Xitoydan yetkazish 7–12 kun. Shuning uchun reklamani bayramdan 3–5 hafta oldin boshlash kerak.",
+    render: () => (report?.holidays || []).map(holidayCard).join("") },
+
+  { id: "tiktok", em: "🎵", t: "TikTok", d: "Tez o'sayotgan videolar", grp: "Tovar qidirish",
+    n: () => (feed?.tiktok || []).length,
+    info: "<b>⚡ kuniga</b> — video kuniga o'rtacha necha marta ko'rilyapti. Yangi va tez o'sayotgan video yuqorida turadi.",
+    render: () => sectionFromReport("tiktok") + (feed?.tiktok || []).map(videoCard).join("") },
+  { id: "instagram", em: "📸", t: "Instagram", d: "Viral reels videolar", grp: "Tovar qidirish",
+    n: () => (feed?.instagram || []).length,
+    info: "Tovar heshteglari bo'yicha topilgan reels. Kuniga ko'rish soni bo'yicha saralangan.",
+    render: () => (feed?.instagram || []).map(videoCard).join("") },
+  { id: "amazon", em: "📦", t: "Amazon", d: "Sotuvi tez o'sgan tovarlar", grp: "Tovar qidirish",
+    n: () => (report?.sections?.amazon?.items || []).length,
+    info: "Amazon \"Movers & Shakers\" — bir kunda sotuvi eng ko'p o'sgan tovarlar. Talab borligining aniq belgisi.",
+    render: () => sectionFromReport("amazon") },
+  { id: "aliexpress", em: "🛒", t: "AliExpress", d: "Buyurtmasi tez o'sayotgan tovarlar", grp: "Tovar qidirish",
+    n: () => (report?.sections?.aliexpress?.items || []).length,
+    info: "Ko'p buyurtma olayotgan tovarlar va ularning Xitoydagi narxi.",
+    render: () => sectionFromReport("aliexpress") },
+  { id: "google", em: "📈", t: "Google Trends", d: "Qidiruvi o'sayotgan so'zlar", grp: "Tovar qidirish",
+    n: () => (report?.sections?.google_trends?.items || []).length || (feed?.google_trends || []).length,
+    info: "Odamlar Google'da nimani ko'p qidiryapti. Yuqorida tovarga oid so'zlar, pastda bugungi barcha trendlar.",
+    render: renderGoogle },
+  { id: "pinterest", em: "📌", t: "Pinterest", d: "1–2 oy oldin chiqadigan trendlar", grp: "Tovar qidirish",
+    n: () => (report?.sections?.pinterest?.items || []).length,
+    info: "Uy, sovg'a va bayram tovarlari Pinterest'da boshqa joylardan oldin chiqadi.",
+    render: () => sectionFromReport("pinterest") },
+  { id: "reddit", em: "💬", t: "Reddit", d: "Odamlar so'rayotgan muammolar", grp: "Tovar qidirish",
+    n: () => (report?.sections?.reddit?.items || []).length || (feed?.reddit || []).length,
+    info: "Odamlar \"shunaqa narsa qayerda bor?\" deb so'rayotgan joylar. Yuqorida xulosa, pastda postlar.",
+    render: renderReddit },
+
+  { id: "competitors", em: "👀", t: "Raqobatchilar", d: "Do'konlar: yangi tovar, narx o'zgarishi", grp: "Raqobatchilar",
+    n: () => (feed?.competitors || []).length,
+    info: "Reklamadan topilgan Shopify do'konlar har kuni tekshiriladi. Yangi do'kon qo'shish uchun havolasini menga yuboring.",
+    render: renderCompetitors },
+  { id: "ads", em: "📺", t: "Reklamalar", d: "Eng uzoq yurgan reklamalar va videolari", grp: "Raqobatchilar",
+    n: () => (feed?.ads?.long_running || []).length,
+    info: "30 kundan ko'p o'chmagan reklama — demak pul topayapti. Video ichida ko'rinadi.",
+    render: renderAds },
+
+  { id: "calc", em: "🧮", t: "Mijoz narxi va foyda", d: "Har davlat uchun bitta mijoz narxi", grp: "Hisob-kitob", wide: true,
+    n: () => "",
+    info: "",
+    render: renderCalc },
+];
+
+function renderGoogle() {
+  let html = sectionFromReport("google_trends");
+  const rows = feed?.google_trends || [];
+  if (!rows.length) return html;
+  const geos = ["ALL", ...new Set(rows.map((r) => r.geo))];
+  const list = rows.filter((r) => state.gt === "ALL" || r.geo === state.gt);
+  html += `<div class="seg">${geos.map((g) => `<button class="${state.gt === g ? "on" : ""}" onclick="state.gt='${g}';show()">${g === "ALL" ? "Hammasi" : g}</button>`).join("")}</div>`;
+  html += `<div class="card"><table><tr><th>So'z</th><th>Davlat</th><th>Qidiruv</th></tr>${list.map((r) =>
+    `<tr><td><a class="lnk" href="#" data-url="${esc(r.link)}">${esc(r.term)}</a>${r.news_title ? `<div class="sub">${esc(r.news_title)}</div>` : ""}</td><td>${esc(r.geo)}</td><td>${esc(r.traffic)}</td></tr>`
+  ).join("")}</table></div>`;
+  return html;
 }
 
+function renderReddit() {
+  let html = sectionFromReport("reddit");
+  const rows = feed?.reddit || [];
+  html += rows.map((r) => `<article class="card"><div class="row">${img(r.image)}<div style="flex:1;min-width:0">
+      <div class="sub">r/${esc(r.sub)}${r.age_days != null ? " · " + r.age_days + " kun oldin" : ""}</div>
+      <p style="margin:4px 0 0">${esc(r.title)}</p>
+      <div class="chips">${chip("⬆ " + big(r.ups), "g")}${chip("💬 " + big(r.comments))}</div>
+      <div class="links">${lnk(r.link, "Postni ochish")}</div></div></div></article>`).join("");
+  return html;
+}
+
+function compItem(p, extra) {
+  return `<div class="it">${p.image ? `<img src="${esc(p.image)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ""}
+    <div class="tx"><div><b>${esc(p.title)}</b></div><div class="sub">${extra || ""}</div></div>
+    <a class="lnk" href="#" data-url="${esc(p.link)}">›</a></div>`;
+}
+function renderCompetitors() {
+  const rows = feed?.competitors || [];
+  if (!rows.length) return empty("Hali do'kon yo'q. Ertangi yig'ishda reklamadan topilgan do'konlar shu yerda chiqadi.");
+  const note = report?.sections?.competitors?.summary ? intro(`<b>Bugungi xulosa:</b> ${esc(report.sections.competitors.summary)}`) : "";
+  return note + rows.map((s) => {
+    const changes = s.new_today.length + s.price_changes.length;
+    return `<article class="card">
+      <div class="row"><div style="flex:1;min-width:0">
+        <p class="name">${esc(s.domain)}</p>
+        <div class="sub">${esc(s.source || "")} · ${s.products_count} ta tovar · ${uzDate(s.first_tracked)} dan kuzatilmoqda</div>
+      </div><div class="left"><b>${changes}</b><span>bugungi o'zgarish</span></div></div>
+      <div class="chips">
+        ${chip(s.new_today.length + " ta yangi tovar", s.new_today.length ? "g" : "")}
+        ${chip(s.price_changes.length + " ta narx o'zgardi", s.price_changes.length ? "r" : "")}
+        ${chip(s.recent_30d.length + " ta tovar 30 kunda qo'shilgan")}
+      </div>
+      ${s.new_today.length ? `<div class="sec"><h4>Bugun qo'shilgan</h4><div class="mini">${s.new_today.map((p) => compItem(p, money(p.price))).join("")}</div></div>` : ""}
+      ${s.price_changes.length ? `<div class="sec"><h4>Narxi o'zgargan</h4><div class="mini">${s.price_changes.map((p) => compItem(p, `${money(p.old_price)} → <b>${money(p.price)}</b>`)).join("")}</div></div>` : ""}
+      ${s.recent_30d.length ? `<details><summary>So'nggi 30 kunda qo'shilgan tovarlar ›</summary><div class="mini">${s.recent_30d.map((p) => compItem(p, `${money(p.price)} · ${uzDate(p.created)}`)).join("")}</div></details>` : ""}
+      <div class="links">${lnk(s.url, "Do'konni ochish")}${lnk(s.url + "/collections/all?sort_by=created-descending", "Eng yangi tovarlari")}</div>
+    </article>`;
+  }).join("");
+}
+
+function renderAds() {
+  const a = feed?.ads;
+  if (!a) return empty("Bugun reklama ma'lumoti yo'q.");
+  const tabs = [["long", `⏳ Uzoq yurgan (${a.long_running.length})`], ["new", `🆕 Yangi (${a.new.length})`], ["sellers", `🏪 Sotuvchilar (${a.advertisers.length})`]];
+  let html = `<div class="seg">${tabs.map(([k, t]) => `<button class="${state.ads === k ? "on" : ""}" onclick="state.ads='${k}';show()">${t}</button>`).join("")}</div>`;
+  if (state.ads === "long") html += a.long_running.map(adCard).join("") || empty("Uzoq yurgan reklama topilmadi.");
+  if (state.ads === "new") html += a.new.map(adCard).join("") || empty("Yangi reklama topilmadi.");
+  if (state.ads === "sellers") {
+    html += intro("Har bir do'kon nechta reklama yuritayotgani. Bir do'konda reklama ko'p va uzoq yursa — tovari sotilyapti.");
+    html += `<div class="card"><table><tr><th>Do'kon</th><th>Reklama</th><th>Eng eskisi</th></tr>${a.advertisers.map((s) =>
+      `<tr><td><a class="lnk" href="#" data-url="https://${esc(s.domain)}">${esc(s.domain)}</a><div class="sub">${esc(s.page || "")}</div></td><td>${s.ads}${s.copies > s.ads ? ` <span class="sub">(${s.copies})</span>` : ""}</td><td>${s.oldest_days} kun</td></tr>`
+    ).join("")}</table></div>`;
+  }
+  html += `<div class="card notes">Video havolalari bir necha kundan keyin eskiradi. Eski sanadagi video ochilmasa, "Ads Library" tugmasini bosing.</div>`;
+  return html;
+}
+
+/* ------------------------------------------------ kalkulyator */
+
+function renderCalc() {
+  if (!bench) return empty("Ko'rsatkichlar yuklanmadi.");
+  const c = state.calc || (state.calc = { c: "US", p: 39.99, k: 8, s: bench.countries.US.ship });
+  const opts = Object.entries(bench.countries).map(([k, v]) => `<option value="${k}" ${k === c.c ? "selected" : ""}>${v.flag} ${esc(v.name)}</option>`).join("");
+  let html = intro(`Bu hisob <b>taxminiy</b>. Davlatning o'rtacha reklama narxi (CPM), reklama bosilishi (CTR) va saytda sotib olish (CVR) bo'yicha hisoblanadi. Haqiqiy natija video va taklifingizga bog'liq.`);
+  html += `<div class="card"><div class="form">
+    <label class="full">Davlat<select id="f-c">${opts}</select></label>
+    <label>Sotuv narxi ($)<input id="f-p" type="number" inputmode="decimal" step="0.01" value="${c.p}"></label>
+    <label>1688 narxi ($)<input id="f-k" type="number" inputmode="decimal" step="0.01" value="${c.k}"></label>
+    <label>Yetkazish, 1 dona ($)<input id="f-s" type="number" inputmode="decimal" step="0.1" value="${c.s}"></label>
+    <label>Reklama narxi CPM ($)<input id="f-m" type="number" inputmode="decimal" step="0.1" value="${c.m ?? bench.countries[c.c].cpm}"></label>
+  </div></div><div id="calc-out"></div>`;
+  return html;
+}
+function calcOut() {
+  const box = $("calc-out"); if (!box) return;
+  const c = state.calc;
+  const cc = { ...bench.countries[c.c], cpm: +c.m || bench.countries[c.c].cpm };
+  const saved = bench.countries[c.c]; bench.countries[c.c] = cc;
+  const res = ["weak", "standard", "good"].map((k) => [k, calcScenario(c.c, +c.p || 0, +c.k || 0, +c.s || 0, k)]);
+  const first = res[0][1];
+  let html = `<div class="card"><div class="sub">Reklamagacha qoladigan pul (tovar, yetkazish, to'lov komissiyasi va qaytarishlar ayirilgan):</div>
+    <p class="name" style="margin-top:4px">${money(first.beforeAds)} — bu eng ko'p to'lash mumkin bo'lgan mijoz narxi</p></div>`;
+  html += res.map(([k, r]) => {
+    const s = bench.scenarios[k];
+    return `<div class="scn"><h3>${esc(s.name)}</h3><div class="sub">${esc(s.desc)}</div>
+      <div class="kv">
+        <span>1 ta bosish narxi (CPC)</span><span>${money(r.cpc)}</span>
+        <span>Saytda sotib olish (CVR)</span><span>${(r.cvr * 100).toFixed(1)}%</span>
+        <span>Bitta mijoz narxi</span><span>${money(r.cpa)}</span>
+        <span>Bitta sotuvdan foyda</span><span class="${r.profit >= 0 ? "ok" : "bad"}">${money(r.profit)}</span>
+        <span>ROAS</span><span>${r.roas.toFixed(2)}</span>
+        <span>Test byudjeti (1 ta reklama)</span><span>~${money0(r.test)}</span>
+      </div></div>`;
+  }).join("");
+  bench.countries[c.c] = saved;
+  // barcha davlatlar
+  html += `<div class="card"><h4 style="margin:0 0 6px">Shu narxda barcha davlatlar</h4><table>
+    <tr><th>Davlat</th><th>CPM</th><th>Standart</th><th>Kuchli</th><th>Foyda*</th></tr>
+    ${Object.entries(bench.countries).map(([k, v]) => {
+      const st = calcScenario(k, +c.p || 0, +c.k || 0, v.ship, "standard");
+      const gd = calcScenario(k, +c.p || 0, +c.k || 0, v.ship, "good");
+      return `<tr><td>${v.flag} ${k}</td><td>$${v.cpm}${v.est ? "*" : ""}</td><td>${money0(st.cpa)}</td><td>${money0(gd.cpa)}</td><td class="${gd.profit >= 0 ? "ok" : "bad"}">${money0(gd.profit)}</td></tr>`;
+    }).join("")}
+  </table><p class="notes">Foyda* — kuchli reklamada bitta sotuvdan. CPM* — taxmin. O'zbekiston faqat solishtirish uchun.</p></div>`;
+  html += `<div class="card notes"><b>Qanday o'qish kerak:</b><ul>
+    <li>Mijoz narxi "reklamagacha qoladigan pul"dan kam bo'lsa — foyda bor.</li>
+    <li>Arzon tovar ($25 gacha) ko'proq sotiladi, lekin foyda kam. $35–80 eng qulay oraliq.</li>
+    <li>Test byudjeti — bitta reklamani to'xtatishdan oldin taxminan 3 ta mijoz narxicha pul sarflang.</li>
+    <li>Manba: Meta e-commerce CPM, 2026 o'rtacha (${esc(bench.updated)}).</li></ul></div>`;
+  box.innerHTML = html;
+}
+function bindCalc() {
+  ["c", "p", "k", "s", "m"].forEach((f) => {
+    const el = $("f-" + f); if (!el) return;
+    el.addEventListener("input", () => {
+      state.calc[f] = el.value;
+      if (f === "c") {
+        state.calc.s = bench.countries[el.value].ship; $("f-s").value = state.calc.s;
+        state.calc.m = bench.countries[el.value].cpm; $("f-m").value = state.calc.m;
+      }
+      calcOut();
+    });
+  });
+  calcOut();
+}
+
+/* ------------------------------------------------ bosh sahifa */
+
+function renderHome() {
+  let html = "";
+  if (!report && !feed) return empty("Hali hisobot yo'q.<br>Birinchi hisobot tayyor bo'lgach, shu yerda chiqadi.");
+  if (report?.summary) html += `<div class="card"><b>Bugun:</b> ${esc(report.summary)}</div>`;
+  let grp = null;
+  html += SECTIONS.map((s) => {
+    let pre = "";
+    if (s.grp !== grp) { pre = (grp ? "</div>" : "") + `<div class="grp">${s.grp}</div><div class="grid">`; grp = s.grp; }
+    const n = s.n();
+    return pre + `<button class="tile ${s.wide ? "wide" : ""}" data-go="${s.id}">
+      <span class="em">${s.em}</span>
+      <span><span class="t">${s.t}</span>${s.wide ? `<br><span class="d">${s.d}</span>` : ""}</span>
+      ${s.wide ? "" : `<span class="d">${s.d}</span><span class="n">${n ? n + " ta" : "—"}</span>`}
+    </button>`;
+  }).join("") + "</div>";
+  const ap = feed?.apify;
+  const m = feed?.meta;
+  html += `<div class="card notes">
+    ${ap ? `Apify: shu oy $${ap.used_usd} sarflandi${ap.limit_usd ? " ($" + ap.limit_usd + " dan)" : ""}.<br>` : ""}
+    ${m && m.errors && m.errors.length ? `Ishlamagan manbalar: ${esc(m.errors.map((e) => e.split(":")[0]).join(", "))}.<br>` : ""}
+    ${m && m.skipped && m.skipped.length ? esc(m.skipped.join(" ")) + "<br>" : ""}
+    ${(report?.notes || []).map((n) => "• " + esc(n)).join("<br>")}
+  </div>`;
+  return html;
+}
+
+/* ------------------------------------------------ navigatsiya */
+
+function route() {
+  const h = location.hash.replace(/^#/, "");
+  const [id, qs] = h.split("?");
+  return { id: id || "home", params: new URLSearchParams(qs || "") };
+}
+function go(target) { location.hash = target === "home" ? "" : target; }
+window.addEventListener("hashchange", show);
+$("back").onclick = () => history.length > 1 ? history.back() : go("home");
+if (tg && tg.BackButton) tg.BackButton.onClick(() => history.back());
+
+function show() {
+  const { id, params } = route();
+  const view = $("view");
+  const sec = SECTIONS.find((s) => s.id === id);
+  const isHome = !sec;
+  $("back").hidden = isHome;
+  $("title").textContent = isHome ? "🛍 Tovar Radar" : `${sec.em} ${sec.t}`;
+  if (tg && tg.BackButton) isHome ? tg.BackButton.hide() : tg.BackButton.show();
+  if (id === "calc" && params.get("p")) {
+    state.calc = { c: params.get("c") || "US", p: +params.get("p"), k: params.get("k") === "" ? 0 : +params.get("k"), s: +params.get("s") };
+    state.calc.m = bench?.countries[state.calc.c]?.cpm;
+  }
+  if (isHome) { view.innerHTML = renderHome(); }
+  else {
+    const body = sec.render();
+    view.innerHTML = (sec.info ? intro(sec.info) : "") + (body || empty("Bu bo'limda bugun ma'lumot yo'q. Ertangi hisobotda chiqadi."));
+    if (id === "calc") bindCalc();
+  }
+}
+
+/* ------------------------------------------------ yuklash */
+
+async function getJSON(url) {
+  try { const r = await fetch(`${url}?t=${Date.now()}`); return r.ok ? await r.json() : null; } catch { return null; }
+}
 async function load(date) {
-  const file = date ? `data/${date}.json` : "data/latest.json";
-  try {
-    const r = await fetch(`${file}?t=${Date.now()}`);
-    report = r.ok ? await r.json() : null;
-  } catch { report = null; }
-  render();
+  curDate = date;
+  [report, feed] = await Promise.all([
+    getJSON(date ? `data/${date}.json` : "data/latest.json"),
+    getJSON(date ? `data/feeds/${date}.json` : "data/feeds/latest.json"),
+  ]);
+  if (!feed && date) feed = null;
+  show();
   window.scrollTo(0, 0);
 }
-
 async function init() {
-  let dates = [];
-  try {
-    const r = await fetch(`data/index.json?t=${Date.now()}`);
-    if (r.ok) dates = await r.json();
-  } catch {}
+  const [dates, b] = await Promise.all([getJSON("data/index.json"), getJSON("data/benchmarks.json")]);
+  bench = b;
+  const list = dates || [];
   const sel = $("date");
-  sel.innerHTML = dates.length ? dates.map((d) => `<option value="${esc(d)}">${uzDate(d)}</option>`).join("") : `<option>—</option>`;
+  sel.innerHTML = list.length ? list.map((d) => `<option value="${esc(d)}">${uzDate(d)}</option>`).join("") : `<option>—</option>`;
   sel.onchange = () => load(sel.value);
-  await load(dates[0]);
+  await load(list[0]);
 }
-
-document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => {
-  document.querySelectorAll(".tab").forEach((x) => x.classList.remove("active"));
-  b.classList.add("active");
-  tab = b.dataset.tab;
-  render();
-}));
-
 init();
 </script>
 </body>

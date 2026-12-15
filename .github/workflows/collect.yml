@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Apify'dan yig'ish
+      - name: Ma'lumot yig'ish
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python3 scripts/collect.py
@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "tovar-radar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add raw/
+          git add raw/ docs/data/feeds/
           git diff --cached --quiet || git commit -m "raw: $(date -u +%F) ma'lumot"
           git pull --rebase
           git push
