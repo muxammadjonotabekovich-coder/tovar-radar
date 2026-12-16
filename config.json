@@ -81,7 +81,11 @@
   "competitors": {
     "enabled": true,
     "_izoh": "Kuzatmoqchi bo'lgan do'konlar manzilini 'stores' ro'yxatiga yozing. Reklamadan topilgan Shopify do'konlar ham o'zi qo'shiladi.",
-    "stores": [],
+    "stores": [
+      "duocaseco.com",
+      "forfullfun.com",
+      "mykidztoys.com"
+    ],
     "max_stores": 40,
     "max_new_checks_per_day": 15
   }
