@@ -101,7 +101,8 @@ ITEM:
 ```json
 { "title": "English", "title_uz": "Uzbek", "note": "why it matters, simple Uzbek",
   "chips": ["short facts"], "price_usd": null, "china_1688_usd": null,
-  "image": null, "link": "https://…", "link_title": "Ochish", "links": [] }
+  "image": null, "link": "https://…", "link_title": "Ochish", "links": [],
+  "videos": [] }
 ```
 
 ## Analysis per product
@@ -116,6 +117,13 @@ numbers; mark estimates with `is_estimate: true`):
   `china_price.links` when you have one. 1688 and Taobao often need login or a captcha —
   never try to bypass it. If you cannot see a 1688 price, estimate it as roughly 40–60%
   of the AliExpress price and set `is_estimate: true`. Also give the AliExpress price.
+- **Videos** `videos` — 1 to 4 direct links to real videos of this exact product:
+  TikTok video URLs (`tiktok.com/@user/video/<id>`), Instagram reels/posts
+  (`instagram.com/reel/<code>`), YouTube Shorts, or the ad's video from `feeds` /
+  `ads.json`. Take them from today's raw data first, then web search
+  (`site:tiktok.com <product>`). Muhammadjon watches these inside the mini app, so only
+  real, working post URLs — never search pages, never invented IDs. Same for section
+  items: put the product's video URLs in `item.videos`.
 - **Shipping** `shipping_usd_est` — cost per unit to the main market via agent/ePacket
   (light item $3–6, medium $6–10, heavy/bulky more). Estimate is fine.
 - **Margin estimate** `margin_usd_est` = sell price − 1688 price − shipping − ~6% payment
@@ -192,6 +200,7 @@ PRODUCT:
     "aliexpress_usd": 0, "agent_1688_usd": 0, "is_estimate": true,
     "links": [ { "title": "AliExpress", "url": "" } ]
   },
+  "videos": ["https://www.tiktok.com/@user/video/123…"],
   "shipping_usd_est": 0,
   "margin_usd_est": 0,
   "ads": { "verdict": "ikkalasi", "running": true, "total_ads": 0, "first_seen": "YYYY-MM-DD",

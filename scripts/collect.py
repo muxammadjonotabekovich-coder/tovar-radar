@@ -434,9 +434,17 @@ def competitors(cfg_comp, ad_domains, state):
             "new_today": [with_link(url, p) for p in new_items][:20],
             "price_changes": [with_link(url, p) for p in price_changes][:20],
             "recent_30d": [with_link(url, p) for p in recent][:10],
+            "products": [with_link(url, p) for p in newest_first(prods)][:40],
+            "price_min": min(prices) if (prices := [p["price"] for p in prods.values() if p.get("price")]) else None,
+            "price_max": max(prices) if prices else None,
+            "price_avg": round(sum(prices) / len(prices), 2) if prices else None,
         })
     result.sort(key=lambda r: (len(r["new_today"]) + len(r["price_changes"]), len(r["recent_30d"])), reverse=True)
     return result, errors
+
+
+def newest_first(prods):
+    return sorted(prods.values(), key=lambda p: p.get("created") or "", reverse=True)
 
 
 def with_link(store_url, p):
