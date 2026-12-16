@@ -684,6 +684,8 @@ function compItem(p, extra) {
     <div class="tx"><div><b>${esc(p.title)}</b></div><div class="sub">${extra || ""}</div></div>
     <a class="lnk" href="#" data-url="${esc(p.link)}">Saytda ›</a></div>`;
 }
+function cmoney(v, cur) { if (v == null || isNaN(v)) return "—"; const r = Math.round(v * 100) / 100;
+  return !cur || cur === "USD" ? "$" + r : ({ GBP: "£", EUR: "€", AUD: "A$", CAD: "C$" }[cur] || cur + " ") + r; }
 function renderCompetitors() {
   const rows = feed?.competitors || [];
   if (!rows.length) return empty("Hali do'kon yo'q. Ertangi yig'ishda reklamadan topilgan do'konlar shu yerda chiqadi.");
@@ -697,18 +699,18 @@ function renderCompetitors() {
       </div><div class="left"><b>${changes}</b><span>bugungi o'zgarish</span></div></div>
       <div class="nums">
         <div class="num"><b>${s.products_count}</b><span>Tovar</span></div>
-        <div class="num"><b>${s.price_min != null ? money(s.price_min) + "–" + money(s.price_max) : "—"}</b><span>Narxlar</span></div>
-        <div class="num"><b>${money(s.price_avg)}</b><span>O'rtacha narx</span></div>
+        <div class="num"><b>${s.price_min != null ? cmoney(s.price_min, s.currency) + "–" + cmoney(s.price_max, s.currency) : "—"}</b><span>Narxlar</span></div>
+        <div class="num"><b>${cmoney(s.price_avg, s.currency)}</b><span>O'rtacha narx</span></div>
       </div>
       <div class="chips">
         ${chip(s.new_today.length + " ta yangi tovar", s.new_today.length ? "g" : "")}
         ${chip(s.price_changes.length + " ta narx o'zgardi", s.price_changes.length ? "r" : "")}
         ${chip(s.recent_30d.length + " ta tovar 30 kunda qo'shilgan")}
       </div>
-      ${s.new_today.length ? `<div class="sec"><h4>Bugun qo'shilgan</h4><div class="mini">${s.new_today.map((p) => compItem(p, money(p.price))).join("")}</div></div>` : ""}
-      ${s.price_changes.length ? `<div class="sec"><h4>Narxi o'zgargan</h4><div class="mini">${s.price_changes.map((p) => compItem(p, `${money(p.old_price)} → <b>${money(p.price)}</b>`)).join("")}</div></div>` : ""}
-      ${s.recent_30d.length ? `<details><summary>So'nggi 30 kunda qo'shilgan tovarlar ›</summary><div class="mini">${s.recent_30d.map((p) => compItem(p, `${money(p.price)} · ${uzDate(p.created)}`)).join("")}</div></details>` : ""}
-      ${(s.products || []).length ? `<details><summary>Barcha tovarlari va narxlari (${s.products.length}) ›</summary><div class="mini">${s.products.map((p) => compItem(p, `<b>${money(p.price)}</b>${p.compare_at && p.compare_at > p.price ? ` <s>${money(p.compare_at)}</s>` : ""} · ${uzDate(p.created)}`)).join("")}</div></details>` : ""}
+      ${s.new_today.length ? `<div class="sec"><h4>Bugun qo'shilgan</h4><div class="mini">${s.new_today.map((p) => compItem(p, cmoney(p.price, s.currency))).join("")}</div></div>` : ""}
+      ${s.price_changes.length ? `<div class="sec"><h4>Narxi o'zgargan</h4><div class="mini">${s.price_changes.map((p) => compItem(p, `${cmoney(p.old_price, s.currency)} → <b>${cmoney(p.price, s.currency)}</b>`)).join("")}</div></div>` : ""}
+      ${s.recent_30d.length ? `<details><summary>So'nggi 30 kunda qo'shilgan tovarlar ›</summary><div class="mini">${s.recent_30d.map((p) => compItem(p, `${cmoney(p.price, s.currency)} · ${uzDate(p.created)}`)).join("")}</div></details>` : ""}
+      ${(s.products || []).length ? `<details><summary>Barcha tovarlari va narxlari (${s.products.length}) ›</summary><div class="mini">${s.products.map((p) => compItem(p, `<b>${cmoney(p.price, s.currency)}</b>${p.compare_at && p.compare_at > p.price ? ` <s>${cmoney(p.compare_at, s.currency)}</s> <span class="chip r">-${Math.round((1 - p.price / p.compare_at) * 100)}%</span>` : ""} · ${uzDate(p.created)}`)).join("")}</div></details>` : ""}
       ${(() => { const ads = [...(feed?.ads?.long_running || []), ...(feed?.ads?.new || [])].filter((a) => a.domain === s.domain);
         return ads.length ? `<details><summary>Shu do'konning reklamalari (${ads.length}) ›</summary>${ads.map((a) => `<div class="sec">${a.video ? player(a.video, a.image, a.days != null ? a.days + " kundan beri" : "", a.library) : ""}<div class="links">${lnk(a.link, "Reklama olib boradigan sahifa")}${lnk(a.library, "Ads Library")}</div></div>`).join("")}</details>` : ""; })()}
       <div class="links">${lnk(s.url, "Do'konni ochish")}${lnk(s.url + "/collections/all?sort_by=created-descending", "Eng yangi tovarlari")}</div>

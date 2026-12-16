@@ -416,13 +416,18 @@ def competitors(cfg_comp, ad_domains, state):
         old = s.get("products")
         s["is_shopify"] = True
         s["checked"] = TODAY
+        if not s.get("currency"):
+            s["currency"] = store_currency(d)
         new_items, price_changes = [], []
         if old is not None:
             for pid, p in prods.items():
                 if pid not in old:
                     new_items.append(p)
-                elif old[pid].get("price") != p.get("price") and p.get("price") is not None:
+                elif real_change(old[pid].get("price"), p.get("price")):
                     price_changes.append({**p, "old_price": old[pid].get("price")})
+        # bir xil nomli tovarlarni bitta qilib ko'rsatish
+        seen_t = set()
+        price_changes = [x for x in price_changes if not (x["title"] in seen_t or seen_t.add(x["title"]))]
         recent = sorted([p for p in prods.values() if p.get("created") and days_since(p["created"]) is not None
                          and days_since(p["created"]) <= 30],
                         key=lambda p: p["created"], reverse=True)
@@ -435,6 +440,7 @@ def competitors(cfg_comp, ad_domains, state):
             "source": s.get("source"),
             "first_tracked": s["first_tracked"],
             "products_count": len(prods),
+            "currency": s.get("currency") or "USD",
             "new_today": [with_link(url, p) for p in new_items][:20],
             "price_changes": [with_link(url, p) for p in price_changes][:20],
             "recent_30d": [with_link(url, p) for p in recent][:10],
@@ -445,6 +451,20 @@ def competitors(cfg_comp, ad_domains, state):
         })
     result.sort(key=lambda r: (len(r["new_today"]) + len(r["price_changes"]), len(r["recent_30d"])), reverse=True)
     return result, errors
+
+
+def real_change(old, new):
+    """Kurs tebranishi emas, haqiqiy narx o'zgarishi: kamida 3% va $0.5."""
+    if old is None or new is None:
+        return False
+    return abs(new - old) >= 0.5 and abs(new - old) / max(old, 0.01) >= 0.03
+
+
+def store_currency(domain):
+    try:
+        return get_json(f"https://{domain}/meta.json", timeout=15).get("currency")
+    except Exception:
+        return None
 
 
 def newest_first(prods):
