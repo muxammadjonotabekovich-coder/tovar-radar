@@ -1,11 +1,15 @@
 {
  "date": "2026-12-16",
- "collected_at": "2026-12-16T11:43:50.670503+05:00",
+ "collected_at": "2026-12-16T14:46:40.090176+05:00",
  "errors": [],
  "skipped": [],
  "instagram_count": 24,
- "tiktok_count": 32,
+ "tiktok_count": 20,
  "ads_count": 40,
  "google_trends_count": 50,
- "competitors_count": 21
+ "competitors_count": 26,
+ "videos": {
+  "mirrored": 63,
+  "total": 63
+ }
 }
