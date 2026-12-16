@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T12:54:39+05:00",
+ "generated_at": "2026-12-16T12:55:38+05:00",
  "summary": "Bugun ikki yo'nalish kuchli: yangi iPhone Duo uchun himoya to'plami va uyqu tovarlari (yostiq osti karnayi +510%). Xitoydan Rojdestvoga ulgurmaydi, endi yanvar, Ramazon va 14-fevralga tayyorlaning.",
  "sources_status": {
   "instagram": 24,
@@ -1862,16 +1862,6 @@
      "name": "Magnitli qor yopqichi",
      "why": "Qish davom etadi",
      "price_range": "$29–39"
-    },
-    {
-     "name": "iPhone Duo himoya to'plami",
-     "why": "Rojdestvoga telefon olganlar himoya izlaydi",
-     "price_range": "$39–59"
-    },
-    {
-     "name": "Magnitli qor yopqichi",
-     "why": "Qish davom etadi",
-     "price_range": "$29–39"
     }
    ],
    "days_left": 10
@@ -1941,36 +1931,6 @@
    "days_left": 33
   },
   {
-   "date": "2027-01-18",
-   "name": "Martin Luther King Jr. Day",
-   "name_uz": "Martin Lyuter King kuni",
-   "countries": [
-    "US"
-   ],
-   "official": true,
-   "known_locally": "high",
-   "what_people_do": "Dam olish kuni. Do'konlar qishki chegirma qiladi, sovg'a berish odati yo'q.",
-   "order_deadline_note": "Reklamani 21–28-dekabrda boshlang. Bayram nomini reklama hiylasi qilmang, oddiy qishki chegirma yozing.",
-   "product_ideas": [
-    {
-     "name": "Magnitli qor yopqichi",
-     "why": "Qishning sovuq payti",
-     "price_range": "$29–39"
-    },
-    {
-     "name": "Samolyotda uxlash to'plami",
-     "why": "Uzoq dam olish kunlari safar",
-     "price_range": "$39–49"
-    },
-    {
-     "name": "Yostiq osti karnayi",
-     "why": "Yangi yilda uyquni yaxshilash",
-     "price_range": "$39–59"
-    }
-   ],
-   "days_left": 33
-  },
-  {
    "date": "2027-01-26",
    "name": "Australia Day",
    "name_uz": "Avstraliya kuni",
@@ -1991,11 +1951,6 @@
      "name": "Piknik va plyaj aksessuarlari",
      "why": "Bayram tashqarida o'tadi",
      "price_range": "$20–40"
-    },
-    {
-     "name": "Quyoshli buklama chiroq",
-     "why": "Kemping va plyaj uchun",
-     "price_range": "$29–39"
     },
     {
      "name": "Quyoshli buklama chiroq",
@@ -2029,11 +1984,6 @@
      "name": "Qizil-oltin bezak to'plami",
      "why": "Omad ramzi",
      "price_range": "$19–29"
-    },
-    {
-     "name": "Keramik choy damlagich",
-     "why": "Oilaviy choy uchun sovg'a",
-     "price_range": "$29–39"
     },
     {
      "name": "Keramik choy damlagich",
@@ -2073,47 +2023,6 @@
      "name": "Iftor dasturxoni to'plami",
      "why": "Mehmondorchilik oyi",
      "price_range": "$39–69"
-    },
-    {
-     "name": "Titraydigan budilnik",
-     "why": "Saharga uydagilarni uyg'otmasdan turish",
-     "price_range": "$29–49"
-    },
-    {
-     "name": "Titraydigan budilnik",
-     "why": "Saharga uydagilarni uyg'otmasdan turish",
-     "price_range": "$29–49"
-    }
-   ],
-   "days_left": 54
-  },
-  {
-   "date": "2027-02-08",
-   "name": "Rosenmontag / Carnival",
-   "name_uz": "Karnaval (Germaniya)",
-   "countries": [
-    "DE",
-    "NL"
-   ],
-   "official": false,
-   "known_locally": "high",
-   "what_people_do": "Odamlar kostyum kiyib ko'chaga chiqadi. Ko'proq Kyoln, Mayns va janubda mashhur.",
-   "order_deadline_note": "Reklamani 4–11-yanvarda boshlang.",
-   "product_ideas": [
-    {
-     "name": "Sochi bor shapka",
-     "why": "Issiq va kulgili kostyum",
-     "price_range": "$34–39"
-    },
-    {
-     "name": "Itga qanotli bo'yinbog'",
-     "why": "Kechki yurishda ko'rinadi",
-     "price_range": "$29–39"
-    },
-    {
-     "name": "LED kostyum aksessuari",
-     "why": "Ko'chada ajralib turish",
-     "price_range": "$19–29"
     },
     {
      "name": "Titraydigan budilnik",
@@ -2193,50 +2102,9 @@
      "name": "Atir bilaguzugi",
      "why": "Kichik va yengil sovg'a",
      "price_range": "$24–29"
-    },
-    {
-     "name": "Video xotira shari",
-     "why": "Shaxsiy sovg'a, ikkalasining videosi bilan",
-     "price_range": "$39–79"
-    },
-    {
-     "name": "Atir bilaguzugi",
-     "why": "Kichik va yengil sovg'a",
-     "price_range": "$24–29"
     }
    ],
    "days_left": 60
-  },
-  {
-   "date": "2027-02-15",
-   "name": "Presidents' Day / Family Day",
-   "name_uz": "Prezidentlar kuni (AQSh) / Oila kuni (Kanada)",
-   "countries": [
-    "US",
-    "CA"
-   ],
-   "official": true,
-   "known_locally": "medium",
-   "what_people_do": "AQShda uy va yotoq tovarlariga chegirma. Kanadaning ko'p viloyatida oila birga dam oladi.",
-   "order_deadline_note": "Reklamani 11–18-yanvarda boshlang.",
-   "product_ideas": [
-    {
-     "name": "Yostiq osti karnayi",
-     "why": "Uyqu tovarlari chegirmasi payti",
-     "price_range": "$39–59"
-    },
-    {
-     "name": "Yog'och pazl",
-     "why": "Oila bilan uyda",
-     "price_range": "$24–35"
-    },
-    {
-     "name": "Silikon ovqat xaltasi",
-     "why": "Uy tartibi",
-     "price_range": "$29–39"
-    }
-   ],
-   "days_left": 61
   },
   {
    "date": "2027-02-15",
@@ -2295,45 +2163,9 @@
      "name": "Soyabonli choy damlagich",
      "why": "Choy ichadigan onaga",
      "price_range": "$29–39"
-    },
-    {
-     "name": "Soyabonli choy damlagich",
-     "why": "Choy ichadigan onaga",
-     "price_range": "$29–39"
     }
    ],
    "days_left": 81
-  },
-  {
-   "date": "2027-03-08",
-   "name": "International Women's Day",
-   "name_uz": "Xalqaro xotin-qizlar kuni",
-   "countries": [
-    "DE",
-    "EU"
-   ],
-   "official": false,
-   "known_locally": "medium",
-   "what_people_do": "Berlinda rasmiy dam olish kuni. Gul va kichik sovg'a beriladi. AQShda sovg'a odati kuchsiz.",
-   "order_deadline_note": "Reklamani 1–8-fevralda boshlang.",
-   "product_ideas": [
-    {
-     "name": "Atir bilaguzugi",
-     "why": "Kichik sovg'a",
-     "price_range": "$24–29"
-    },
-    {
-     "name": "Choy damlagich",
-     "why": "Foydali va chiroyli",
-     "price_range": "$29–39"
-    },
-    {
-     "name": "Sumka tartiblagich",
-     "why": "Har kuni ishlatadi",
-     "price_range": "$19–29"
-    }
-   ],
-   "days_left": 82
   },
   {
    "date": "2027-03-08",
@@ -2391,11 +2223,6 @@
      "name": "Bolalar uchun hayit sovg'a qutisi",
      "why": "Bolalarga sovg'a an'anasi",
      "price_range": "$19–39"
-    },
-    {
-     "name": "Yog'och pazl",
-     "why": "Bolalarga telefonsiz sovg'a",
-     "price_range": "$24–35"
     },
     {
      "name": "Yog'och pazl",
@@ -2861,7 +2688,7 @@
   }
  },
  "notes": [
-  "Bu tungi birinchi hisobotning yangi varianti. Undagi 20 ta tovar qaytarilmadi: iPhone Duo protection kit (hinge case + 2 screen films), Wooden cat-shaped jigsaw puzzle, Personalized video memory ball, Dog collar that projects angel wings, Refillable perfume bracelet, Ceramic umbrella tea infuser, Quilted bag organizer pouch, Beanie with built-in wavy wig hair, Running laughing Highland cow plush, Dumpling squishy toys set, Under-pillow sleep speaker, Laundry pet hair remover, Silent vibrating wristband alarm, Magnetic windshield snow cover, 3-in-1 airplane sleep support set, Solar rechargeable foldable LED lantern set, Auto-seal reusable silicone food bag, Kids owl safety alarm keychain, Dog nail filing scratch board with treats, 4-in-1 easy-grip bottle and jar opener.",
+  "Bu tungi birinchi hisobotning yangi varianti. Undagi 20 ta tovar qaytarilmadi: AI voice sticker printer for kids, Golden tableware set, 40 pieces, Gold-tone moissanite stud earrings, Brr basket — cozy winter gift set, LED galaxy rose in a dome, Weighted plush toy, LED neck and face massager with heat, Magnetic couple bracelets (set of 2), Speed jump rope with ball bearings, Matching knitted beanie and scarf set, Cordless electric lunch box (0.9L, 7200mAh), Silicone faucet splash mat, Rechargeable hand warmer (power bank), 5-blade herb scissors with cleaning comb, Reusable pet hair remover roller, Foldable heated full-body massage mat, Foldable portable pooper scooper, Travel tech organizer pouch, Adjustable drawer organizer, Automatic folding umbrella.",
   "Elektr lunch box tungi hisobotda 75 ball olgan edi (~81 ta faol reklama). Uni ham esda tuting.",
   "1688 narxini ko'rib bo'lmadi. Hamma 1688 narxi taxmin: ta'minot narxining ~50%. Kurs: 1 $ = 6.67 yuan (7-dekabr).",
   "\"AliExpress\" qatoridagi narx ko'p tovarda SellTheTrend'dagi ta'minot narxi. O'zingiz ham tekshiring.",
