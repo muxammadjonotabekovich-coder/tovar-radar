@@ -281,6 +281,14 @@ function revealLater(view) {
   if (!io) return;
   [...view.children].slice(6).filter((el) => el.classList.contains("card")).forEach((el) => { el.style.animation = "none"; el.classList.add("reveal"); io.observe(el); });
 }
+// yedekdagi tekshiruv: ekrandan o'tib ketgan kartalar ham albatta ko'rinsin
+let revT;
+window.addEventListener("scroll", () => {
+  clearTimeout(revT);
+  revT = setTimeout(() => document.querySelectorAll(".reveal:not(.in)").forEach((el) => {
+    if (el.getBoundingClientRect().top < innerHeight) el.classList.add("in");
+  }), 60);
+}, { passive: true });
 let barT;
 function bar(on) { const b = $("bar"); clearTimeout(barT);
   if (on) { b.style.opacity = 1; b.style.width = "0"; requestAnimationFrame(() => b.style.width = "75%"); }
