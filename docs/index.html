@@ -236,15 +236,24 @@ document.addEventListener("click", (e) => {
 /* ------------------------------------------------ video */
 
 const VID = [];
+// Saqlangan videolar: asl havola -> mp4 (GitHub'da saqlangan)
+let VIDMAP = {};
+function buildVidMap() {
+  VIDMAP = {};
+  const add = (r) => { if (r && r.url && r.video) VIDMAP[r.url.split("?")[0]] = r.video; };
+  (feed?.tiktok || []).forEach(add); (feed?.instagram || []).forEach(add);
+}
 function embedOf(url) {
   if (!url) return null;
+  const saved = VIDMAP[url.split("?")[0]];
+  if (saved) return { kind: /tiktok/.test(url) ? "tt" : /instagram/.test(url) ? "ig" : "ad", mp4: saved };
   let m = url.match(/tiktok\.com\/@[^/]+\/video\/(\d+)/) || url.match(/tiktok\.com\/.*?video\/(\d+)/);
-  if (m) return { kind: "tt", src: `https://www.tiktok.com/player/v1/${m[1]}?autoplay=1&music_info=1&description=1&rel=0` };
+  if (m) return { kind: "tt", src: `https://www.tiktok.com/player/v1/${m[1]}?autoplay=1&music_info=1&description=1&rel=0`, vpn: true };
   m = url.match(/instagram\.com\/(?:p|reel|reels|tv)\/([A-Za-z0-9_-]+)/);
   if (m) return { kind: "ig", src: `https://www.instagram.com/p/${m[1]}/embed/` };
   m = url.match(/(?:youtube\.com\/(?:shorts\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
   if (m) return { kind: "tt", src: `https://www.youtube.com/embed/${m[1]}?autoplay=1` };
-  if (/\.mp4(\?|$)|fbcdn\.net\/.*\/(v|o1)\//.test(url) || /video/.test(url) && /fbcdn|cdninstagram/.test(url)) return { kind: "ad", mp4: url };
+  if (/\.mp4(\?|$)|fbcdn\.net|cdninstagram\.com|api\.apify\.com\/v2\/key-value-stores/.test(url)) return { kind: /cdninstagram/.test(url) ? "ig" : "ad", mp4: url };
   return null;
 }
 // Bosilganda o'ynaydigan video. 30 ta video birdaniga yuklanmasligi uchun avval faqat rasm turadi.
@@ -254,7 +263,7 @@ function player(url, poster, label, fallback) {
   VID.push({ ...e, fallback });
   return `<div class="player ${e.kind}" data-vid="${VID.length - 1}">
     ${poster ? `<img class="pst" src="${esc(px(poster, 360, 640))}" data-raw="${esc(poster)}" loading="lazy" referrerpolicy="no-referrer" onerror="${IMG_ERR}">` : ""}
-    <span class="play"></span>${label ? `<span class="lbl">${esc(label)}</span>` : ""}</div>`;
+    <span class="play"></span>${label || e.vpn ? `<span class="lbl">${esc(label || "")}${e.vpn ? " · TikTok: VPN kerak bo'lishi mumkin" : ""}</span>` : ""}</div>`;
 }
 function playVideo(box) {
   const v = VID[+box.dataset.vid];
@@ -444,7 +453,7 @@ function sectionFromReport(key) {
 
 function videoCard(v) {
   return `<article class="card">
-      ${player(v.url, v.image, v.author ? "@" + v.author : "")}
+      ${v.video ? player(v.video, v.image, v.author ? "@" + v.author : "") : player(v.url, v.image, v.author ? "@" + v.author : "")}
       <div>
         <div class="sub">${esc(v.author ? "@" + v.author : "")}${v.posted ? " · " + uzDate(v.posted) : ""}</div>
         <p style="margin:4px 0 0">${esc(v.caption || "")}</p>
@@ -455,6 +464,7 @@ function videoCard(v) {
           ${v.likes ? chip("❤️ " + big(v.likes)) : ""}
           ${v.shares ? chip("↗ " + big(v.shares)) : ""}
           ${v.is_ad ? chip("📢 reklama") : ""}
+          ${v.shop ? chip("🛍 TikTok Shop'da sotilyapti", "g") : ""}
         </div>
         <div class="links">${lnk(v.url, "Ilovada ochish")}</div>
       </div></article>`;
@@ -815,6 +825,7 @@ async function load(date) {
     getJSON(date ? `data/feeds/${date}.json` : "data/feeds/latest.json"),
   ]);
   if (!feed && date) feed = null;
+  buildVidMap();
   window.__lastId = null;
   show();
 }

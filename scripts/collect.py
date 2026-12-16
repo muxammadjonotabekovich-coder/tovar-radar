@@ -22,6 +22,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
 API = "https://api.apify.com/v2"
@@ -198,6 +199,9 @@ def feed_tiktok(items):
             "posted": (parse_date(created) or NOW).strftime("%Y-%m-%d") if created else None,
             "age_days": days_since(created),
             "is_ad": bool(i.get("isAd")),
+            "shop": bool(i.get("hasTikTokShopProduct")),
+            "video": (i.get("mediaUrls") or [None])[0],
+            "id": i.get("id"),
             "hashtag": (i.get("searchHashtag") or {}).get("name")
                        if isinstance(i.get("searchHashtag"), dict) else i.get("input"),
         })
@@ -451,6 +455,76 @@ def with_link(store_url, p):
     return {**p, "link": f"{store_url}/products/{p.get('handle')}" if p.get("handle") else store_url}
 
 
+# ---------------------------------------------------------------- videolarni saqlash
+
+def gh_api(method, url, token, body=None, data=None, ctype=None, timeout=120):
+    req = urllib.request.Request(url, method=method, data=data if data is not None else
+                                 (json.dumps(body).encode() if body is not None else None))
+    req.add_header("Authorization", f"Bearer {token}")
+    req.add_header("Accept", "application/vnd.github+json")
+    if ctype or body is not None:
+        req.add_header("Content-Type", ctype or "application/json")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw = resp.read()
+        return json.loads(raw) if raw else {}
+
+
+def mirror_videos(jobs, apify_token, keep_days=5, max_mb=40):
+    """Videolarni GitHub Releases'ga yuklaydi, shunda ular O'zbekistonda ham, havolasi eskirgandan
+    keyin ham ochiladi (TikTok O'zbekistonda yopiq, Instagram/Facebook havolalari 1–3 kunda eskiradi).
+    jobs: [(row, name)] — row["video"] manba, muvaffaqiyatli bo'lsa row["video"] almashtiriladi."""
+    gh = os.environ.get("GITHUB_TOKEN")
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not gh or not repo or not jobs:
+        return {"mirrored": 0, "skipped": "GITHUB_TOKEN yo'q" if not gh else None}
+    api = f"https://api.github.com/repos/{repo}"
+    tag = f"videos-{TODAY}"
+    try:
+        rel = gh_api("GET", f"{api}/releases/tags/{tag}", gh)
+    except urllib.error.HTTPError:
+        rel = gh_api("POST", f"{api}/releases", gh, {
+            "tag_name": tag, "name": f"Videolar {TODAY}", "prerelease": True,
+            "body": "Tovar Radar: shu kunning reklama va trend videolari (avtomatik)."})
+    existing = {a["name"]: a["browser_download_url"] for a in rel.get("assets", [])}
+    upload = rel["upload_url"].split("{")[0]
+
+    def work(job):
+        row, name = job
+        fname = re.sub(r"[^A-Za-z0-9_.-]", "_", name)[:80] + ".mp4"
+        if fname in existing:
+            row["video"] = existing[fname]
+            return True
+        src = row.get("video")
+        if not src:
+            return False
+        try:
+            headers = {"Authorization": f"Bearer {apify_token}"} if "api.apify.com" in src and apify_token else {}
+            blob = http_get(src, timeout=90, headers=headers)
+            if len(blob) < 20_000 or len(blob) > max_mb * 1_000_000:
+                return False
+            asset = gh_api("POST", f"{upload}?name={fname}", gh, data=blob, ctype="video/mp4", timeout=300)
+            row["video"] = asset["browser_download_url"]
+            row["video_saved"] = True
+            return True
+        except Exception as e:
+            print("video:", name, e)
+            return False
+
+    with ThreadPoolExecutor(6) as ex:
+        ok = sum(ex.map(work, jobs))
+
+    # eski kunlarning videolarini o'chirish
+    try:
+        for r in gh_api("GET", f"{api}/releases?per_page=50", gh):
+            t = r.get("tag_name", "")
+            if t.startswith("videos-") and (days_since(t[7:]) or 0) > keep_days:
+                gh_api("DELETE", f"{api}/releases/{r['id']}", gh)
+                gh_api("DELETE", f"{api}/git/refs/tags/{t}", gh)
+    except Exception as e:
+        print("eski videolarni o'chirish:", e)
+    return {"mirrored": ok, "total": len(jobs)}
+
+
 # ---------------------------------------------------------------- asosiy
 
 def main():
@@ -497,7 +571,7 @@ def main():
             items = run_actor(tt["actor"], {
                 "hashtags": tt["hashtags"],
                 "resultsPerPage": tt["results_per_hashtag"],
-                "shouldDownloadVideos": False,
+                "shouldDownloadVideos": True,   # TikTok O'zbekistonda yopiq — videoni o'zimiz saqlaymiz
                 "shouldDownloadCovers": False,
                 "shouldDownloadAvatars": False,
                 "shouldDownloadMusicCovers": False,
@@ -564,6 +638,22 @@ def main():
             meta["errors"].extend(f"competitor {e}" for e in errs)
         except Exception as e:
             meta["errors"].append(f"competitors: {e}")
+
+    # 7) Videolarni saqlash (TikTok, Instagram, reklamalar)
+    jobs = []
+    for i, r in enumerate(feed.get("tiktok") or []):
+        jobs.append((r, f"tt_{r.get('id') or i}"))
+    for i, r in enumerate(feed.get("instagram") or []):
+        jobs.append((r, f"ig_{(r.get('url') or '').rstrip('/').split('/')[-1] or i}"))
+    ads_feed = feed.get("ads") or {}
+    for i, r in enumerate((ads_feed.get("long_running") or [])[:25] + (ads_feed.get("new") or [])[:15]):
+        name = "ad_" + ((r.get("library") or "").split("id=")[-1] or str(i))
+        jobs.append((r, name))
+    try:
+        meta["videos"] = mirror_videos([j for j in jobs if j[0].get("video")], token,
+                                       keep_days=cfg.get("video_keep_days", 5))
+    except Exception as e:
+        meta["errors"].append(f"videos: {e}")
 
     feed["meta"] = {k: v for k, v in meta.items() if k not in ("date", "collected_at")}
     save(os.path.join(out_dir, "meta.json"), meta)

@@ -22,6 +22,7 @@ jobs:
       - name: Ma'lumot yig'ish
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/collect.py
 
       - name: Natijani saqlash

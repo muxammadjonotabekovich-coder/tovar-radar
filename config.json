@@ -30,7 +30,7 @@
       "amazonfinds",
       "musthaves"
     ],
-    "results_per_hashtag": 8
+    "results_per_hashtag": 5
   },
   "ads_library": {
     "enabled": true,
@@ -88,5 +88,6 @@
     ],
     "max_stores": 40,
     "max_new_checks_per_day": 15
-  }
+  },
+  "video_keep_days": 5
 }
