@@ -1,15 +1,11 @@
 {
  "date": "2026-12-16",
- "collected_at": "2026-12-16T04:38:40.185684+05:00",
- "errors": [
-  "tiktok: 'str' object has no attribute 'get'",
-  "reddit: r/shutupandtakemymoney: HTTP Error 403: Blocked; r/INEEDIT: HTTP Error 403: Blocked; r/DidntKnowIWantedThat: HTTP Error 403: Blocked"
- ],
+ "collected_at": "2026-12-16T11:43:50.670503+05:00",
+ "errors": [],
  "skipped": [],
  "instagram_count": 24,
  "tiktok_count": 32,
- "ads_count": 160,
+ "ads_count": 40,
  "google_trends_count": 50,
- "reddit_count": 0,
- "competitors_count": 12
+ "competitors_count": 21
 }
