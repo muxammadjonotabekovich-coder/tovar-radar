@@ -19,7 +19,7 @@
       "viralproducts",
       "problemsolved"
     ],
-    "results_per_hashtag": 6
+    "results_per_hashtag": 5
   },
   "tiktok": {
     "enabled": true,
@@ -30,7 +30,7 @@
       "amazonfinds",
       "musthaves"
     ],
-    "results_per_hashtag": 5
+    "results_per_hashtag": 4
   },
   "ads_library": {
     "enabled": true,
