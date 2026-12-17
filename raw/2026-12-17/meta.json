@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-17",
+ "collected_at": "2026-12-17T11:44:05.262986+05:00",
+ "errors": [
+  "ads_library: HTTP Error 502: Bad Gateway"
+ ],
+ "skipped": [],
+ "instagram_count": 20,
+ "tiktok_count": 16,
+ "google_trends_count": 50,
+ "competitors_count": 26,
+ "videos": {
+  "mirrored": 24,
+  "total": 24
+ }
+}

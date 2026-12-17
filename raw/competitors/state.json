@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "9362747719836": {
      "title": "Uproot Pet Hair Roller Pro",
@@ -915,12 +915,13 @@
      "type": "Pet Hair Removers"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "hoperings.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15504743792885": {
      "title": "Unbreakable Knot Bracelet",
@@ -5423,12 +5424,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "worthyalways.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "11088933486897": {
      "title": "Breathe You've Got This Bracelet",
@@ -6187,12 +6189,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "cherishthese.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15478906421435": {
      "title": "To My Daughter - Birthstone Heart Necklace",
@@ -10695,18 +10698,19 @@
      "type": "Jewelry"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "baby-knits.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "11024447996250": {
      "title": "Baby Knits™ Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket-strawberry-cream",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-amelia_1.jpg?v=1791447866",
      "type": null
@@ -10714,8 +10718,8 @@
     "11024437707098": {
      "title": "Baby Knits™ Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket-woodland",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-daniel_1.jpg?v=1791447867",
      "type": null
@@ -10723,8 +10727,8 @@
     "11024428106074": {
      "title": "Baby Knits™ Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket-ocean-meadow",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-noah_1.jpg?v=1791447867",
      "type": null
@@ -10732,8 +10736,8 @@
     "11024420208986": {
      "title": "Baby Knits™ Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket-lagoon",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-liam_1.jpg?v=1791447866",
      "type": null
@@ -10741,8 +10745,8 @@
     "11024408707418": {
      "title": "Baby Knits™ Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket-pastel-rainbow",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-olivia_1.jpg?v=1791447867",
      "type": null
@@ -10750,8 +10754,8 @@
     "11023911027034": {
      "title": "Baby Knits™  Personalized Corduroy Basket",
      "handle": "baby-knits-personalized-corduroy-basket",
-     "price": 26.59,
-     "compare_at": 53.17,
+     "price": 26.69,
+     "compare_at": 53.38,
      "created": "2026-10-08",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/k05-daniel_1.jpg?v=1791447867",
      "type": null
@@ -10759,7 +10763,7 @@
     "10234771276122": {
      "title": "Baby Knits Gift Card",
      "handle": "baby-knits-gift-card",
-     "price": 9.33,
+     "price": 9.37,
      "compare_at": null,
      "created": "2025-06-06",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/Ella-basket.jpg?v=1745846294",
@@ -10768,7 +10772,7 @@
     "10226793283930": {
      "title": "Would you like gift wrapping?",
      "handle": "would-you-like-gift-wrapping-8",
-     "price": 3.68,
+     "price": 3.7,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10777,7 +10781,7 @@
     "10226793218394": {
      "title": "Add custom note?",
      "handle": "add-custom-note-8",
-     "price": 0.92,
+     "price": 0.93,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10786,7 +10790,7 @@
     "10226793120090": {
      "title": "Choose an Icon (optional) 3 L+M",
      "handle": "choose-an-icon-optional-lm-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/A-FLOWER_7a2e9ca1-10b0-4428-b9d8-581fe1b1fd32.png?v=1748904579",
@@ -10795,7 +10799,7 @@
     "10226793021786": {
      "title": "Choose an Icon (optional) MS",
      "handle": "choose-an-icon-optional-ms-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/A-FLOWER_7a2e9ca1-10b0-4428-b9d8-581fe1b1fd32.png?v=1748904579",
@@ -10804,7 +10808,7 @@
     "10226792956250": {
      "title": "Choose an Icon (optional) LS",
      "handle": "choose-an-icon-optional-ls-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/A-FLOWER_7a2e9ca1-10b0-4428-b9d8-581fe1b1fd32.png?v=1748904579",
@@ -10813,7 +10817,7 @@
     "10226792890714": {
      "title": "Optional Icon Basket 4 (4 Pack)",
      "handle": "optional-icon-basket-4-4-pack-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10822,7 +10826,7 @@
     "10226792792410": {
      "title": "Optional Icon Basket 3 (4 Pack)",
      "handle": "optional-icon-basket-3-4-pack-6",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10831,7 +10835,7 @@
     "10226792726874": {
      "title": "Choose an Icon (optional) ML",
      "handle": "choose-an-icon-optional-ml-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10840,7 +10844,7 @@
     "10226792628570": {
      "title": "Choose an Icon (optional) SL",
      "handle": "choose-an-icon-optional-sl-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10849,7 +10853,7 @@
     "10226792530266": {
      "title": "Choose an Icon (optional) 3 (2+1)",
      "handle": "copy-of-choose-an-icon-optional-3-2-1-m-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10858,7 +10862,7 @@
     "10226792431962": {
      "title": "Choose an Icon (optional) SM",
      "handle": "choose-an-icon-optional-sm-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10867,7 +10871,7 @@
     "10226792366426": {
      "title": "Choose an Icon (optional) 3 (2+1) M",
      "handle": "choose-an-icon-optional-3-2-1-m-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10876,7 +10880,7 @@
     "10226792268122": {
      "title": "Choose an Icon (optional) 3 (2+1) S",
      "handle": "choose-an-icon-optional-3-2-1-s-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10885,7 +10889,7 @@
     "10226792104282": {
      "title": "Optional Icon Basket 2 (4 Pack)",
      "handle": "optional-icon-basket-2-4-pack-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10894,7 +10898,7 @@
     "10226792038746": {
      "title": "Optional Icon Basket 1 (4 Pack)",
      "handle": "optional-icon-basket-1-4-pack-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10903,7 +10907,7 @@
     "10226791940442": {
      "title": "Choose an Icon (optional) 2 (2+1)",
      "handle": "choose-an-icon-optional-2-2-5",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10912,7 +10916,7 @@
     "10226791842138": {
      "title": "Basket Size 2 (2+1)",
      "handle": "basket-size-2-2-5",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10921,7 +10925,7 @@
     "10226791743834": {
      "title": "Basket 1 (2+1) Icon",
      "handle": "basket-1-2-1-icon-4",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10930,7 +10934,7 @@
     "10226791678298": {
      "title": "Choose an Icon",
      "handle": "choose-an-icon-8",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10939,7 +10943,7 @@
     "10226791579994": {
      "title": "Basket Size",
      "handle": "basket-size-7",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10948,7 +10952,7 @@
     "10226724012378": {
      "title": "Would you like gift wrapping?",
      "handle": "would-you-like-gift-wrapping-3",
-     "price": 3.68,
+     "price": 3.7,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10957,7 +10961,7 @@
     "10226723979610": {
      "title": "Add custom note?",
      "handle": "add-custom-note-3",
-     "price": 0.92,
+     "price": 0.93,
      "compare_at": null,
      "created": "2025-06-02",
      "image": null,
@@ -10966,7 +10970,7 @@
     "10220993675610": {
      "title": "Choose an Icon (optional) LM",
      "handle": "choose-an-icon-optional-lm",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-31",
      "image": null,
@@ -10975,7 +10979,7 @@
     "10220989219162": {
      "title": "Choose an Icon (optional) MS",
      "handle": "choose-an-icon-optional-ms",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-31",
      "image": null,
@@ -10984,7 +10988,7 @@
     "10220983943514": {
      "title": "Choose an Icon (optional) LS",
      "handle": "choose-an-icon-optional-ls",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-31",
      "image": null,
@@ -10993,7 +10997,7 @@
     "10219818090842": {
      "title": "Optional Icon Basket 4 (4 Pack)",
      "handle": "copy-of-optional-icon-basket-3-4-pack-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-30",
      "image": null,
@@ -11002,7 +11006,7 @@
     "10219818025306": {
      "title": "Optional Icon Basket 3 (4 Pack)",
      "handle": "optional-icon-basket-3-4-pack-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-30",
      "image": null,
@@ -11011,7 +11015,7 @@
     "10219348722010": {
      "title": "Choose an Icon (optional) ML",
      "handle": "choose-an-icon-optional-ml",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-30",
      "image": null,
@@ -11020,7 +11024,7 @@
     "10219344068954": {
      "title": "Choose an Icon (optional) SL",
      "handle": "choose-an-icon-optional-sl",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-30",
      "image": null,
@@ -11029,7 +11033,7 @@
     "10219333747034": {
      "title": "Choose an Icon L (optional) (2+1)",
      "handle": "copy-of-choose-an-icon-optional-3-2-1-m",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-30",
      "image": null,
@@ -11038,7 +11042,7 @@
     "10189749780826": {
      "title": "Choose an Icon (optional) SM",
      "handle": "copy-of-copy-of-copy-of-copy-of-copy-of-copy-of-choose-an-icon-1-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-14",
      "image": null,
@@ -11047,7 +11051,7 @@
     "10189742211418": {
      "title": "Choose an Icon (optional) 3 (2+1) M",
      "handle": "copy-of-copy-of-copy-of-copy-of-copy-of-choose-an-icon-1-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-14",
      "image": null,
@@ -11056,7 +11060,7 @@
     "10189742145882": {
      "title": "Choose an Icon (optional) 3 (2+1) S",
      "handle": "copy-of-copy-of-copy-of-copy-of-choose-an-icon-1-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-14",
      "image": null,
@@ -11065,7 +11069,7 @@
     "10187592204634": {
      "title": "Optional Icon Basket 2 (4 Pack)",
      "handle": "optional-icon-basket-3-4-pack",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-05-12",
      "image": null,
@@ -11074,7 +11078,7 @@
     "10149210751322": {
      "title": "Copy of Copy of Copy of Copy of Copy of Choose an Icon -1",
      "handle": "copy-of-copy-of-copy-of-copy-of-copy-of-choose-an-icon-2",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11083,7 +11087,7 @@
     "10149210718554": {
      "title": "Copy of Copy of Copy of Copy of Choose an Icon -1",
      "handle": "copy-of-copy-of-copy-of-copy-of-choose-an-icon-2",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11092,7 +11096,7 @@
     "10149210685786": {
      "title": "Copy of Copy of Copy of Choose an Icon -1",
      "handle": "copy-of-copy-of-copy-of-choose-an-icon-2",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11101,7 +11105,7 @@
     "10149210653018": {
      "title": "Copy of Copy of Choose an Icon -1",
      "handle": "copy-of-copy-of-choose-an-icon-2",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11110,7 +11114,7 @@
     "10149210620250": {
      "title": "Copy of Copy of Basket Size-1",
      "handle": "copy-of-copy-of-basket-size-2",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11119,7 +11123,7 @@
     "10149210554714": {
      "title": "Choose an Icon -1",
      "handle": "choose-an-icon-2",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11128,7 +11132,7 @@
     "10149210489178": {
      "title": "Bundle",
      "handle": "bundle-1",
-     "price": 46.45,
+     "price": 46.64,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11137,7 +11141,7 @@
     "10148972364122": {
      "title": "Optional Icon Basket 1 (4 Pack)",
      "handle": "copy-of-copy-of-copy-of-copy-of-copy-of-choose-an-icon-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11146,7 +11150,7 @@
     "10148924850522": {
      "title": "Choose an Icon (optional) 2 (2+1)",
      "handle": "copy-of-copy-of-choose-an-icon-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11155,7 +11159,7 @@
     "10148924817754": {
      "title": "Basket Size 2 (2+1)",
      "handle": "copy-of-copy-of-basket-size-1",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11164,7 +11168,7 @@
     "10148924752218": {
      "title": "Basket 1 (2+1) Icon",
      "handle": "copy-of-choose-an-icon-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11173,7 +11177,7 @@
     "10148924686682": {
      "title": "Choose an Icon",
      "handle": "choose-an-icon-3",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11182,7 +11186,7 @@
     "10148924621146": {
      "title": "Basket Size",
      "handle": "basket-size-3",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-04-10",
      "image": null,
@@ -11191,8 +11195,8 @@
     "10080317342042": {
      "title": "Baby Knits™  Multicolor Personalized Knitted Basket",
      "handle": "baby-knits-multicolour-personalized-knitted-basket",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2025-03-11",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/Lottie-Multicol-2.jpg?v=1750264976",
      "type": null
@@ -11200,7 +11204,7 @@
     "10080338936154": {
      "title": "Would you like gift wrapping?",
      "handle": "would-you-like-gift-wrapping-2",
-     "price": 3.68,
+     "price": 3.7,
      "compare_at": null,
      "created": "2025-03-11",
      "image": null,
@@ -11209,7 +11213,7 @@
     "10080338805082": {
      "title": "Add custom note?",
      "handle": "add-custom-note-2",
-     "price": 0.92,
+     "price": 0.93,
      "compare_at": null,
      "created": "2025-03-11",
      "image": null,
@@ -11218,7 +11222,7 @@
     "10080338739546": {
      "title": "Choose an Icon",
      "handle": "choose-an-icon-1",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-03-11",
      "image": null,
@@ -11227,7 +11231,7 @@
     "10080338641242": {
      "title": "Basket Size",
      "handle": "basket-size-1",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-03-11",
      "image": null,
@@ -11236,7 +11240,7 @@
     "10074401440090": {
      "title": "Korbgröße - Bestellkorrektur",
      "handle": "korbgrosse-bestellkorrektur",
-     "price": 3.12,
+     "price": 3.13,
      "compare_at": null,
      "created": "2025-03-07",
      "image": null,
@@ -11245,7 +11249,7 @@
     "10066707087706": {
      "title": "Möchtest du eine Geschenkverpackung?",
      "handle": "would-you-like-gift-wrapping-1",
-     "price": 3.68,
+     "price": 3.7,
      "compare_at": null,
      "created": "2025-03-03",
      "image": null,
@@ -11254,7 +11258,7 @@
     "10066706989402": {
      "title": "Eigene Notiz hinzufügen?",
      "handle": "add-custom-note-1",
-     "price": 0.92,
+     "price": 0.93,
      "compare_at": null,
      "created": "2025-03-03",
      "image": null,
@@ -11263,7 +11267,7 @@
     "10066706956634": {
      "title": "Wähle ein Symbol (optional)",
      "handle": "choose-an-icon",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2025-03-03",
      "image": null,
@@ -11272,7 +11276,7 @@
     "10066706923866": {
      "title": "Korbgröße",
      "handle": "basket-size",
-     "price": 9.23,
+     "price": 9.27,
      "compare_at": null,
      "created": "2025-03-03",
      "image": null,
@@ -11299,8 +11303,8 @@
     "9910022013274": {
      "title": "Animal Plushie Toy",
      "handle": "animal-plushie-toy",
-     "price": 7.42,
-     "compare_at": 13.95,
+     "price": 7.45,
+     "compare_at": 14.0,
      "created": "2024-11-21",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/Bear-removebg-preview.png?v=1732212962",
      "type": null
@@ -11308,7 +11312,7 @@
     "9907157762394": {
      "title": "Choose an Icon",
      "handle": "avis-option-1732028884572-346593",
-     "price": 2.79,
+     "price": 2.8,
      "compare_at": null,
      "created": "2024-11-19",
      "image": null,
@@ -11317,8 +11321,8 @@
     "9843027902810": {
      "title": "Handmade Crochet Animal",
      "handle": "crochet-animal-plushie",
-     "price": 11.1,
-     "compare_at": 12.97,
+     "price": 11.14,
+     "compare_at": 13.02,
      "created": "2024-10-13",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/3-removebg-preview.png?v=1728823478",
      "type": null
@@ -11326,7 +11330,7 @@
     "9843249021274": {
      "title": "Knitted Blanket",
      "handle": "knitted-blanket",
-     "price": 13.95,
+     "price": 14.0,
      "compare_at": null,
      "created": "2024-10-13",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/variant-image-6-removebg-preview.png?v=1728831704",
@@ -11335,8 +11339,8 @@
     "9823913050458": {
      "title": "Basket Size",
      "handle": "avis-option-1727776795315-141779",
-     "price": 9.23,
-     "compare_at": 18.56,
+     "price": 9.27,
+     "compare_at": 18.64,
      "created": "2024-10-01",
      "image": null,
      "type": "Avis-add-charge"
@@ -11344,19 +11348,20 @@
     "9732913955162": {
      "title": "Baby Knits™ Personalized Knitted Basket",
      "handle": "baby-knits-personalized-knitted-basket",
-     "price": 25.65,
-     "compare_at": 51.31,
+     "price": 25.75,
+     "compare_at": 51.51,
      "created": "2024-08-22",
      "image": "https://cdn.shopify.com/s/files/1/0891/4865/3914/files/Ella-basket.jpg?v=1745846294",
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "skiguards.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "10581933555978": {
      "title": "Premium Ski Balaclava",
@@ -11485,12 +11490,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "qomfortco.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "7886996373622": {
      "title": "Couples Value Bundle",
@@ -11664,13 +11670,23 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "diy-artclub.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
+    "16225329447237": {
+     "title": "Castle at Golden Dusk | Paint by Number",
+     "handle": "castle-at-golden-dusk-paint-by-number",
+     "price": 24.95,
+     "compare_at": 80.0,
+     "created": "2026-10-04",
+     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/1182196_-_Castle_at_Golden_Dusk.png?v=1791106454",
+     "type": "Normal Paintings"
+    },
     "16334738194757": {
      "title": "Spring Chapter in Paris | Paint by Number",
      "handle": "spring-chapter-in-paris-paint-by-number",
@@ -16161,23 +16177,15 @@
      "created": "2026-11-30",
      "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2123_-_Lavender_Shutters_Set.png?v=1795996853",
      "type": "Mini Paintings"
-    },
-    "16428898025797": {
-     "title": "6 Mini Paintings - Ladybug Garden Set",
-     "handle": "6-mini-paintings-ladybug-garden-set",
-     "price": 34.95,
-     "compare_at": 90.0,
-     "created": "2026-11-30",
-     "image": "https://cdn.shopify.com/s/files/1/0484/3366/0054/files/MPB2122_-_Ladybug_Garden_Set.png?v=1795996853",
-     "type": "Mini Paintings"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "corazongiftco.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15428748345654": {
      "title": "Rose Perfume",
@@ -16423,7 +16431,8 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "coverland.com": {
    "source": "reklamadan topildi",
@@ -16433,7 +16442,7 @@
   "magicjohn.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "10484010221787": {
      "title": "iPhone Duo Matte Case & AR-HD Screen Protector Set",
@@ -17435,12 +17444,13 @@
      "type": "Lens Protector"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "creative.lighting": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "16176095199612": {
      "title": "WinterGleam™ Christmas Tree",
@@ -20287,7 +20297,8 @@
      "type": "Decorative Light"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "EUR"
   },
   "carmount.uk": {
    "source": "reklamadan topildi",
@@ -20297,7 +20308,7 @@
   "evolvedchargers.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "16591464759564": {
      "title": "Edge Base Duo",
@@ -20912,7 +20923,8 @@
      "type": "iPhone Cases"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "prayersong.com": {
    "source": "reklamadan topildi",
@@ -20932,7 +20944,7 @@
   "lifeinbox.co": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "8779708334338": {
      "title": "Shipping Protection",
@@ -21007,12 +21019,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "thatcove.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "9792003309896": {
      "title": "Mug Testing Cup",
@@ -21231,12 +21244,13 @@
      "type": "UpCart - Shipping Protection"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "masongenie.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "10005581988121": {
      "title": "Vacuum Genie",
@@ -21635,18 +21649,19 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "orelinajewelry.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15850292576629": {
      "title": "Roselle Watch - Leather",
      "handle": "roselle-watch-leather",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-04-10",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/roselleleatherpp1.jpg?v=1775828455",
      "type": null
@@ -21654,8 +21669,8 @@
     "15850292019573": {
      "title": "Roselle Watch - Two Tone",
      "handle": "roselle-watch-two-tone",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-04-10",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/roselletwotonepp1.jpg?v=1775828427",
      "type": null
@@ -21663,8 +21678,8 @@
     "15850291069301": {
      "title": "Roselle Watch - Gold Noir",
      "handle": "roselle-watch-gold-noir",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-04-10",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/rosellegoldblackpp1.jpg?v=1775828340",
      "type": null
@@ -21672,8 +21687,8 @@
     "15850285760885": {
      "title": "Roselle Watch - Champagne",
      "handle": "roselle-watch-champagne",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-04-10",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/rosellegolpp1.jpg?v=1775827819",
      "type": null
@@ -22230,8 +22245,8 @@
     "15713780400501": {
      "title": "Muse Watch - Champagne",
      "handle": "the-muse-watch-champagne-1",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/musewatchgoldnewpp1.jpg?v=1774884379",
      "type": null
@@ -22239,8 +22254,8 @@
     "15713780302197": {
      "title": "Muse Watch - Two Tone",
      "handle": "the-muse-watch-two-tone",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/musewatcdualtonenewpp1.jpg?v=1774884316",
      "type": null
@@ -22248,8 +22263,8 @@
     "15713780334965": {
      "title": "Muse Watch - Gold Noir",
      "handle": "the-muse-watch-soft-silver",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/musewatchnewgoldblackpp1.jpg?v=1774884552",
      "type": null
@@ -22257,8 +22272,8 @@
     "15713613545845": {
      "title": "Eden Watch - Champagne",
      "handle": "the-eden-watch-champagne",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/freepik__change-the-logo-on-the-dial-of-the-watch-to-the-lo__10727.jpg?v=1769529136",
      "type": null
@@ -22266,8 +22281,8 @@
     "15713613676917": {
      "title": "Eden Watch - Blue Silver",
      "handle": "the-eden-watch-blue-silver",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/freepik__make-this-watch-silver-color-with-a-light-blue-dia__85825.jpg?v=1769610919",
      "type": null
@@ -22275,8 +22290,8 @@
     "15713613644149": {
      "title": "Eden Watch - Pink Silver",
      "handle": "the-eden-watch-pink-silver",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/freepik__make-this-watch-silver-color-with-a-light-pink-dia__85826.jpg?v=1769610920",
      "type": null
@@ -22284,8 +22299,8 @@
     "15713613611381": {
      "title": "Eden Watch - Soft Silver",
      "handle": "the-eden-watch-soft-silver",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/freepik__make-this-watch-silver-colordont-change-anything-e__85824.jpg?v=1769610920",
      "type": null
@@ -22293,8 +22308,8 @@
     "15713561084277": {
      "title": "Luna Watch - Gold Noir",
      "handle": "the-luna-watch-classic-silver-blanc",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/lunablacknewnew1.jpg?v=1779696839",
      "type": null
@@ -22302,8 +22317,8 @@
     "15713561051509": {
      "title": "Luna Watch - Two Tone",
      "handle": "the-luna-watch-classic-two-tone",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/lunadualnewpp1.jpg?v=1779452296",
      "type": null
@@ -22311,8 +22326,8 @@
     "15713560985973": {
      "title": "Luna Watch - Champagne",
      "handle": "the-luna-watch-classic-champagne",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-06",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/lunagoldnewneww1.jpg?v=1779450192",
      "type": null
@@ -22320,8 +22335,8 @@
     "15712367051125": {
      "title": "Valéa Calm Ring",
      "handle": "valea-calm-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2026-02-05",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/valea_gold.jpg?v=1770289096",
      "type": null
@@ -22329,8 +22344,8 @@
     "15712366461301": {
      "title": "Noéa Calm Ring",
      "handle": "noea-calm-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2026-02-05",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/noea_gold.jpg?v=1770289096",
      "type": null
@@ -22338,8 +22353,8 @@
     "15712365871477": {
      "title": "Elvéa Calm Ring",
      "handle": "elvea-calm-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2026-02-05",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/elvea_gold.jpg?v=1770289096",
      "type": null
@@ -22347,8 +22362,8 @@
     "15712365281653": {
      "title": "Olina Calm Ring",
      "handle": "olina-calm-ring-1",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2026-02-05",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/olinapp1.jpg?v=1770289096",
      "type": null
@@ -22356,8 +22371,8 @@
     "15711760515445": {
      "title": "Elara Watch - Gold Noir",
      "handle": "the-elara-watch-silver-plum",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-04",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/elarablackpp1.jpg?v=1774970268",
      "type": null
@@ -22365,8 +22380,8 @@
     "15711760482677": {
      "title": "Elara Watch - Champagne",
      "handle": "the-elara-watch-champagne",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-04",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/eleragoldpp1.jpg?v=1770199789",
      "type": null
@@ -22374,8 +22389,8 @@
     "15711760548213": {
      "title": "Elara Watch - Two Tone",
      "handle": "the-elara-watch-two-tone",
-     "price": 133.4,
-     "compare_at": 266.8,
+     "price": 132.88,
+     "compare_at": 265.75,
      "created": "2026-02-04",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/elaradualpp1anew.jpg?v=1778856236",
      "type": null
@@ -22383,8 +22398,8 @@
     "15673696485749": {
      "title": "Calm Rings by Orélina",
      "handle": "calm-rings-by-orelina",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-12-21",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw1_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22392,8 +22407,8 @@
     "15638345810293": {
      "title": "Calm Rings for Men",
      "handle": "calm-rings-for-men",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-11-17",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Men_ring_1.jpg?v=1763397392",
      "type": null
@@ -22401,8 +22416,8 @@
     "15556867654005": {
      "title": "Olina Calm Spinning Bracelet",
      "handle": "olina-calm-spinning-bracelet",
-     "price": 33.9,
-     "compare_at": 67.79,
+     "price": 33.76,
+     "compare_at": 67.53,
      "created": "2025-10-13",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/braceletpp1.jpg?v=1760346193",
      "type": null
@@ -22410,8 +22425,8 @@
     "15556838162805": {
      "title": "Olina Calm Spinning Necklace",
      "handle": "olina-calm-necklace",
-     "price": 33.9,
-     "compare_at": 67.79,
+     "price": 33.76,
+     "compare_at": 67.53,
      "created": "2025-10-13",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/necklacepp6.jpg?v=1760345354",
      "type": null
@@ -22419,8 +22434,8 @@
     "15497637560693": {
      "title": "Olina Calm Ring",
      "handle": "olina-calm-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-09-21",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/olinapp1.jpg?v=1770289096",
      "type": null
@@ -22491,8 +22506,8 @@
     "15202067743093": {
      "title": "Cléa Calm Ring",
      "handle": "clea-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw4_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22500,8 +22515,8 @@
     "15202067677557": {
      "title": "Soléa Calm Ring",
      "handle": "solea-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw6_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22509,8 +22524,8 @@
     "15202067579253": {
      "title": "Floréa Calm Ring",
      "handle": "florea-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw3_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22518,8 +22533,8 @@
     "15202067513717": {
      "title": "Oriva Calm Ring",
      "handle": "oriva-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw5_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22527,8 +22542,8 @@
     "15202065580405": {
      "title": "Auréa Calm Ring",
      "handle": "aurea-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw2_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22536,8 +22551,8 @@
     "15202065547637": {
      "title": "Luméa Calm Ring",
      "handle": "lumea-anxiety-ring",
-     "price": 27.34,
-     "compare_at": 54.67,
+     "price": 27.23,
+     "compare_at": 54.46,
      "created": "2025-07-23",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw1_pp1_new.jpg?v=1770289096",
      "type": null
@@ -22545,19 +22560,20 @@
     "15194877428085": {
      "title": "Calm Rings by Orélina",
      "handle": "anxiety-rings®",
-     "price": 27.34,
-     "compare_at": 4647.21,
+     "price": 27.23,
+     "compare_at": 4628.87,
      "created": "2025-07-21",
      "image": "https://cdn.shopify.com/s/files/1/0917/0740/8757/files/Jw1_pp1_new.jpg?v=1770289096",
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "pinauto-store.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "16350513856847": {
      "title": "Wireless Car Vacuum Cleaner",
@@ -22571,7 +22587,7 @@
     "16350513791311": {
      "title": "Windshield Wiper Hole Protection (2 Pcs)",
      "handle": "windshield-wiper-hole-protection-2-pieces",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 17.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/2_9c3d4ab3-5fe8-4555-888c-da52499bc443.jpg?v=1790687065",
@@ -22580,7 +22596,7 @@
     "16350513725775": {
      "title": "Windshield Sunshade",
      "handle": "windshield-sunshade",
-     "price": 26.0,
+     "price": 25.0,
      "compare_at": 0.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_4eb25674-dff6-4a1f-8001-35cbd7061c6b.jpg?v=1790687062",
@@ -22590,7 +22606,7 @@
      "title": "Wash Brush – Retractable Double Layer Car",
      "handle": "wash-brush-retractable-double-layer-car",
      "price": 33.0,
-     "compare_at": 241.0,
+     "compare_at": 240.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/wash-brush-retractable-double-layer-car-642403.jpg?v=1790687060",
      "type": null
@@ -22698,7 +22714,7 @@
      "title": "Anti-shock and anti-scratch door protectors (4 pieces)",
      "handle": "protections-de-portes-anti-chocs",
      "price": 15.0,
-     "compare_at": 26.0,
+     "compare_at": 25.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/25_fc27c9f2-2224-4b87-9bd7-51e12f7d61f2.jpg?v=1790687019",
      "type": null
@@ -22743,7 +22759,7 @@
      "title": "Premium Car Mats – Perfect Custom Fit for Every Car",
      "handle": "premium-car-mats",
      "price": 44.0,
-     "compare_at": 110.0,
+     "compare_at": 109.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/9af07b9e-f03d-413c-8c50-a001923a0099.jpg?v=1790686996",
      "type": null
@@ -23003,7 +23019,7 @@
     "16350509957455": {
      "title": "Car Front Hook - The Ultimate Car Organizer",
      "handle": "double-car-hook-the-ultimate-car-organizer-copie",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 28.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/2_d270ef42-b510-44b3-95bb-4d2798053f09.jpg?v=1790686888",
@@ -23012,7 +23028,7 @@
     "16350509891919": {
      "title": "Double Car Hook - The Ultimate Car Organizer",
      "handle": "double-car-hook-the-ultimate-car-organizer",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 28.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_a6ac7667-8d69-41e0-9366-95fc98092cf6.jpg?v=1790686881",
@@ -23021,8 +23037,8 @@
     "16350509662543": {
      "title": "Door Sill Protectors with Logo — Front Doors, Rear Doors & Trunk",
      "handle": "door-sill-protectors-with-logo",
-     "price": 14.0,
-     "compare_at": 26.0,
+     "price": 13.0,
+     "compare_at": 25.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_bed27f54-a642-4d7b-8532-81e63cd67635.jpg?v=1790686877",
      "type": null
@@ -23030,8 +23046,8 @@
     "16350509629775": {
      "title": "Connected HD display with CarPlay and Android Auto",
      "handle": "display-hd-carplay",
-     "price": 110.0,
-     "compare_at": 285.0,
+     "price": 109.0,
+     "compare_at": 284.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/connected-hd-display-with-carplay-and-android-auto-455341.jpg?v=1790686872",
      "type": null
@@ -23057,7 +23073,7 @@
     "16350509433167": {
      "title": "Customized Waste Carrier",
      "handle": "customized-waste-carrier",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 27.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_556b680d-e9e0-495e-8145-d78e2d84eeec.jpg?v=1790686864",
@@ -23075,7 +23091,7 @@
     "16350509171023": {
      "title": "Customized car freshener 3.0",
      "handle": "customized-car-freshener",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 22.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/6_3e0f800b-3858-49ec-830a-61e28688a37d.jpg?v=1790686857",
@@ -23103,7 +23119,7 @@
      "title": "Custom Indoor LED Mood Discs",
      "handle": "custom-indoor-led-mood-discs",
      "price": 20.0,
-     "compare_at": 29.0,
+     "compare_at": 28.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/Captured_ecran2023-08-03a21.31.23.png?v=1790686848",
      "type": null
@@ -23111,7 +23127,7 @@
     "16350508745039": {
      "title": "Custom Car Hooks",
      "handle": "custom-car-hooks",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 28.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_66aaadd4-a12d-4534-a7a0-8c8247c1caac.jpg?v=1790686842",
@@ -23129,7 +23145,7 @@
     "16350508646735": {
      "title": "Shift Hoodie - Hoodie for Gear Shifter",
      "handle": "creative-knob-pullover",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 22.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1693410682573-3f58bb712a2e4699a5e0540a301fba1d-goods.png?v=1790686835",
@@ -23237,7 +23253,7 @@
     "16350507893071": {
      "title": "Ambient Lighting for a Stylish Ride",
      "handle": "ambient-lighting-for-a-stylish-ride",
-     "price": 14.0,
+     "price": 13.0,
      "compare_at": 33.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/1_d5daaff3-0d5e-4930-aca2-1f5d12b9cc77.jpg?v=1790686801",
@@ -23318,7 +23334,7 @@
     "16350507270479": {
      "title": "✨2023 NEW Cell Phone Holder",
      "handle": "2023-new-cell-phone-holder",
-     "price": 26.0,
+     "price": 25.0,
      "compare_at": 0.0,
      "created": "2026-09-29",
      "image": "https://cdn.shopify.com/s/files/1/0776/7438/1647/files/2ddea515f1a281cf4861900b33094d2ce6113d07.jpg?v=1790686778",
@@ -23343,12 +23359,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "EUR"
   },
   "levidecupp.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15536816292161": {
      "title": "LEVIDE Back Brace",
@@ -23450,12 +23467,13 @@
      "type": "Beauty"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "trueseamoss.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "9639509065883": {
      "title": "ENERGY SEA MOSS GEL – GRAPEFRUIT",
@@ -25879,7 +25897,8 @@
      "type": "Raw and dried"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "scentbird.com": {
    "source": "reklamadan topildi",
@@ -25894,7 +25913,7 @@
   "emma-sleep.in": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "10284293292352": {
      "title": "Set of 2 Hybrid Pillow - Bundle",
@@ -26086,7 +26105,8 @@
      "type": "Pillows"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "INR"
   },
   "runway.com": {
    "source": "reklamadan topildi",
@@ -26096,7 +26116,7 @@
   "flairfutbol.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "16643574792460": {
      "title": "Winter Duo",
@@ -26738,7 +26758,8 @@
      "type": "ACCESSORIES"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "EUR"
   },
   "universalyums.com": {
    "source": "reklamadan topildi",
@@ -26748,7 +26769,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15549726949450": {
      "title": "360° Ring Stand Metal Bumper Case for iPhone Duo",
@@ -27507,12 +27528,13 @@
      "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "8362530144456": {
      "title": "Rotating Puzzle Board with 4 Drawers and Cover, 1000 Pieces",
@@ -29342,13 +29364,86 @@
      "type": "Educational Toys"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
+    "15590839156951": {
+     "title": "Pguin",
+     "handle": "pguin",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15591142326487": {
+     "title": "FKPUP",
+     "handle": "fkpup",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15591109918935": {
+     "title": "Slow rise Kitten dumpling 1212",
+     "handle": "slow-rise-kitten-dumpling",
+     "price": 10.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15591084622039": {
+     "title": "Cnane",
+     "handle": "cnane",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15590925664471": {
+     "title": "Fkup",
+     "handle": "fkup",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15590905020631": {
+     "title": "Kmtn",
+     "handle": "kmtn",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15590886998231": {
+     "title": "Clorc",
+     "handle": "clorc",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
+    "15590813696215": {
+     "title": "4949 Candy Cane Jumbo",
+     "handle": "4949-candy-cane-jumbo",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null
+    },
     "15585023754455": {
      "title": "Sweetish Jellies: Bouncy Berries 4.2oz (8-pack)",
      "handle": "sweetish-jellies-bouncy-berries-4-2oz-8-pack",
@@ -29668,15 +29763,6 @@
      "title": "0000 Rainbow Mystery dumpling",
      "handle": "0000-rainbow-mystery-dumpling",
      "price": 16.99,
-     "compare_at": null,
-     "created": "2026-12-09",
-     "image": null,
-     "type": null
-    },
-    "15563223105751": {
-     "title": "4113 mini duck dumpling",
-     "handle": "4113-mini-duck-dumpling",
-     "price": 9.99,
      "compare_at": null,
      "created": "2026-12-09",
      "image": null,
@@ -33785,72 +33871,10 @@
      "created": "2026-09-02",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/1aa79dfdf6819d10f3446c931dca389c9e2c48387231633c3fbfc25952458422.webp?v=1788379369",
      "type": null
-    },
-    "9386015097047": {
-     "title": "Crazy Arons Goodnight Cactus Thinking Putty",
-     "handle": "crazy-arons-goodnight-cactus-thinking-putty",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_5273f03f-de44-4de3-a604-23ec82d7906f.jpg?v=1788280973",
-     "type": null
-    },
-    "9386001760471": {
-     "title": "Crazy Arons Falling Water Thinking Putty",
-     "handle": "crazy-arons-falling-water-thinking-putty",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_dd0614d5-8a22-41c8-976f-e546e84ae7ce.jpg?v=1788280781",
-     "type": null
-    },
-    "9385996320983": {
-     "title": "Crazy Arons Super Scarab Thinking Putty",
-     "handle": "crazy-arons-super-scarab-thinking-putty",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_11d64150-0b39-41b9-a06c-b4626c0cae5c.jpg?v=1788280704",
-     "type": null
-    },
-    "9385974300887": {
-     "title": "Crazy Arons Galatic Thinking putty",
-     "handle": "crazy-arons-galatic-thinking-putty",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_094a6eb0-af0e-406d-b3ae-68616a17c434.jpg?v=1788280400",
-     "type": null
-    },
-    "9385900638423": {
-     "title": "Clic Keaz Keyboard Mega Pack",
-     "handle": "clic-keaz-keyboard-mega-pack",
-     "price": 75.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_4614a7ec-baa7-402a-bce1-fe8b4f0d675e.jpg?v=1788278128",
-     "type": null
-    },
-    "9385844146391": {
-     "title": "Clic Keaz Bubble Pops Series 3 Delux",
-     "handle": "clic-keaz-bubble-pops-series-3-delux",
-     "price": 29.99,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_71dc2064-bdb3-421e-ba22-03d5ea3a668e.jpg?v=1788277924",
-     "type": null
-    },
-    "9385832677591": {
-     "title": "Crunchy Corn",
-     "handle": "crunchy-corn",
-     "price": 10.0,
-     "compare_at": null,
-     "created": "2026-09-01",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/7b1919a93f326ca10e8d796719beb865aa0524ea5d53fd2fcc8967d4323eae42.webp?v=1788277526",
-     "type": null
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "offer.rapidradios.com": {
    "source": "reklamadan topildi",
@@ -33860,13 +33884,13 @@
   "mellowsleep.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "15595276468477": {
      "title": "BUNDLE: The Fluffy Comforter Set",
      "handle": "fluffy-comforter-set",
-     "price": 233.95,
-     "compare_at": 559.97,
+     "price": 188.97,
+     "compare_at": 479.98,
      "created": "2026-12-15",
      "image": "https://cdn.shopify.com/s/files/1/0751/4351/2317/files/15489083244797-07.png?v=1794522692",
      "type": "Bundle - Website"
@@ -34333,7 +34357,7 @@
     "9307000275197": {
      "title": "Waterproof & Stain-Resistant Hotel Pillow (2-Pack)",
      "handle": "waterproof-stain-resistant-hotel-pillow-copy",
-     "price": 39.99,
+     "price": 59.99,
      "compare_at": 104.99,
      "created": "2026-06-09",
      "image": "https://cdn.shopify.com/s/files/1/0751/4351/2317/files/2pil50_OFF.png?v=1781022446",
@@ -34574,7 +34598,8 @@
      "type": "Main Product"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "motohorn.com": {
    "source": "reklamadan topildi",
@@ -34584,7 +34609,7 @@
   "iconic-puzzles.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "products": {
     "9610799186243": {
      "title": "Real Madrid CF® 25/26 Team Wooden Puzzle",
@@ -39087,7 +39112,8 @@
      "type": "Wooden Puzzle"
     }
    },
-   "first_tracked": "2026-12-16"
+   "first_tracked": "2026-12-16",
+   "currency": "USD"
   },
   "tireagent.com": {
    "source": "reklamadan topildi",
