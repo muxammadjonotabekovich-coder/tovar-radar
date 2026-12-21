@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-21",
+ "collected_at": "2026-12-21T19:19:41.108995+05:00",
+ "errors": [
+  "competitor duocaseco.com: HTTP Error 429: Too Many Requests",
+  "competitor forfullfun.com: HTTP Error 429: Too Many Requests",
+  "competitor mykidztoys.com: HTTP Error 429: Too Many Requests",
+  "competitor lumekoshop.com: HTTP Error 429: Too Many Requests",
+  "competitor triptopp.com: HTTP Error 429: Too Many Requests",
+  "competitor highpeakco.com: HTTP Error 429: Too Many Requests"
+ ],
+ "skipped": [],
+ "instagram_count": 20,
+ "tiktok_count": 16,
+ "ads_count": 40,
+ "google_trends_count": 50,
+ "competitors_count": 1,
+ "videos": {
+  "mirrored": 44,
+  "total": 44
+ }
+}
