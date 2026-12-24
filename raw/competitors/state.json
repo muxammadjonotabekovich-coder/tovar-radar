@@ -36,11 +36,139 @@
    "currency": "USD"
   },
   "skiguards.com": {
-   "source": "reklamadan topildi",
-   "is_shopify": false,
-   "checked": "2026-12-21",
+   "source": "siz qo'shgan",
+   "is_shopify": true,
+   "checked": "2026-12-24",
    "first_tracked": "2026-12-16",
-   "currency": "USD"
+   "currency": "USD",
+   "products": {
+    "10581933555978": {
+     "title": "Premium Ski Balaclava",
+     "handle": "premium-ski-balaclava",
+     "price": 24.95,
+     "compare_at": 89.95,
+     "created": "2026-08-03",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/ChatGPTImageAug3_2026_04_38_18PM.png?v=1785767909",
+     "type": null
+    },
+    "10581506326794": {
+     "title": "Premium Ski Lock",
+     "handle": "premium-ski-lock",
+     "price": 24.95,
+     "compare_at": 34.95,
+     "created": "2026-08-02",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/ChatGPTImageAug2_2026_08_39_53PM.png?v=1785696019",
+     "type": null
+    },
+    "10579255918858": {
+     "title": "Thermal Base Layer Set",
+     "handle": "thermal-base-layer-set",
+     "price": 49.95,
+     "compare_at": 60.0,
+     "created": "2026-07-29",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/ChatGPTImageJul29_2026_06_07_21PM.png?v=1785341251",
+     "type": null
+    },
+    "10329291325706": {
+     "title": "SkiGuards Arctic Mittens",
+     "handle": "skiguards-arctic-mitts",
+     "price": 64.95,
+     "compare_at": 89.95,
+     "created": "2025-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/O1CN01TNbgD71mfLg2a5Fn4__2461074981-0-cib.jpg?v=1765289717",
+     "type": null
+    },
+    "10572752847114": {
+     "title": "Skiboot Thermo Heat Sleeve",
+     "handle": "skiboot-thermo-heat-sleeve",
+     "price": 39.95,
+     "compare_at": 50.0,
+     "created": "2026-07-20",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/Mainprodimagestudio.jpg?v=1784541087",
+     "type": null
+    },
+    "10321116102922": {
+     "title": "SkiGuards HyperLens Sunglasses",
+     "handle": "skiguards-hyperlens-sunglasses",
+     "price": 49.95,
+     "compare_at": 70.0,
+     "created": "2025-11-26",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/Black.png?v=1764146122",
+     "type": null
+    },
+    "10317185384714": {
+     "title": "Premium Thermal Leggings",
+     "handle": "premium-thermal-leggings",
+     "price": 39.95,
+     "compare_at": 53.0,
+     "created": "2025-11-24",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/ChatGPTImageNov24_2025_06_07_02PM.png?v=1763982484",
+     "type": null
+    },
+    "10317188628746": {
+     "title": "SkiGuards Alpine Beanie",
+     "handle": "skiguards-alpine-beanie",
+     "price": 24.99,
+     "compare_at": 34.99,
+     "created": "2025-11-24",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/20251124_1247_WhiteBeanie_remix_01kattzrr7f9et4rag7nx5ssej.png?v=1763985178",
+     "type": null
+    },
+    "10313998074122": {
+     "title": "SkiGuards Merino Ski Socks",
+     "handle": "skiguards-merino-ski-socks",
+     "price": 24.99,
+     "compare_at": 34.99,
+     "created": "2025-11-20",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/O1CN01alSRj32BECnMzGxXq__2594558306-0-cib.jpg?v=1763633354",
+     "type": null
+    },
+    "10302022222090": {
+     "title": "SkiGuards LightShift – Photochromatic Goggles",
+     "handle": "photochromatic-ski-goggles-self-adjusting-lens-for-all-weather-conditions",
+     "price": 94.95,
+     "compare_at": 129.0,
+     "created": "2025-11-07",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/Mainprodimageskigoogles.jpg?v=1785742002",
+     "type": null
+    },
+    "10220336939274": {
+     "title": "Premium Ski Carrier Strap",
+     "handle": "premium-ski-carrier-strap",
+     "price": 24.95,
+     "compare_at": 33.0,
+     "created": "2025-09-13",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/S52ed6a71bd804b4ebba9e5a55ac3f451z_jpg_960x960q75_jpg.jpg?v=1763989479",
+     "type": null
+    },
+    "10220351750410": {
+     "title": "Fleece Neck Warmer",
+     "handle": "fleece-neck-warmer",
+     "price": 19.95,
+     "compare_at": 24.95,
+     "created": "2025-09-13",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/20250913_1810_BlackFleeceNeckwarmer_remix_01k51xbznsfhm8fk8gpb8h38wx.jpg?v=1757779942",
+     "type": null
+    },
+    "10169980027146": {
+     "title": "SkiBeats Pro - Headphones",
+     "handle": "skibeats-pro",
+     "price": 29.95,
+     "compare_at": 40.0,
+     "created": "2025-07-27",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/pixelcut-export.png?v=1753628380",
+     "type": null
+    },
+    "10166776856842": {
+     "title": "SkiGuard Pro",
+     "handle": "skiguard-pro",
+     "price": 39.95,
+     "compare_at": 53.0,
+     "created": "2025-07-26",
+     "image": "https://cdn.shopify.com/s/files/1/0837/2420/6346/files/Blackproduct.jpg?v=1765090102",
+     "type": null
+    }
+   }
   },
   "qomfortco.com": {
    "source": "reklamadan topildi",
@@ -195,7 +323,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -987,7 +1115,7 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -2877,10 +3005,46 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "7838985617623": {
+     "title": "Poofy Shih-Tzu Black & White",
+     "handle": "poofy-shih-tzu-black-white",
+     "price": 21.99,
+     "compare_at": null,
+     "created": "2022-11-03",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/products/1716-768x768.jpg?v=1667492707",
+     "type": "Toys"
+    },
+    "15617459945687": {
+     "title": "Crazy Arons Glam and Jam (large)",
+     "handle": "crazy-arons-glam-and-jam-large",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6e115dd3-9603-4e95-a009-c829a5cd5ac6.jpg?v=1798047235",
+     "type": null
+    },
+    "15617456079063": {
+     "title": "Crazy Arons Better butter (Large)",
+     "handle": "crazy-arons-better-butter-large",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_d024f4ac-d4cd-48f4-897b-6f39ba1204a9.jpg?v=1798046837",
+     "type": null
+    },
+    "15617448640727": {
+     "title": "Kidoozie Drop n Roll",
+     "handle": "kidoozie-drop-n-roll",
+     "price": 28.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6a6322f8-c40c-4fab-b640-5e679be69b1c.jpg?v=1798046053",
+     "type": null
+    },
     "15615815123159": {
      "title": "Paper roll squishy toy",
      "handle": "paper-roll-squishy-toy",
@@ -7344,42 +7508,6 @@
      "created": "2026-09-02",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/5f2d852e0965188455f10d8828827b744f70a4bce7aa501574c4cfada3a370e4.webp?v=1788382953",
      "type": null
-    },
-    "9391318466775": {
-     "title": "Golden Retriever Puppy Farm Dog Animal Toy",
-     "handle": "golden-retriever-puppy-farm-dog-animal-toy",
-     "price": 9.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/751c37de912edda856a02e35fb4f8e6eb27c58efd3b9bf08e62b6dfdf2eb4225_b032fbd3-74a9-4eb2-9fbc-98e6b83b7afa.webp?v=1788382577",
-     "type": null
-    },
-    "9391306670295": {
-     "title": "Megalodon",
-     "handle": "megalodon",
-     "price": 34.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/81d4aabd88835bd9592214414b2572d560349058ae5bdaf80e53efdee37ddb1e.webp?v=1788382417",
-     "type": null
-    },
-    "9391291138263": {
-     "title": "Mammoth Animal Toy",
-     "handle": "mammoth-animal-toy",
-     "price": 25.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/c2427addf6735d0be5123d3ad295fa30a1b3cb90e91228f8f8c301cdab6ffc56.webp?v=1788382252",
-     "type": null
-    },
-    "9043446300887": {
-     "title": "Dilophosaurus",
-     "handle": "dilophosaurus",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2025-09-24",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/schleich-15046-dilophosaurus__31674.1739134903_1.jpg?v=1758753350",
-     "type": "Toys"
     }
    }
   },
@@ -7420,7 +7548,7 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -7438,7 +7566,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -7484,7 +7612,7 @@
      "price": 54.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-2-in-1-travel-blanket-and-pillow-folded-blanket-beside-zip.webp?v=1796776399",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-2-in-1-travel-blanket-pillow_2ec4f4e8-6260-4210-b14b-45ed1889a224.jpg?v=1798113261",
      "type": "Travel Blankets"
     },
     "15656901738685": {
@@ -7493,7 +7621,7 @@
      "price": 49.99,
      "compare_at": 59.99,
      "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-owl-kids-bluetooth-sleep-headband.jpg?v=1796815139",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-owl-kids-bluetooth-sleep-headband_a0649e2d-f9b3-4190-be2d-edd83efac9ee.jpg?v=1798116720",
      "type": "Kids Headphones"
     },
     "15673335611581": {
@@ -8330,7 +8458,7 @@
      "price": 39.99,
      "compare_at": 9.27,
      "created": "2025-09-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/4-in-1-fast-charging-cable-main.webp?v=1791771302",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/4-in-1-multi-charging-cable.jpg?v=1798113260",
      "type": "Cables & Chargers"
     },
     "8093159784637": {
@@ -8492,7 +8620,7 @@
      "price": 323.99,
      "compare_at": 359.99,
      "created": "2025-08-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/aluminium-carry-on-suitcase-grey-main.png?v=1788585796",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-aluminium-frame-carry-on-suitcase-20-inch_cb19777c-7c13-4943-9ea7-9a2f1f654f23.jpg?v=1798113263",
      "type": "Suitcases"
     },
     "8063784485053": {
@@ -8537,7 +8665,7 @@
      "price": 129.99,
      "compare_at": 209.99,
      "created": "2025-08-19",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/focusflow-ai-gimbal-handheld-stabilizer.png?v=1788653940",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/ai-tracking-phone-gimbal-with-rgb-light-kit.jpg?v=1798113260",
      "type": "Camera Accessories"
     },
     "8059457306813": {
@@ -8627,7 +8755,7 @@
      "price": 29.99,
      "compare_at": 44.99,
      "created": "2025-07-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/eclipz-sleep-eye-mask-studio-grey.png?v=1789459789",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-3d-contoured-sleep-eye-mask_f010468a-cd19-43f2-be97-af140f34c50c.jpg?v=1798113262",
      "type": "Sleep Masks"
     },
     "8040517435581": {
@@ -8906,7 +9034,7 @@
      "price": 39.99,
      "compare_at": 59.99,
      "created": "2026-06-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/waistguard-rfid-money-belt-fabric-detail.webp?v=1788654044",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-rfid-money-belt-waist-pouch_08b11ccd-d534-4623-bbca-9edc6493ee73.jpg?v=1798113262",
      "type": "Travel Wallets"
     },
     "8365617807549": {
@@ -8951,7 +9079,7 @@
      "price": 71.99,
      "compare_at": 79.99,
      "created": "2026-05-30",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/7-piece-clothing-organiser-bag-black.jpg?v=1792843497",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-7-piece-clothing-organiser-bag.jpg?v=1798113261",
      "type": "Packing Organisers"
     },
     "8316608643261": {
@@ -8960,7 +9088,7 @@
      "price": 199.99,
      "compare_at": 359.09,
      "created": "2026-05-30",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/skyguard-24-inch-travel-suitcase-front-view.webp?v=1791780474",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-24-inch-suitcase-usb-cup-holder_91895b4b-a841-4218-837b-c7e2ecfa2bd4.jpg?v=1798113261",
      "type": "Suitcases"
     },
     "8311596744893": {
@@ -9041,7 +9169,7 @@
      "price": 329.99,
      "compare_at": 145.71,
      "created": "2026-03-27",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/aluminum-travel-spinner-silver.webp?v=1791780994",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/gun-metal-aluminium-spinner-suitcase-20-inch.jpg?v=1798113262",
      "type": "Suitcases"
     },
     "8248248139965": {
@@ -9104,7 +9232,7 @@
      "price": 39.99,
      "compare_at": 54.99,
      "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-bottles-4-in-1-dispenser-set-main.jpg?v=1788652909",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-4-in-1-travel-dispenser-bottle.jpg?v=1798113262",
      "type": "Travel Bottles"
     },
     "8233163227325": {
@@ -9202,10 +9330,46 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
+    "9513214673118": {
+     "title": "Ping Pong Stadium Lights",
+     "handle": "ping-pong-stadium-lights",
+     "price": 63.6,
+     "compare_at": 63.6,
+     "created": "2026-12-24",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/ping-pong-stadium-lights-backyard-game.webp?v=1798106727",
+     "type": "Table Tennis Lighting"
+    },
+    "9507594862814": {
+     "title": "Basketball Finger Guard",
+     "handle": "basketball-finger-guard",
+     "price": 9.62,
+     "compare_at": 9.62,
+     "created": "2026-12-21",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/basketball-finger-guard-finger-support-basketball.webp?v=1798078634",
+     "type": "Basketball Protective Gear"
+    },
+    "9507591192798": {
+     "title": "Mini Construction Cinder Blocks",
+     "handle": "mini-construction-cinder-blocks",
+     "price": 15.73,
+     "compare_at": 26.5,
+     "created": "2026-12-21",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/mini-construction-cinder-blocks-miniature-building.webp?v=1798077800",
+     "type": "Miniature Building Blocks"
+    },
+    "9507588636894": {
+     "title": "Squat Training Mat",
+     "handle": "squat-training-mat",
+     "price": 21.39,
+     "compare_at": 21.39,
+     "created": "2026-12-21",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/squat-target-training-mat-foot-placement-guide.webp?v=1798077689",
+     "type": "Exercise Mats"
+    },
     "9507562422494": {
      "title": "Christmas Icicle Snow Decor",
      "handle": "christmas-icicle-snow-decor",
@@ -13669,51 +13833,24 @@
      "created": "2026-09-03",
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/reusable-rug-grippers-anti-slip-pad-shopify-hero.webp?v=1788450803",
      "type": "Rug Grippers"
-    },
-    "9327174942942": {
-     "title": "Reusable Floor Mop Pads",
-     "handle": "reusable-floor-mop-pads",
-     "price": 10.6,
-     "compare_at": 53.0,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-reusable-floor-mop-pads-mobile-shopify-hero.webp?v=1788449885",
-     "type": "Mop Pads"
-    },
-    "9327158296798": {
-     "title": "Adjustable Door Support Wheel",
-     "handle": "adjustable-door-support-wheel",
-     "price": 16.15,
-     "compare_at": 16.15,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-adjustable-door-support-wheel-gray-shopify-hero.webp?v=1788445983",
-     "type": "Door Support Wheels"
-    },
-    "9327140208862": {
-     "title": "Funny Pig Swimming Shorts",
-     "handle": "funny-pig-swimming-shorts",
-     "price": 24.15,
-     "compare_at": 24.15,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-funny-pig-swimming-shorts-shopify-hero.webp?v=1788444625",
-     "type": "Men's Swim Shorts"
-    },
-    "9327136080094": {
-     "title": "Electric SMG Gel Blaster",
-     "handle": "electric-smg-gel-blaster",
-     "price": 157.2,
-     "compare_at": 157.2,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/electric-smg-gel-blaster-khaki-mp5-action.webp?v=1796187094",
-     "type": "Electric Gel Blaster"
     }
    }
   },
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "AUD",
    "products": {
+    "15605586493718": {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null
+    },
     "15605085995286": {
      "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
      "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
@@ -14302,7 +14439,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -14410,9 +14547,18 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "currency": "AUD",
    "products": {
+    "15605586493718": {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null
+    },
     "15605085995286": {
      "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
      "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
