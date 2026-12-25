@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-25",
+ "collected_at": "2026-12-25T18:06:22.654519+05:00",
+ "errors": [
+  "ads_library: HTTP Error 403: Forbidden"
+ ],
+ "skipped": [
+  "Apify oylik sarf $5.02 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
+ ],
+ "google_trends_count": 50,
+ "competitors_count": 12,
+ "videos": {
+  "mirrored": 0,
+  "skipped": null
+ }
+}
