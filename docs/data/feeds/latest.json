@@ -1,410 +1,410 @@
 {
- "date": "2026-12-25",
- "collected_at": "2026-12-25T18:06:22.654519+05:00",
+ "date": "2026-12-26",
+ "collected_at": "2026-12-26T17:29:42.337299+05:00",
  "apify": {
-  "used_usd": 5.02,
+  "used_usd": 5.04,
   "limit_usd": 5
  },
  "google_trends": [
   {
    "geo": "US",
-   "term": "mark cuban",
-   "traffic": "200+",
-   "news_title": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
-   "news_url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-compared-stock-no-024700226.html",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=mark%20cuban"
-  },
-  {
-   "geo": "US",
-   "term": "josh hart knicks struggles",
+   "term": "fox & friends",
    "traffic": "100+",
-   "news_title": "Josh Hart Might Be Beyond the Point of No Return With Knicks",
-   "news_url": "https://www.si.com/nba/knicks/onsi/josh-hart-might-beyond-point-no-return-knicks-01mammt69jye",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=josh%20hart%20knicks%20struggles"
+   "news_title": "Santa Claus says he delivered to 700 million children in 400 million households",
+   "news_url": "https://www.foxnews.com/video/6410190258112",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=fox%20%26%20friends"
   },
   {
    "geo": "US",
-   "term": "is acme open on christmas day",
+   "term": "unc football",
    "traffic": "1000+",
-   "news_title": "Are grocery stores open? Acme, ALDI, Giant Eagle adjust Christmas Eve hours",
-   "news_url": "https://www.beaconjournal.com/story/grocery/shopping/2026/12/24/acme-aldi-giant-eagle-grocery-store-hours-christmas-eve-akron-area/93362713007/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=is%20acme%20open%20on%20christmas%20day"
+   "news_title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
+   "news_url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=unc%20football"
   },
   {
    "geo": "US",
-   "term": "deion sanders shilo christmas gift",
+   "term": "football scores",
    "traffic": "100+",
-   "news_title": "Deion Sanders' Christmas Gift to Shedeur's Brother Shilo Revealed in New Video",
-   "news_url": "https://bleacherreport.com/articles/25548714-deion-sanders-christmas-gift-shedeurs-brother-shilo-revealed-new-video",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=deion%20sanders%20shilo%20christmas%20gift"
+   "news_title": "Schottenheimer -- Cowboys' scout team cards found, not game plan",
+   "news_url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=football%20scores"
   },
   {
    "geo": "US",
-   "term": "apple iphone update security",
+   "term": "chase brown",
+   "traffic": "500+",
+   "news_title": "Chase Brown (ankle) upgrades to full, questionable",
+   "news_url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=chase%20brown"
+  },
+  {
+   "geo": "US",
+   "term": "aston villa vs leeds",
    "traffic": "2000+",
-   "news_title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "news_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=apple%20iphone%20update%20security"
+   "news_title": "Aston Villa v Leeds United: Premier League – live",
+   "news_url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=aston%20villa%20vs%20leeds"
   },
   {
    "geo": "US",
-   "term": "actor",
-   "traffic": "200+",
-   "news_title": "Chevy Chase’s Wife Shares Christmas Health Update About the Actor, 83, Says He’s ‘Enjoying His Medical Marijuana’",
-   "news_url": "https://people.com/chevy-chase-recovering-from-small-heart-issue-wife-jayni-says-christmas-message-12414014",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=actor"
-  },
-  {
-   "geo": "US",
-   "term": "denver weather",
-   "traffic": "200+",
-   "news_title": "Denver weather: Warmer for Christmas Day and more mountain snow this weekend",
-   "news_url": "https://kdvr.com/weather/weather-forecast/denver-weather-warmer-for-christmas-day-and-more-mountain-snow-this-weekend/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=denver%20weather"
-  },
-  {
-   "geo": "US",
-   "term": "christmas day parade",
-   "traffic": "2000+",
-   "news_title": "Disney's Christmas parade returns: See who is performing",
-   "news_url": "https://abcnews.com/GMA/Family/disneys-christmas-parade-returns-performing/story?id=139166930",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=christmas%20day%20parade"
-  },
-  {
-   "geo": "US",
-   "term": "xbox",
-   "traffic": "500+",
-   "news_title": "Five Xbox Games Are Releasing Today, Including The XCOM-Inspired 'Warhounds' (December 23)",
-   "news_url": "https://www.purexbox.com/news/2026/12/five-xbox-games-are-releasing-today-including-the-xcom-inspired-warhounds-december-23",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=xbox"
-  },
-  {
-   "geo": "US",
-   "term": "julianne moore",
-   "traffic": "20000+",
-   "news_title": "Julianne Moore stars as a superb super in Jesse Eisenberg’s ‘The Debut’",
-   "news_url": "https://www.bostonglobe.com/2026/12/21/arts/julianne-moore-jesse-eisenberg-the-debut/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=julianne%20moore"
-  },
-  {
-   "geo": "GB",
-   "term": "what time is the baddies on christmas day",
-   "traffic": "500+",
-   "news_title": "Meet The Baddies voice cast and find out everything you need to know about the Julia Donaldson and Axel Scheffler adaptation",
-   "news_url": "https://www.bbc.co.uk/mediacentre/articles/2026/the-baddies",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=what%20time%20is%20the%20baddies%20on%20christmas%20day"
-  },
-  {
-   "geo": "GB",
-   "term": "jb gill",
-   "traffic": "200+",
-   "news_title": "Strictly Come Dancing Christmas Special 2026 celebrities and pro dancers tease fun, festive, sparkly ballroom spectacular",
-   "news_url": "https://www.bbc.co.uk/mediacentre/mediapacks/strictly-come-dancing-christmas-2026-celebrities",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=jb%20gill"
-  },
-  {
-   "geo": "GB",
-   "term": "victoria secret",
-   "traffic": "500+",
-   "news_title": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
-   "news_url": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=victoria%20secret"
-  },
-  {
-   "geo": "GB",
-   "term": "films to watch on tv",
+   "term": "guy ritchie",
    "traffic": "100+",
-   "news_title": "Fatherland to Obsession: the seven best films to watch on TV this week",
-   "news_url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=films%20to%20watch%20on%20tv"
+   "news_title": "Amazon Scores Big in 2026 With Guy Ritchie's 8-Episode Reboot of a 139-Year-Old Franchise",
+   "news_url": "https://movieweb.com/young-sherlock-guy-ritchie-stream-prime-video-hit-2026/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=guy%20ritchie"
+  },
+  {
+   "geo": "US",
+   "term": "h1b news",
+   "traffic": "100+",
+   "news_title": "'This is the end of H-1B': Visa expert says H-1B visa holders should not move out of the US if the job is",
+   "news_url": "https://timesofindia.indiatimes.com/world/us/this-is-the-end-of-h-1b-visa-expert-says-h-1b-visa-holders-should-not-move-out-of-the-us-if-the-job-is-important-odds-of-getting-stamped-are-as-good-as-winning-a-lottery/articleshow/137046567.cms",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=h1b%20news"
+  },
+  {
+   "geo": "US",
+   "term": "katie timmerman shooting",
+   "traffic": "100+",
+   "news_title": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+   "news_url": "https://www.cnn.com/2026/12/25/us/oregon-police-shooting",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=katie%20timmerman%20shooting"
+  },
+  {
+   "geo": "US",
+   "term": "as",
+   "traffic": "100+",
+   "news_title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+   "news_url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=as"
+  },
+  {
+   "geo": "US",
+   "term": "west virginia state police",
+   "traffic": "100+",
+   "news_title": "West Virginia State Police issues Silver Alert for couple seen in Tucker County",
+   "news_url": "https://www.wboy.com/news/tucker/west-virginia-state-police-issues-silver-alert-for-couple-seen-in-tucker-county/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=west%20virginia%20state%20police"
   },
   {
    "geo": "GB",
-   "term": "steel and sons cup final 2026",
-   "traffic": "100+",
-   "news_title": "Steel and Sons Cup Final: St James' Swifts and Dunmurry Young Men face off in Christmas Day decider",
-   "news_url": "https://www.belfasttelegraph.co.uk/sport/football/irish-league/updates-from-seaview-as-st-james-swifts-and-dunmurry-young-men-face-off-in-christmas-day-steel-and-sons-cup-final/a/166736802.html",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=steel%20and%20sons%20cup%20final%202026"
+   "term": "500 million pound argos takeover",
+   "traffic": "200+",
+   "news_title": "Argos buyer lines up £500m borrowing warchest",
+   "news_url": "https://news.sky.com/story/argos-buyer-lines-up-500m-borrowing-warchest-13627454",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=500%20million%20pound%20argos%20takeover"
   },
   {
    "geo": "GB",
    "term": "james martin",
-   "traffic": "200+",
-   "news_title": "James Martin says 'the best place you'll eat anywhere in the world' is Welsh restaurant",
-   "news_url": "https://www.walesonline.co.uk/whats-on/food-drink-news/james-martin-says-the-best-35090155",
+   "traffic": "1000+",
+   "news_title": "James Martin Names Ynyshir His Favorite Restaurant Worldwide",
+   "news_url": "https://cwibc.co.id/en/james-martin-ynyshir-favorite-restaurant",
    "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=james%20martin"
   },
   {
    "geo": "GB",
-   "term": "pope leo",
+   "term": "the argus",
+   "traffic": "100+",
+   "news_title": "Your top stories this year – February",
+   "news_url": "https://www.brightonandhovenews.org/2026/12/25/your-top-stories-this-year-february-4/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=the%20argus"
+  },
+  {
+   "geo": "GB",
+   "term": "apple iphone update",
    "traffic": "1000+",
-   "news_title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "news_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=pope%20leo"
+   "news_title": "Apple issues urgent iPhone update to stop ‘extremely sophisticated attack’",
+   "news_url": "https://www.independent.co.uk/tech/security/iphone-update-apple-security-openai-ai-b3108184.html",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=apple%20iphone%20update"
   },
   {
    "geo": "GB",
-   "term": "star wars old republic remake",
-   "traffic": "200+",
-   "news_title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
-   "news_url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=star%20wars%20old%20republic%20remake"
+   "term": "finland russia",
+   "traffic": "2000+",
+   "news_title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "news_url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=finland%20russia"
   },
   {
    "geo": "GB",
-   "term": "boss",
-   "traffic": "100+",
-   "news_title": "'Asli log hain, Robots nahi:' Yung DSA takes indirect dig at Qazi Touqeer and ScoutOP's record-breaking lives",
-   "news_url": "https://www.indiaforums.com/article/asli-log-hain-robots-nahi-yung-dsa-takes-indirect-dig-at-qazi-touqeer-and-scoutops-record-breaking-l_237475",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=boss"
+   "term": "sheffield united vs middlesbrough",
+   "traffic": "5000+",
+   "news_title": "Sheffield United vs Middlesbrough LIVE! Championship match updates, score, stream and free highlights",
+   "news_url": "https://www.skysports.com/football/live-blog/13626529/sheffield-united-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=sheffield%20united%20vs%20middlesbrough"
   },
   {
    "geo": "GB",
-   "term": "daniel kinahan",
-   "traffic": "100+",
-   "news_title": "Daniel Kinahan to remain in jail for Christmas as bail hearing adjourned",
-   "news_url": "https://www.irishtimes.com/crime-law/courts/2026/12/23/daniel-kinahan-to-remain-in-jail-for-christmas-as-bail-hearing-adjourned/",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=daniel%20kinahan"
+   "term": "bolton vs burnley",
+   "traffic": "2000+",
+   "news_title": "Bolton Wanderers v Burnley: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cmlyyz8lrn1jt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=bolton%20vs%20burnley"
   },
   {
-   "geo": "CA",
-   "term": "catherine, princess of wales",
-   "traffic": "100+",
-   "news_title": "Kate Middleton and Prince William Step Out with George, Charlotte and Louis for Christmas Day Tradition",
-   "news_url": "https://people.com/kate-middleton-prince-william-joined-by-prince-george-princess-charlotte-prince-louis-christmas-day-walk-12389595",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=catherine%2C%20princess%20of%20wales"
-  },
-  {
-   "geo": "CA",
-   "term": "ftq",
-   "traffic": "100+",
-   "news_title": "Le Fonds de solidarité FTQ a affiché un rendement de 4,2 % lors des six derniers mois",
-   "news_url": "https://www.lenouvelliste.ca/affaires/2026/12/23/le-fonds-de-solidarite-ftq-a-affiche-un-rendement-de-4-2-lors-des-six-derniers-mois-MT5GNROMJBFYXIU6L65JTVRNXY/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=ftq"
-  },
-  {
-   "geo": "CA",
-   "term": "julianne moore",
+   "geo": "GB",
+   "term": "josh ginnelly",
    "traffic": "500+",
-   "news_title": "How The Debut’s Jesse Eisenberg went inside the actors’ studio with Julianne Moore and Paul Giamatti",
-   "news_url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-the-debut-qa-jesse-eisenberg-julianne-moore-paul-giamatti/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=julianne%20moore"
+   "news_title": "Swansea City news: Ex-forward Josh Ginnelly retires aged 29",
+   "news_url": "https://www.bbc.com/sport/football/articles/cm8eewg46286o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=josh%20ginnelly"
   },
   {
-   "geo": "CA",
-   "term": "college football",
-   "traffic": "100+",
-   "news_title": "Get weird or die: How college football's bowl games are fighting for survival",
-   "news_url": "https://sports.yahoo.com/college-football/article/get-weird-or-die-how-college-footballs-bowl-games-are-fighting-for-survival-174315727.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=college%20football"
-  },
-  {
-   "geo": "CA",
-   "term": "journal de montreal",
-   "traffic": "200+",
-   "news_title": "« J'ai hâte que ce soit fini»: à 78 ans, il redoute de passer Noël seul",
-   "news_url": "https://www.journaldemontreal.com/2026/12/23/jai-hate-que-ce-soit-fini-a-78-ans-il-redoute-de-passer-noel-seul",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=journal%20de%20montreal"
-  },
-  {
-   "geo": "CA",
-   "term": "united airlines",
-   "traffic": "100+",
-   "news_title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing",
-   "news_url": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=united%20airlines"
-  },
-  {
-   "geo": "CA",
-   "term": "511",
+   "geo": "GB",
+   "term": "what were the full uk tv ratings for christmas day 2026",
    "traffic": "500+",
-   "news_title": "Rajasthan CM flags off 511 new roadways buses on Good Governance Day",
-   "news_url": "https://government.economictimes.indiatimes.com/news/governance/rajasthan-cm-flags-off-511-new-roadways-buses-on-good-governance-day/137037014",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=511"
+   "news_title": "Michael McIntyre's Christmas Wheel wins Christmas Day ratings as BBC takes top seven spots in 2026",
+   "news_url": "https://www.bbc.co.uk/mediacentre/2026/bbc-christmas-day-ratings",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=what%20were%20the%20full%20uk%20tv%20ratings%20for%20christmas%20day%202026"
   },
   {
-   "geo": "CA",
-   "term": "bbc news",
+   "geo": "GB",
+   "term": "m25 traffic",
    "traffic": "200+",
-   "news_title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-   "news_url": "https://ca.news.yahoo.com/quiz-2026-part-1-why-012512369.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=bbc%20news"
+   "news_title": "Severe delays as M25 traffic crawling at 5mph amid evening rush hour",
+   "news_url": "https://www.essexcountynews.co.uk/news/26837216.m25-severe-delays-dartford-tunnels-south-essex/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=m25%20traffic"
   },
   {
    "geo": "CA",
-   "term": "windy",
+   "term": "data breach",
    "traffic": "100+",
-   "news_title": "Winds, flurries expected as special weather statement carries into Christmas",
-   "news_url": "https://kitchener.citynews.ca/2026/12/24/winds-flurries-expected-as-special-weather-statement-carries-into-christmas/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=windy"
+   "news_title": "Proposed class action filed over Loblaws data breach affecting 2 million Canadians",
+   "news_url": "https://www.swiftcurrentonline.com/articles/proposed-class-action-filed-over-loblaws-data-breach-affecting-2-million-canadians",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=data%20breach"
+  },
+  {
+   "geo": "CA",
+   "term": "is walmart open on boxing day",
+   "traffic": "200+",
+   "news_title": "What's open, closed over the holidays in N.B.",
+   "news_url": "https://www.cbc.ca/news/canada/new-brunswick/open-closed-holidays-nb-2026-9.7470822",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=is%20walmart%20open%20on%20boxing%20day"
+  },
+  {
+   "geo": "CA",
+   "term": "lottomax",
+   "traffic": "200+",
+   "news_title": "Winning $100K Lotto Max Ticket Sold in CBS",
+   "news_url": "https://vocm.com/2026/12/26/winning-100k-lotto-max-ticket-sold-in-cbs/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=lottomax"
+  },
+  {
+   "geo": "CA",
+   "term": "aston villa vs leeds",
+   "traffic": "500+",
+   "news_title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal and more!",
+   "news_url": "https://www.skysports.com/football/news/13626869/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=aston%20villa%20vs%20leeds"
+  },
+  {
+   "geo": "CA",
+   "term": "singer",
+   "traffic": "200+",
+   "news_title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "news_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=singer"
+  },
+  {
+   "geo": "CA",
+   "term": "yorkdale",
+   "traffic": "100+",
+   "news_title": "Global News at 5 & 6 Toronto",
+   "news_url": "https://globalnews.ca/video/embed/playlist/10267292,12167834,11651269,12201639,10160268/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=yorkdale"
+  },
+  {
+   "geo": "CA",
+   "term": "journal de montréal",
+   "traffic": "200+",
+   "news_title": "Les médicaments contre la calvitie de plus en plus populaires chez les femmes malgré les risques pour la santé",
+   "news_url": "https://www.journaldemontreal.com/2026/12/26/les-medicaments-contre-la-calvitie-de-plus-en-plus-populaires-chez-les-femmes-malgre-les-risques-pour-la-sante",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=journal%20de%20montr%C3%A9al"
+  },
+  {
+   "geo": "CA",
+   "term": "canada",
+   "traffic": "2000+",
+   "news_title": "World Juniors Preview: Canada vs. Switzerland",
+   "news_url": "https://www.hockeycanada.ca/en-ca/news/dec-26-can-sui-preview-2027-wjc",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=canada"
   },
   {
    "geo": "CA",
    "term": "cnn news",
    "traffic": "200+",
-   "news_title": "AI video fabricates CNN anchor's remarks about Trump and Modi",
-   "news_url": "https://factcheck.afp.com/doc.afp.com.E34U9CT",
+   "news_title": "CNN’s Abby Phillip Says She Has ‘All I Could Ever Ask for’ While Celebrating First Christmas as a Family of Four",
+   "news_url": "https://people.com/cnn-abby-phillip-celebrates-christmas-with-family-of-four-12415848",
    "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=cnn%20news"
   },
   {
+   "geo": "CA",
+   "term": "gas prices",
+   "traffic": "100+",
+   "news_title": "Gas prices fall across Saskatchewan as seasonal demand and oil markets shift",
+   "news_url": "https://discovermoosejaw.com/articles/gas-prices-fall-across-saskatchewan-as-seasonal-demand-and-oil-markets-shift",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=gas%20prices"
+  },
+  {
    "geo": "AU",
-   "term": "christmas snowfall in australia",
+   "term": "lance morris",
+   "traffic": "200+",
+   "news_title": "'100 per cent ready': Ex-Test opener backs Morris for Baggy Green",
+   "news_url": "https://www.cricket.com.au/news/4627869/zak-crawley-lance-morris-glowing-endorsement-perth-scorchers-bbl-16-australia-test-baggy-green-big-bash-league",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=lance%20morris"
+  },
+  {
+   "geo": "AU",
+   "term": "aston villa vs leeds",
+   "traffic": "1000+",
+   "news_title": "Premier League: 10 things to look out for this weekend",
+   "news_url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=aston%20villa%20vs%20leeds"
+  },
+  {
+   "geo": "AU",
+   "term": "mahli beardman",
+   "traffic": "200+",
+   "news_title": "\"Lost 60% Of Salary\": Rs 24 Crore IPL Star Reveals The Massive Mistake He Once Committed",
+   "news_url": "https://sports.ndtv.com/ipl-2027/lost-60-per-cent-of-salary-rs-24-crore-ipl-star-sonny-baker-reveals-the-massive-mistake-he-once-committed-insurance-12504901",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=mahli%20beardman"
+  },
+  {
+   "geo": "AU",
+   "term": "elizabeth debicki",
+   "traffic": "200+",
+   "news_title": null,
+   "news_url": null,
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=elizabeth%20debicki"
+  },
+  {
+   "geo": "AU",
+   "term": "best movies 2026",
+   "traffic": "200+",
+   "news_title": "I watched dozens of new movies in 2026. Here are the best and the worst",
+   "news_url": "https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=best%20movies%202026"
+  },
+  {
+   "geo": "AU",
+   "term": "mark nawaqanitawase",
+   "traffic": "100+",
+   "news_title": "‘Physical beast’: Eddie reveals how NRL transformed superstar Marky Mark",
+   "news_url": "https://www.theaustralian.com.au/sport/rugby-union/why-eddie-says-nawaqanitawase-switch-can-save-world-cup-wallabies/news-story/e828cf45ec28f6d2cd9f82e94c9218b3",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=mark%20nawaqanitawase"
+  },
+  {
+   "geo": "AU",
+   "term": "carlton football club",
+   "traffic": "100+",
+   "news_title": "Year in review: Which AFL players re-signed with the Blues?",
+   "news_url": "https://www.carltonfc.com.au/news/2176517/year-in-review-who-re-signed-with-the-blues",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=carlton%20football%20club"
+  },
+  {
+   "geo": "AU",
+   "term": "hbo harry potter cast",
+   "traffic": "100+",
+   "news_title": "HBO Harry Potter TV Series Cast Salaries: How Much Are Hogwarts Professors Getting Paid? Dumbledore, Snape, Hagrid & McGonagall’s Potential Paychecks, Revealed!",
+   "news_url": "https://www.imdb.com/news/ni66168045/?ref_=nmnw_art_perm",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=hbo%20harry%20potter%20cast"
+  },
+  {
+   "geo": "AU",
+   "term": "nuclear test",
+   "traffic": "500+",
+   "news_title": "Hidden for 58 years: Apollo 8 photographed Chinese nuclear explosion from space",
+   "news_url": "https://www.ynetnews.com/environment/article/s1a00sm2zxg",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=nuclear%20test"
+  },
+  {
+   "geo": "AU",
+   "term": "et",
+   "traffic": "200+",
+   "news_title": "Bethléem a donné le coup d’envoi des célébrations de Noël",
+   "news_url": "https://www.tntvnews.pf/monde/bethleem-a-donne-le-coup-denvoi-des-celebrations-de-noel/",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=et"
+  },
+  {
+   "geo": "DE",
+   "term": "vater",
+   "traffic": "200+",
+   "news_title": "Folge 7 - Prominent verwandt - Staffel 1",
+   "news_url": "https://plus.rtl.de/prominent-verwandt-p_146442/video/folge-7-c_2278864",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=vater"
+  },
+  {
+   "geo": "DE",
+   "term": "nico hülkenberg",
+   "traffic": "500+",
+   "news_title": "Betrugsprozess gegen Ex-Formel-1-Star! Brisante Details um Hülkenberg",
+   "news_url": "https://f1-insider.com/formel-1-sutil-betrug-huelkenberg-details-84912/",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=nico%20h%C3%BClkenberg"
+  },
+  {
+   "geo": "DE",
+   "term": "kevin costner",
+   "traffic": "200+",
+   "news_title": "Netflix Officially Says Goodbye to Kevin Costner’s Near-Perfect Fantasy",
+   "news_url": "https://collider.com/kevin-costner-field-of-dreams-leaving-netflix-december-2026/",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=kevin%20costner"
+  },
+  {
+   "geo": "DE",
+   "term": "léonie perry",
+   "traffic": "200+",
+   "news_title": "Athletin gegen ihren Willen in Klinik: „Konnte es allein nicht schaffen“",
+   "news_url": "https://www.sport1.de/news/wintersport/skilanglauf/2026/12/leonie-perry-spricht-ueber-krankheit-team-hilft",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=l%C3%A9onie%20perry"
+  },
+  {
+   "geo": "DE",
+   "term": "aston villa – leeds",
    "traffic": "2000+",
-   "news_title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "news_url": "https://www.bbc.com/news/videos/cm799zrlxxx2o",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=christmas%20snowfall%20in%20australia"
+   "news_title": "Aston Villa v Leeds United: Premier League – live",
+   "news_url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=aston%20villa%20%E2%80%93%20leeds"
   },
   {
-   "geo": "AU",
-   "term": "wildfires christchurch",
+   "geo": "DE",
+   "term": "galatasaray istanbul",
    "traffic": "200+",
-   "news_title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
-   "news_url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=wildfires%20christchurch"
+   "news_title": "Galatasaray'da Victor Osimhen farkı! Sakatlığı bile zirveye çıkmasına engel olamadı",
+   "news_url": "https://www.fanatik.com.tr/galatasaray/galatasarayda-victor-osimhen-farki-sakatligi-bile-zirveye-cikmasina-engel-olamadi-2649655",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=galatasaray%20istanbul"
   },
   {
-   "geo": "AU",
-   "term": "universal",
-   "traffic": "200+",
-   "news_title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
-   "news_url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=universal"
-  },
-  {
-   "geo": "AU",
-   "term": "sunday",
-   "traffic": "100+",
-   "news_title": "Damp and breezy Christmas Eve in North Carolina, much colder air coming for Christmas Day",
-   "news_url": "https://www.wxii12.com/article/breezy-christmas-eve-north-carolina-cold-wind-rain-travel-flooding/74788786",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=sunday"
-  },
-  {
-   "geo": "AU",
-   "term": "claudia schiffer",
-   "traffic": "100+",
-   "news_title": "Claudia Schiffer's Daughter Clementine Has Grown Up To Be Stunning Like Her Model Mom",
-   "news_url": "https://www.nickiswift.com/2341112/claudia-schiffer-daughter-clementine-vaughn-stunning-like-model-mom/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=claudia%20schiffer"
-  },
-  {
-   "geo": "AU",
-   "term": "when is boxing day",
-   "traffic": "100+",
-   "news_title": "Aussies set to spend big in Boxing Day blitz",
-   "news_url": "https://au.finance.yahoo.com/news/aussies-set-spend-big-boxing-041003368.html",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=when%20is%20boxing%20day"
-  },
-  {
-   "geo": "AU",
-   "term": "qantas christmas flight cancellations",
+   "geo": "DE",
+   "term": "patrice aminati",
    "traffic": "1000+",
-   "news_title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-   "news_url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=qantas%20christmas%20flight%20cancellations"
-  },
-  {
-   "geo": "AU",
-   "term": "الطقس غدًا",
-   "traffic": "100+",
-   "news_title": "طقس مشمس على شمال سيناء وارتفاع فى درجات الحرارة بعد موجة الأمطار الأخيرة",
-   "news_url": "https://www.youm7.com/story/2026/12/18/%D8%B7%D9%82%D8%B3-%D9%85%D8%B4%D9%85%D8%B3-%D8%B9%D9%84%D9%89-%D8%B4%D9%85%D8%A7%D9%84-%D8%B3%D9%8A%D9%86%D8%A7%D8%A1-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%81%D9%89-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B9%D8%AF/7659752",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=%D8%A7%D9%84%D8%B7%D9%82%D8%B3%20%D8%BA%D8%AF%D9%8B%D8%A7"
-  },
-  {
-   "geo": "AU",
-   "term": "daniel rigby",
-   "traffic": "100+",
-   "news_title": "‘Harry Potter’s Daniel Rigby Reveals Scene He and Dominic McLaughlin ‘Couldn’t Get Through’ (Exclusive)",
-   "news_url": "https://people.com/harry-potter-daniel-rigby-scene-couldnt-get-through-dominic-mclaughlin-exclusive-12404033",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=daniel%20rigby"
-  },
-  {
-   "geo": "AU",
-   "term": "hayden panettiere",
-   "traffic": "200+",
-   "news_title": "The 26 Best Nonfiction Books of 2026",
-   "news_url": "https://nextbigideaclub.com/magazine/26-best-nonfiction-books-2026/62375/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=hayden%20panettiere"
+   "news_title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
+   "news_url": "https://www.bild.de/unterhaltung/stars-und-leute/patrice-aminati-neue-metastasen-krebs-rueckschlag-fuer-patrice-aminati-6b25327227544939c2f0e423",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=patrice%20aminati"
   },
   {
    "geo": "DE",
-   "term": "krimiserie",
-   "traffic": "500+",
-   "news_title": "Die mit Abstand beste Krimiserie, die man in der ZDF-Mediathek jetzt findet",
-   "news_url": "https://www.serienjunkies.de/news/serien/krimiserie-ludwig-raetselautor-ermittelt-neu-im-zdf-94652343.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=krimiserie"
-  },
-  {
-   "geo": "DE",
-   "term": "polizeieinsatz",
-   "traffic": "500+",
-   "news_title": "Sau(g)dumm gelaufen: Roboter löst Polizeieinsatz aus",
-   "news_url": "https://www.stern.de/panorama/sau-g-dumm-gelaufen--saugroboter-loest-polizeieinsatz-aus-38743592.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=polizeieinsatz"
-  },
-  {
-   "geo": "DE",
-   "term": "neudrossenfeld",
-   "traffic": "200+",
-   "news_title": "Mann (77) bei Unfall auf A70 in Franken schwer verletzt - Hund aus Pkw geschleudert",
-   "news_url": "https://www.infranken.de/lk/kulmbach/blaulicht/a70-bei-neudrossenfeld-mann-bei-unfall-schwer-verletzt-hund-aus-pkw-geschleudert-art-6420841",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=neudrossenfeld"
-  },
-  {
-   "geo": "DE",
-   "term": "extremwetter",
-   "traffic": "200+",
-   "news_title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-   "news_url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=extremwetter"
-  },
-  {
-   "geo": "DE",
-   "term": "gasspeicher",
-   "traffic": "200+",
-   "news_title": "„Wir werden auf absehbare Zeit höhere Gaspreise haben als andere Regionen“",
-   "news_url": "https://background.tagesspiegel.de/energie-und-klima/briefing/wir-werden-auf-absehbare-zeit-hoehere-gaspreise-haben-als-andere-regionen",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=gasspeicher"
-  },
-  {
-   "geo": "DE",
-   "term": "helene fischer show",
+   "term": "tochter kim jong un",
    "traffic": "5000+",
-   "news_title": "Die Helene-Fischer-Show: Helene Fischer feiert Weihnachten mit musikalischem Hochadel",
-   "news_url": "https://www.n-tv.de/leute/Helene-Fischer-feiert-Weihnachten-mit-musikalischem-Hochadel-id31659793.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=helene%20fischer%20show"
+   "news_title": "Nordkorea: Kim Jong-un präsentiert Tochter bei Eröffnung von Skigebiet",
+   "news_url": "https://www.zeit.de/politik/ausland/2026-12/kim-jong-un-tochter-ju-ae-nordkorea-nachfolge-gxe",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=tochter%20kim%20jong%20un"
   },
   {
    "geo": "DE",
-   "term": "spacex",
-   "traffic": "500+",
-   "news_title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-   "news_url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=spacex"
+   "term": "clint eastwood scott eastwood",
+   "traffic": "2000+",
+   "news_title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
+   "news_url": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=clint%20eastwood%20scott%20eastwood"
   },
   {
    "geo": "DE",
-   "term": "miriam neureuther",
-   "traffic": "200+",
-   "news_title": "Zu gefährlich? Miriam Neureuther spricht über Zukunft ihrer Kinder",
-   "news_url": "https://www.abendzeitung-muenchen.de/promis/zu-gefaehrlich-miriam-neureuther-spricht-ueber-zukunft-ihrer-kinder-art-1181634",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=miriam%20neureuther"
-  },
-  {
-   "geo": "DE",
-   "term": "polizeiinspektion leer/emden",
-   "traffic": "200+",
-   "news_title": "Sieben Einbrüche oder Versuche im Kreis Leer: Fall auch in Bunde",
-   "news_url": "https://www.noz.de/lokales/rheiderland/regional/artikel/einbrueche-im-kreis-leer-sieben-objekte-betroffen-51933102",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=polizeiinspektion%20leer/emden"
-  },
-  {
-   "geo": "DE",
-   "term": "neuschnee alpen",
+   "term": "parkplatz",
    "traffic": "1000+",
-   "news_title": "Schnee-Chaos und Hochwasser: Lawinen-Angst in den Alpen!",
-   "news_url": "https://www.bild.de/news/wetter/schnee-chaos-und-hochwasser-lawinen-angst-in-den-alpen-6b2e23b4a11b8fcd31848731",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=neuschnee%20alpen"
+   "news_title": "Für Amazon: Parkplatz für über 80 Lkw-Auflieger aus dem Boden gestampft",
+   "news_url": "https://www.waz.de/lokales/oberhausen/article414022822/fuer-ueber-80-lkw-auflieger-von-amazon-parkplatz-aus-dem-boden-gestampft.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=parkplatz"
   }
  ],
  "competitors": [
@@ -417,18 +417,68 @@
    "currency": "USD",
    "new_today": [
     {
-     "title": "Dual Touchless Soap Dispenser",
-     "handle": "dual-touchless-soap-dispenser",
-     "price": 73.33,
-     "compare_at": 73.33,
-     "created": "2026-12-21",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/dual-touchless-soap-dispenser-kitchen-foam.webp?v=1798146240",
-     "type": "Automatic Soap Dispensers",
-     "link": "https://highpeakco.com/products/dual-touchless-soap-dispenser"
+     "title": "Realistic Werewolf Claw Gloves",
+     "handle": "realistic-werewolf-claw-gloves",
+     "price": 47.68,
+     "compare_at": 47.68,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/realistic-werewolf-claw-gloves-halloween-costume.webp?v=1798246461",
+     "type": "Costume Gloves",
+     "link": "https://highpeakco.com/products/realistic-werewolf-claw-gloves"
+    },
+    {
+     "title": "Women's Cozy Bunny Bathrobe",
+     "handle": "womens-cozy-bunny-bathrobe",
+     "price": 49.16,
+     "compare_at": 49.16,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/womens-cozy-bunny-bathrobe-pink-bedroom.webp?v=1798246409",
+     "type": "Women's Bathrobes",
+     "link": "https://highpeakco.com/products/womens-cozy-bunny-bathrobe"
+    },
+    {
+     "title": "Titanium - Bolt Action Pen by Bastion®",
+     "handle": "titanium-bolt-action-pen-by-bastion",
+     "price": 64.99,
+     "compare_at": null,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/bastion-titanium-bolt-action-pen-premium-writing.webp?v=1798229757",
+     "type": "Ballpoint Pen",
+     "link": "https://highpeakco.com/products/titanium-bolt-action-pen-by-bastion"
     }
    ],
    "price_changes": [],
    "recent_30d": [
+    {
+     "title": "Realistic Werewolf Claw Gloves",
+     "handle": "realistic-werewolf-claw-gloves",
+     "price": 47.68,
+     "compare_at": 47.68,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/realistic-werewolf-claw-gloves-halloween-costume.webp?v=1798246461",
+     "type": "Costume Gloves",
+     "link": "https://highpeakco.com/products/realistic-werewolf-claw-gloves"
+    },
+    {
+     "title": "Women's Cozy Bunny Bathrobe",
+     "handle": "womens-cozy-bunny-bathrobe",
+     "price": 49.16,
+     "compare_at": 49.16,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/womens-cozy-bunny-bathrobe-pink-bedroom.webp?v=1798246409",
+     "type": "Women's Bathrobes",
+     "link": "https://highpeakco.com/products/womens-cozy-bunny-bathrobe"
+    },
+    {
+     "title": "Titanium - Bolt Action Pen by Bastion®",
+     "handle": "titanium-bolt-action-pen-by-bastion",
+     "price": 64.99,
+     "compare_at": null,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/bastion-titanium-bolt-action-pen-premium-writing.webp?v=1798229757",
+     "type": "Ballpoint Pen",
+     "link": "https://highpeakco.com/products/titanium-bolt-action-pen-by-bastion"
+    },
     {
      "title": "Ping Pong Stadium Lights",
      "handle": "ping-pong-stadium-lights",
@@ -498,39 +548,39 @@
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/funny-fish-plush-pillow-bedroom.webp?v=1797906418",
      "type": "Throw Pillows",
      "link": "https://highpeakco.com/products/funny-fish-plush-pillow"
-    },
-    {
-     "title": "Silent Honeycomb Basketball",
-     "handle": "silent-honeycomb-basketball",
-     "price": 37.71,
-     "compare_at": 37.71,
-     "created": "2026-12-20",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/silent-honeycomb-basketball-indoor-dribbling.webp?v=1797826455",
-     "type": "Basketballs",
-     "link": "https://highpeakco.com/products/silent-honeycomb-basketball"
-    },
-    {
-     "title": "Fisherman Tea Bag Holder",
-     "handle": "fisherman-tea-bag-holder",
-     "price": 15.16,
-     "compare_at": 15.16,
-     "created": "2026-12-20",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/fisherman-tea-bag-holder-red-mug-lakeside.webp?v=1797826267",
-     "type": "Tea Bag Holders",
-     "link": "https://highpeakco.com/products/fisherman-tea-bag-holder"
-    },
-    {
-     "title": "Kids Jurassic Dinosaur Rug",
-     "handle": "kids-jurassic-dinosaur-rug",
-     "price": 26.2,
-     "compare_at": 68.45,
-     "created": "2026-12-20",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/kids-jurassic-dinosaur-rug-bedroom-decor.webp?v=1797825679",
-     "type": "Area Rugs",
-     "link": "https://highpeakco.com/products/kids-jurassic-dinosaur-rug"
     }
    ],
    "products": [
+    {
+     "title": "Realistic Werewolf Claw Gloves",
+     "handle": "realistic-werewolf-claw-gloves",
+     "price": 47.68,
+     "compare_at": 47.68,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/realistic-werewolf-claw-gloves-halloween-costume.webp?v=1798246461",
+     "type": "Costume Gloves",
+     "link": "https://highpeakco.com/products/realistic-werewolf-claw-gloves"
+    },
+    {
+     "title": "Women's Cozy Bunny Bathrobe",
+     "handle": "womens-cozy-bunny-bathrobe",
+     "price": 49.16,
+     "compare_at": 49.16,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/womens-cozy-bunny-bathrobe-pink-bedroom.webp?v=1798246409",
+     "type": "Women's Bathrobes",
+     "link": "https://highpeakco.com/products/womens-cozy-bunny-bathrobe"
+    },
+    {
+     "title": "Titanium - Bolt Action Pen by Bastion®",
+     "handle": "titanium-bolt-action-pen-by-bastion",
+     "price": 64.99,
+     "compare_at": null,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/bastion-titanium-bolt-action-pen-premium-writing.webp?v=1798229757",
+     "type": "Ballpoint Pen",
+     "link": "https://highpeakco.com/products/titanium-bolt-action-pen-by-bastion"
+    },
     {
      "title": "Ping Pong Stadium Lights",
      "handle": "ping-pong-stadium-lights",
@@ -900,41 +950,987 @@
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/ancient-tomb-roller-coaster-building-block-set.webp?v=1797096114",
      "type": "Building Sets",
      "link": "https://highpeakco.com/products/ancient-tomb-roller-coaster-set"
-    },
-    {
-     "title": "Performance Cleat Covers",
-     "handle": "performance-cleat-covers",
-     "price": 15.45,
-     "compare_at": 15.45,
-     "created": "2026-12-12",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/performance-cleat-covers-soccer-boot-protection.webp?v=1797094210",
-     "type": "Cleat Covers",
-     "link": "https://highpeakco.com/products/performance-cleat-covers"
-    },
-    {
-     "title": "Velvet Reindeer Dress Set",
-     "handle": "velvet-reindeer-dress-set",
-     "price": 54.34,
-     "compare_at": 54.34,
-     "created": "2026-12-12",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/velvet-reindeer-dress-set-christmas-party-costume.webp?v=1797093850",
-     "type": "Costume Sets",
-     "link": "https://highpeakco.com/products/velvet-reindeer-dress-set"
-    },
-    {
-     "title": "Upside Down Clown Costume",
-     "handle": "upside-down-clown-costume",
-     "price": 48.53,
-     "compare_at": 48.53,
-     "created": "2026-12-12",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/upside-down-clown-costume-inflatable-party-outfit.webp?v=1797090508",
-     "type": "Inflatable Costumes",
-     "link": "https://highpeakco.com/products/upside-down-clown-costume"
     }
    ],
    "price_min": 7.44,
    "price_max": 19080.0,
-   "price_avg": 157.45
+   "price_avg": 157.68
+  },
+  {
+   "domain": "koalacloth.com",
+   "url": "https://koalacloth.com",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-18",
+   "products_count": 64,
+   "currency": "AUD",
+   "new_today": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    }
+   ],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    },
+    {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
+     "price": 89.95,
+     "compare_at": 299.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "KoalaCloth BATHROOM REFRESH Bundle",
+     "handle": "koalacloth-bathroom-refresh-bundle",
+     "price": 179.95,
+     "compare_at": 491.6,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-bathroom-refresh-bundle"
+    },
+    {
+     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
+     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
+     "price": 79.95,
+     "compare_at": 449.55,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-cooling-towel-cool-in-a-snap"
+    },
+    {
+     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
+     "handle": "koalacloth-new-year-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2492.5,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-new-year-exclusive-bundles"
+    }
+   ],
+   "products": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    },
+    {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
+     "price": 89.95,
+     "compare_at": 299.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "KoalaCloth BATHROOM REFRESH Bundle",
+     "handle": "koalacloth-bathroom-refresh-bundle",
+     "price": 179.95,
+     "compare_at": 491.6,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-bathroom-refresh-bundle"
+    },
+    {
+     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
+     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
+     "price": 79.95,
+     "compare_at": 449.55,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-cooling-towel-cool-in-a-snap"
+    },
+    {
+     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
+     "handle": "koalacloth-new-year-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2492.5,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-new-year-exclusive-bundles"
+    },
+    {
+     "title": "KoalaBrush 2.0 – The Deep Clean Bundle",
+     "handle": "koalabrush-2-0-the-deep-clean-bundle",
+     "price": 49.95,
+     "compare_at": 239.8,
+     "created": "2026-10-30",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_1_1.jpg?v=1793284407",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalabrush-2-0-the-deep-clean-bundle"
+    },
+    {
+     "title": "3x KoalaCloth Gift Pouches",
+     "handle": "3pcs-premium-packaging-zip-lock-bags",
+     "price": 6.95,
+     "compare_at": null,
+     "created": "2026-10-25",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/koala_zip_bags_3_pcs.png?v=1793021088",
+     "type": null,
+     "link": "https://koalacloth.com/products/3pcs-premium-packaging-zip-lock-bags"
+    },
+    {
+     "title": "KoalaCloth BLACK FRIDAY Exclusive Bundles",
+     "handle": "koalacloth-black-friday-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2162.75,
+     "created": "2026-10-17",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Hero2_Home_Car_GiftBundle.jpg?v=1792209014",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-black-friday-exclusive-bundles"
+    },
+    {
+     "title": "KoalaCloth XXL Forest Green Bundle (60x40cm)",
+     "handle": "koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water",
+     "price": 99.95,
+     "compare_at": 449.7,
+     "created": "2026-10-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Forest_Green_Bundle.jpg?v=1793716017",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – The Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth",
+     "price": 99.95,
+     "compare_at": 239.9,
+     "created": "2026-09-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "1-Year Replace Warranty",
+     "handle": "1-year-replace-warranty",
+     "price": 14.9,
+     "compare_at": null,
+     "created": "2026-09-03",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth1YearLimitedWarranty.png?v=1788435776",
+     "type": null,
+     "link": "https://koalacloth.com/products/1-year-replace-warranty"
+    },
+    {
+     "title": "FREE Gift - The KoalaCloth E-Book: Get It Right First Time",
+     "handle": "free-gift-the-koalacloth-handbook-get-it-right-first-time",
+     "price": 19.9,
+     "compare_at": null,
+     "created": "2026-08-26",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaClothJustWater.png?v=1787737234",
+     "type": null,
+     "link": "https://koalacloth.com/products/free-gift-the-koalacloth-handbook-get-it-right-first-time"
+    },
+    {
+     "title": "KoalaBrush 2.0 – Deep Cleaning Made Easy",
+     "handle": "koalabrush-2-gen-deep-cleaning-made-easy",
+     "price": 69.95,
+     "compare_at": 297.2,
+     "created": "2026-08-14",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/CI_3_3_bf9016ed-77d4-40b1-a5fe-fd9c8ca2e006.jpg?v=1788775953",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalabrush-2-gen-deep-cleaning-made-easy"
+    },
+    {
+     "title": "KoalaCloth - LITE COLOURED EDITION Bundle (40x30cm)",
+     "handle": "koalacloth-lite-coloured-edition-bundle-40x30cm",
+     "price": 92.95,
+     "compare_at": 265.9,
+     "created": "2026-07-29",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/6_v2.jpg?v=1785407026",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-lite-coloured-edition-bundle-40x30cm"
+    },
+    {
+     "title": "KoalaGlove - All-Purpose Cleaning Glove (2pcs)",
+     "handle": "koalaglove-all-purpose-cleaning-glove-2pcs",
+     "price": 79.95,
+     "compare_at": null,
+     "created": "2026-07-17",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove-2pcs"
+    },
+    {
+     "title": "Koala Bottle Brush – Soft Bristle Cleaning Brush for Bottles, Glasses & Carafes",
+     "handle": "koala-bottle-brush-soft-bristle-cleaning-brush",
+     "price": 49.95,
+     "compare_at": 0.0,
+     "created": "2026-07-07",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v1_f98ea7ac-364c-4141-b39b-555af4741d7d.jpg?v=1783432851",
+     "type": null,
+     "link": "https://koalacloth.com/products/koala-bottle-brush-soft-bristle-cleaning-brush"
+    },
+    {
+     "title": "KoalaScrub Single – Hygienic Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
+     "handle": "koalascrub-single-scratch-free-cleaning-20x20cm",
+     "price": 44.95,
+     "compare_at": 0.0,
+     "created": "2026-05-30",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaScrub_1pc.jpg?v=1780225495",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalascrub-single-scratch-free-cleaning-20x20cm"
+    },
+    {
+     "title": "KoalaCloth MINI (20x20cm) – For Small Jobs & Tight Spots",
+     "handle": "koalacloth-mini-the-streak-free-original-20x20cm",
+     "price": 41.95,
+     "compare_at": null,
+     "created": "2026-05-22",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_8597737f-fb63-49c8-a69e-4152d164bc04.jpg?v=1779953823",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-mini-the-streak-free-original-20x20cm"
+    },
+    {
+     "title": "KoalaCloth LITE (40x30cm) - Smaller Size, Handy & Just As Effective",
+     "handle": "koalacloth-lite-the-streak-free-original-40x30cm",
+     "price": 44.95,
+     "compare_at": null,
+     "created": "2026-05-21",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_1_646c1d60-e126-4404-9913-8dc9f81ae00d.jpg?v=1779953824",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-lite-the-streak-free-original-40x30cm"
+    },
+    {
+     "title": "KoalaCloth Ultimate Car Kit – Wash, Dry & Detail for a Showroom Finish",
+     "handle": "koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish",
+     "price": 104.95,
+     "compare_at": 209.9,
+     "created": "2026-05-16",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2_c31bf093-476a-4638-8b2b-7d83b3c51487.jpg?v=1783086446",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish"
+    },
+    {
+     "title": "KoalaCloth XXL — Canada's Window & Glass Door Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm",
+     "price": 78.5,
+     "compare_at": 599.4,
+     "created": "2026-05-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm"
+    },
+    {
+     "title": "Koala Mammoth Towel – 1300 GSM Car Cleaning & Drying Cloth (90×60 cm)",
+     "handle": "koalacloth-mammoth-car-drying-cloth-90-60-cm",
+     "price": 79.95,
+     "compare_at": 299.9,
+     "created": "2026-05-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/8_48f03453-769b-4b35-b523-5789dce74302.jpg?v=1777718244",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-mammoth-car-drying-cloth-90-60-cm"
+    },
+    {
+     "title": "KoalaCloth - XXL COLOURED EDITION Bundle (60x40cm)",
+     "handle": "koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm",
+     "price": 99.95,
+     "compare_at": 299.7,
+     "created": "2026-04-29",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_06c45827-ab0e-4db5-820d-bc4c0b42521f.jpg?v=1782112843",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm"
+    },
+    {
+     "title": "KoalaGlove - All-Purpose Cleaning Glove",
+     "handle": "koalaglove-all-purpose-cleaning-glove",
+     "price": 29.95,
+     "compare_at": 79.9,
+     "created": "2026-04-06",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove"
+    },
+    {
+     "title": "Shipping Protection by Route",
+     "handle": "routeins",
+     "price": 1.42,
+     "compare_at": null,
+     "created": "2026-04-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/route-package-protection-logo-v3.png?v=1775296389",
+     "type": "Insurance",
+     "link": "https://koalacloth.com/products/routeins"
+    },
+    {
+     "title": "Shipping Protection (Insured against theft, loss & damage)",
+     "handle": "koala-shipping-protection",
+     "price": 3.99,
+     "compare_at": null,
+     "created": "2026-04-03",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/4_a6b6c52d-4b6e-4fa9-8d9b-24a424202243.png?v=1745630155",
+     "type": null,
+     "link": "https://koalacloth.com/products/koala-shipping-protection"
+    },
+    {
+     "title": "KoalaCloth XXL — Window & Glass Door Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2026-03-11",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm"
+    },
+    {
+     "title": "KoalaCloth — the Aussie Favourite XXL (60x40cm)",
+     "handle": "koalacloth-the-1-aussie-favourite-xxl-60x40cm",
+     "price": 79.95,
+     "compare_at": 379.9,
+     "created": "2026-02-11",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-the-1-aussie-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth - Canada's Favourite XXL Cleaning Cloth (60x40cm)",
+     "handle": "koalacloth-the-1-canadian-favourite-xxl-60x40cm",
+     "price": 78.5,
+     "compare_at": 599.4,
+     "created": "2026-02-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-the-1-canadian-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth Bath Towel - Ultra Plush 100% Cotton (600 GSM)",
+     "handle": "koalacloth_ultra_plush-100-cotton-towel-600-gsm",
+     "price": 139.95,
+     "compare_at": 559.9,
+     "created": "2026-01-20",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/10_df509fd3-8435-48ca-a50b-5dedeaf4fe30.jpg?v=1794051965",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth_ultra_plush-100-cotton-towel-600-gsm"
+    },
+    {
+     "title": "KoalaCloth XXL (60x40cm) – Streak-Free Cleaning With Just Water",
+     "handle": "1x-koalacloth-xxl-60x40cm",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2026-01-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth_Single_XXL.png?v=1778759322",
+     "type": null,
+     "link": "https://koalacloth.com/products/1x-koalacloth-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth XXL (60x40cm) – 3 Months Supply Care Plan",
+     "handle": "koalacloth-xxl-60x40cm-3-months-supply",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2026-01-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-xxl-60x40cm-3-months-supply"
+    },
+    {
+     "title": "KoalaCloth Gift Card",
+     "handle": "koalacloth-gift-card",
+     "price": 100.0,
+     "compare_at": null,
+     "created": "2026-01-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_Gift_Card_815637ba-f87d-4f51-bf19-1508428e6522.png?v=1767937184",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-gift-card"
+    },
+    {
+     "title": "KoalaGlove – All-Purpose Cleaning Glove",
+     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy",
+     "price": 39.95,
+     "compare_at": 79.9,
+     "created": "2025-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy"
+    },
+    {
+     "title": "Power Brush 3x Replacement Heads",
+     "handle": "power-brush-3x-replacement-heads",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2025-12-08",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.66A.jpg?v=1765196448",
+     "type": null,
+     "link": "https://koalacloth.com/products/power-brush-3x-replacement-heads"
+    },
+    {
+     "title": "FREE GIFT - KoalaCloth XXL (60x40cm)",
+     "handle": "free-gift-1x-koalacloth-xxl-60x40cm",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2025-12-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/free_gift_xxl.png?v=1764678634",
+     "type": null,
+     "link": "https://koalacloth.com/products/free-gift-1x-koalacloth-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth XXL – Car & Bathroom Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2025-11-10",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaScrub – Hygienic Steel Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
+     "handle": "koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning",
+     "price": 69.95,
+     "compare_at": 449.5,
+     "created": "2025-10-27",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.51_A_v1.jpg?v=1761618380",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning"
+    },
+    {
+     "title": "KoalaCloth – Pro Cleaning Set Bundle",
+     "handle": "koalacloth-pro-cleaning-set",
+     "price": 139.95,
+     "compare_at": 299.9,
+     "created": "2025-10-20",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Updated_Pro_Cleaning_Set.jpg?v=1780496399",
+     "type": null,
+     "link": "https://koalacloth.com/products/koalacloth-pro-cleaning-set"
+    }
+   ],
+   "price_min": 1.42,
+   "price_max": 179.95,
+   "price_avg": 71.65
+  },
+  {
+   "domain": "koalacloth.com.au",
+   "url": "https://koalacloth.com.au",
+   "source": "reklamadan topildi",
+   "first_tracked": "2026-12-23",
+   "products_count": 64,
+   "currency": "AUD",
+   "new_today": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    }
+   ],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    },
+    {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
+     "price": 89.95,
+     "compare_at": 299.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "KoalaCloth BATHROOM REFRESH Bundle",
+     "handle": "koalacloth-bathroom-refresh-bundle",
+     "price": 179.95,
+     "compare_at": 491.6,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-bathroom-refresh-bundle"
+    },
+    {
+     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
+     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
+     "price": 79.95,
+     "compare_at": 449.55,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-cooling-towel-cool-in-a-snap"
+    },
+    {
+     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
+     "handle": "koalacloth-new-year-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2492.5,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-new-year-exclusive-bundles"
+    }
+   ],
+   "products": [
+    {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalagrill-rolling-basket-effortless-grilling-perfect-results"
+    },
+    {
+     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
+     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "price": 69.95,
+     "compare_at": 139.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
+     "price": 89.95,
+     "compare_at": 299.9,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "KoalaCloth BATHROOM REFRESH Bundle",
+     "handle": "koalacloth-bathroom-refresh-bundle",
+     "price": 179.95,
+     "compare_at": 491.6,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-bathroom-refresh-bundle"
+    },
+    {
+     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
+     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
+     "price": 79.95,
+     "compare_at": 449.55,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-cooling-towel-cool-in-a-snap"
+    },
+    {
+     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
+     "handle": "koalacloth-new-year-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2492.5,
+     "created": "2026-12-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-new-year-exclusive-bundles"
+    },
+    {
+     "title": "KoalaBrush 2.0 – The Deep Clean Bundle",
+     "handle": "koalabrush-2-0-the-deep-clean-bundle",
+     "price": 49.95,
+     "compare_at": 239.8,
+     "created": "2026-10-30",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_1_1.jpg?v=1793284407",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalabrush-2-0-the-deep-clean-bundle"
+    },
+    {
+     "title": "3x KoalaCloth Gift Pouches",
+     "handle": "3pcs-premium-packaging-zip-lock-bags",
+     "price": 6.95,
+     "compare_at": null,
+     "created": "2026-10-25",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/koala_zip_bags_3_pcs.png?v=1793021088",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/3pcs-premium-packaging-zip-lock-bags"
+    },
+    {
+     "title": "KoalaCloth BLACK FRIDAY Exclusive Bundles",
+     "handle": "koalacloth-black-friday-exclusive-bundles",
+     "price": 159.95,
+     "compare_at": 2162.75,
+     "created": "2026-10-17",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Hero2_Home_Car_GiftBundle.jpg?v=1792209014",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-black-friday-exclusive-bundles"
+    },
+    {
+     "title": "KoalaCloth XXL Forest Green Bundle (60x40cm)",
+     "handle": "koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water",
+     "price": 99.95,
+     "compare_at": 449.7,
+     "created": "2026-10-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Forest_Green_Bundle.jpg?v=1793716017",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water"
+    },
+    {
+     "title": "KoalaCloth Essentials Bundle 2.0 – The Perfect Starter Pack to Try KoalaCloth",
+     "handle": "koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth",
+     "price": 99.95,
+     "compare_at": 239.9,
+     "created": "2026-09-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth"
+    },
+    {
+     "title": "1-Year Replace Warranty",
+     "handle": "1-year-replace-warranty",
+     "price": 14.9,
+     "compare_at": null,
+     "created": "2026-09-03",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth1YearLimitedWarranty.png?v=1788435776",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/1-year-replace-warranty"
+    },
+    {
+     "title": "FREE Gift - The KoalaCloth E-Book: Get It Right First Time",
+     "handle": "free-gift-the-koalacloth-handbook-get-it-right-first-time",
+     "price": 19.9,
+     "compare_at": null,
+     "created": "2026-08-26",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaClothJustWater.png?v=1787737234",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/free-gift-the-koalacloth-handbook-get-it-right-first-time"
+    },
+    {
+     "title": "KoalaBrush 2.0 – Deep Cleaning Made Easy",
+     "handle": "koalabrush-2-gen-deep-cleaning-made-easy",
+     "price": 69.95,
+     "compare_at": 297.2,
+     "created": "2026-08-14",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/CI_3_3_bf9016ed-77d4-40b1-a5fe-fd9c8ca2e006.jpg?v=1788775953",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalabrush-2-gen-deep-cleaning-made-easy"
+    },
+    {
+     "title": "KoalaCloth - LITE COLOURED EDITION Bundle (40x30cm)",
+     "handle": "koalacloth-lite-coloured-edition-bundle-40x30cm",
+     "price": 92.95,
+     "compare_at": 265.9,
+     "created": "2026-07-29",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/6_v2.jpg?v=1785407026",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-lite-coloured-edition-bundle-40x30cm"
+    },
+    {
+     "title": "KoalaGlove - All-Purpose Cleaning Glove (2pcs)",
+     "handle": "koalaglove-all-purpose-cleaning-glove-2pcs",
+     "price": 79.95,
+     "compare_at": null,
+     "created": "2026-07-17",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove-2pcs"
+    },
+    {
+     "title": "Koala Bottle Brush – Soft Bristle Cleaning Brush for Bottles, Glasses & Carafes",
+     "handle": "koala-bottle-brush-soft-bristle-cleaning-brush",
+     "price": 49.95,
+     "compare_at": 0.0,
+     "created": "2026-07-07",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v1_f98ea7ac-364c-4141-b39b-555af4741d7d.jpg?v=1783432851",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koala-bottle-brush-soft-bristle-cleaning-brush"
+    },
+    {
+     "title": "KoalaScrub Single – Hygienic Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
+     "handle": "koalascrub-single-scratch-free-cleaning-20x20cm",
+     "price": 44.95,
+     "compare_at": 0.0,
+     "created": "2026-05-30",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaScrub_1pc.jpg?v=1780225495",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalascrub-single-scratch-free-cleaning-20x20cm"
+    },
+    {
+     "title": "KoalaCloth MINI (20x20cm) – For Small Jobs & Tight Spots",
+     "handle": "koalacloth-mini-the-streak-free-original-20x20cm",
+     "price": 41.95,
+     "compare_at": null,
+     "created": "2026-05-22",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_8597737f-fb63-49c8-a69e-4152d164bc04.jpg?v=1779953823",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-mini-the-streak-free-original-20x20cm"
+    },
+    {
+     "title": "KoalaCloth LITE (40x30cm) - Smaller Size, Handy & Just As Effective",
+     "handle": "koalacloth-lite-the-streak-free-original-40x30cm",
+     "price": 44.95,
+     "compare_at": null,
+     "created": "2026-05-21",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_1_646c1d60-e126-4404-9913-8dc9f81ae00d.jpg?v=1779953824",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-lite-the-streak-free-original-40x30cm"
+    },
+    {
+     "title": "KoalaCloth Ultimate Car Kit – Wash, Dry & Detail for a Showroom Finish",
+     "handle": "koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish",
+     "price": 104.95,
+     "compare_at": 209.9,
+     "created": "2026-05-16",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2_c31bf093-476a-4638-8b2b-7d83b3c51487.jpg?v=1783086446",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish"
+    },
+    {
+     "title": "KoalaCloth XXL — Canada's Window & Glass Door Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm",
+     "price": 78.5,
+     "compare_at": 599.4,
+     "created": "2026-05-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm"
+    },
+    {
+     "title": "Koala Mammoth Towel – 1300 GSM Car Cleaning & Drying Cloth (90×60 cm)",
+     "handle": "koalacloth-mammoth-car-drying-cloth-90-60-cm",
+     "price": 79.95,
+     "compare_at": 299.9,
+     "created": "2026-05-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/8_48f03453-769b-4b35-b523-5789dce74302.jpg?v=1777718244",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-mammoth-car-drying-cloth-90-60-cm"
+    },
+    {
+     "title": "KoalaCloth - XXL COLOURED EDITION Bundle (60x40cm)",
+     "handle": "koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm",
+     "price": 99.95,
+     "compare_at": 299.7,
+     "created": "2026-04-29",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_06c45827-ab0e-4db5-820d-bc4c0b42521f.jpg?v=1782112843",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm"
+    },
+    {
+     "title": "KoalaGlove - All-Purpose Cleaning Glove",
+     "handle": "koalaglove-all-purpose-cleaning-glove",
+     "price": 29.95,
+     "compare_at": 79.9,
+     "created": "2026-04-06",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove"
+    },
+    {
+     "title": "Shipping Protection by Route",
+     "handle": "routeins",
+     "price": 1.42,
+     "compare_at": null,
+     "created": "2026-04-04",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/route-package-protection-logo-v3.png?v=1775296389",
+     "type": "Insurance",
+     "link": "https://koalacloth.com.au/products/routeins"
+    },
+    {
+     "title": "Shipping Protection (Insured against theft, loss & damage)",
+     "handle": "koala-shipping-protection",
+     "price": 3.99,
+     "compare_at": null,
+     "created": "2026-04-03",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/4_a6b6c52d-4b6e-4fa9-8d9b-24a424202243.png?v=1745630155",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koala-shipping-protection"
+    },
+    {
+     "title": "KoalaCloth XXL — Window & Glass Door Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2026-03-11",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm"
+    },
+    {
+     "title": "KoalaCloth — the Aussie Favourite XXL (60x40cm)",
+     "handle": "koalacloth-the-1-aussie-favourite-xxl-60x40cm",
+     "price": 79.95,
+     "compare_at": 379.9,
+     "created": "2026-02-11",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-the-1-aussie-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth - Canada's Favourite XXL Cleaning Cloth (60x40cm)",
+     "handle": "koalacloth-the-1-canadian-favourite-xxl-60x40cm",
+     "price": 78.5,
+     "compare_at": 599.4,
+     "created": "2026-02-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-the-1-canadian-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth Bath Towel - Ultra Plush 100% Cotton (600 GSM)",
+     "handle": "koalacloth_ultra_plush-100-cotton-towel-600-gsm",
+     "price": 139.95,
+     "compare_at": 559.9,
+     "created": "2026-01-20",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/10_df509fd3-8435-48ca-a50b-5dedeaf4fe30.jpg?v=1794051965",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth_ultra_plush-100-cotton-towel-600-gsm"
+    },
+    {
+     "title": "KoalaCloth XXL (60x40cm) – Streak-Free Cleaning With Just Water",
+     "handle": "1x-koalacloth-xxl-60x40cm",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2026-01-15",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth_Single_XXL.png?v=1778759322",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/1x-koalacloth-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth XXL (60x40cm) – 3 Months Supply Care Plan",
+     "handle": "koalacloth-xxl-60x40cm-3-months-supply",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2026-01-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-xxl-60x40cm-3-months-supply"
+    },
+    {
+     "title": "KoalaCloth Gift Card",
+     "handle": "koalacloth-gift-card",
+     "price": 100.0,
+     "compare_at": null,
+     "created": "2026-01-09",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_Gift_Card_815637ba-f87d-4f51-bf19-1508428e6522.png?v=1767937184",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-gift-card"
+    },
+    {
+     "title": "KoalaGlove – All-Purpose Cleaning Glove",
+     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy",
+     "price": 39.95,
+     "compare_at": 79.9,
+     "created": "2025-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy"
+    },
+    {
+     "title": "Power Brush 3x Replacement Heads",
+     "handle": "power-brush-3x-replacement-heads",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2025-12-08",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.66A.jpg?v=1765196448",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/power-brush-3x-replacement-heads"
+    },
+    {
+     "title": "FREE GIFT - KoalaCloth XXL (60x40cm)",
+     "handle": "free-gift-1x-koalacloth-xxl-60x40cm",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2025-12-02",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/free_gift_xxl.png?v=1764678634",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/free-gift-1x-koalacloth-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaCloth XXL – Car & Bathroom Cleaning Cloth (60×40 cm)",
+     "handle": "koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm",
+     "price": 79.95,
+     "compare_at": 599.4,
+     "created": "2025-11-10",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm"
+    },
+    {
+     "title": "KoalaScrub – Hygienic Steel Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
+     "handle": "koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning",
+     "price": 69.95,
+     "compare_at": 449.5,
+     "created": "2025-10-27",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.51_A_v1.jpg?v=1761618380",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning"
+    },
+    {
+     "title": "KoalaCloth – Pro Cleaning Set Bundle",
+     "handle": "koalacloth-pro-cleaning-set",
+     "price": 139.95,
+     "compare_at": 299.9,
+     "created": "2025-10-20",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Updated_Pro_Cleaning_Set.jpg?v=1780496399",
+     "type": null,
+     "link": "https://koalacloth.com.au/products/koalacloth-pro-cleaning-set"
+    }
+   ],
+   "price_min": 1.42,
+   "price_max": 179.95,
+   "price_avg": 71.65
   },
   {
    "domain": "forfullfun.com",
@@ -2543,7 +3539,7 @@
      "price": 54.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-2-in-1-travel-blanket-pillow_2ec4f4e8-6260-4210-b14b-45ed1889a224.jpg?v=1798113261",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-2-in-1-travel-blanket-pillow_9d078089-d76a-4c16-88c3-d129777a28f5.jpg?v=1798113261",
      "type": "Travel Blankets",
      "link": "https://triptopp.com/products/travel-blanket-pillow-snugfold"
     },
@@ -2553,7 +3549,7 @@
      "price": 24.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tray-table-cup-holder-pink.jpg?v=1796790254",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-tray-table-cup-phone-holder.jpg?v=1798215047",
      "type": "Cup Holders",
      "link": "https://triptopp.com/products/tray-table-cup-phone-holder-sipstand"
     },
@@ -2563,7 +3559,7 @@
      "price": 49.99,
      "compare_at": 59.99,
      "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-owl-kids-bluetooth-sleep-headband_a0649e2d-f9b3-4190-be2d-edd83efac9ee.jpg?v=1798116720",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/penguin-kids-bluetooth-sleep-headband_42953202-c2cb-41ae-ae40-fbb7b55a8334.jpg?v=1798116720",
      "type": "Kids Headphones",
      "link": "https://triptopp.com/products/kids-bluetooth-sleep-headphones-headband-dozypals"
     },
@@ -2625,7 +3621,7 @@
      "price": 54.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-2-in-1-travel-blanket-pillow_2ec4f4e8-6260-4210-b14b-45ed1889a224.jpg?v=1798113261",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-2-in-1-travel-blanket-pillow_9d078089-d76a-4c16-88c3-d129777a28f5.jpg?v=1798113261",
      "type": "Travel Blankets",
      "link": "https://triptopp.com/products/travel-blanket-pillow-snugfold"
     },
@@ -2635,7 +3631,7 @@
      "price": 24.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tray-table-cup-holder-pink.jpg?v=1796790254",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-tray-table-cup-phone-holder.jpg?v=1798215047",
      "type": "Cup Holders",
      "link": "https://triptopp.com/products/tray-table-cup-phone-holder-sipstand"
     },
@@ -2645,7 +3641,7 @@
      "price": 49.99,
      "compare_at": 59.99,
      "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-owl-kids-bluetooth-sleep-headband_a0649e2d-f9b3-4190-be2d-edd83efac9ee.jpg?v=1798116720",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/penguin-kids-bluetooth-sleep-headband_42953202-c2cb-41ae-ae40-fbb7b55a8334.jpg?v=1798116720",
      "type": "Kids Headphones",
      "link": "https://triptopp.com/products/kids-bluetooth-sleep-headphones-headband-dozypals"
     },
@@ -2695,7 +3691,7 @@
      "price": 29.99,
      "compare_at": null,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sunbuddy-kids-beach-sun-hat-dinosaur-beige.jpg?v=1795047952",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/dinosaur-beige-kids-sun-hat-with-neck-flap.jpg?v=1798279309",
      "type": "Kids Travel",
      "link": "https://triptopp.com/products/sunbuddy-kids-beach-sun-hat-neck-flap"
     },
@@ -2705,7 +3701,7 @@
      "price": 45.99,
      "compare_at": 67.99,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/splashseat-baby-swim-float-with-canopy.jpg?v=1795047955",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/with-canopy-baby-swim-float.jpg?v=1798279310",
      "type": "Kids Travel",
      "link": "https://triptopp.com/products/splashseat-baby-swim-float-canopy"
     },
@@ -2765,7 +3761,7 @@
      "price": 39.99,
      "compare_at": 59.99,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sleekgo-cordless-mini-hair-straightener-brush-pink.jpg?v=1794978494",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/pink-cordless-hair-straightener-brush.jpg?v=1798254218",
      "type": "Hair Tools",
      "link": "https://triptopp.com/products/sleekgo-cordless-mini-hair-straightener-brush"
     },
@@ -2795,7 +3791,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/stayclose-child-safety-wrist-link-blue.jpg?v=1795047918",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-child-safety-wrist-link.jpg?v=1798279310",
      "type": "Kids Travel",
      "link": "https://triptopp.com/products/stayclose-child-safety-wrist-link"
     },
@@ -2805,7 +3801,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-11-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/skytune-bluetooth-adapter-for-planes-adapter-only.jpg?v=1795418841",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/bluetooth-adapter-for-planes.jpg?v=1798250635",
      "type": "Travel Electronics",
      "link": "https://triptopp.com/products/skytune-bluetooth-adapter-plane-car-tv"
     },
@@ -2865,7 +3861,7 @@
      "price": 34.99,
      "compare_at": 69.98,
      "created": "2026-11-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sa_main.jpg?v=1795418755",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-personal-safety-alarm-keyring.jpg?v=1798284838",
      "type": "Personal Safety Alarms",
      "link": "https://triptopp.com/products/safetone-130db-personal-alarm-keyring"
     },
@@ -3472,938 +4468,451 @@
    "price_avg": 49.84
   },
   {
-   "domain": "koalacloth.com",
-   "url": "https://koalacloth.com",
-   "source": "reklamadan topildi",
-   "first_tracked": "2026-12-18",
-   "products_count": 63,
-   "currency": "AUD",
+   "domain": "vivaessencepet.com",
+   "url": "https://vivaessencepet.com",
+   "source": "siz qo'shgan",
+   "first_tracked": "2026-12-26",
+   "products_count": 78,
+   "currency": "USD",
    "new_today": [],
    "price_changes": [],
    "recent_30d": [
     {
-     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
-     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "title": "Burrow Haven Indoor Dog House with Removable Cushion",
+     "handle": "washable-indoor-dog-house",
+     "price": 52.95,
+     "compare_at": 225.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m33-07-pink-dog_572d6e3b-2842-42a4-b647-ceed54d19690.webp?v=1797453820",
+     "type": "Pet Beds > Pet Houses",
+     "link": "https://vivaessencepet.com/products/washable-indoor-dog-house"
+    },
+    {
+     "title": "Couch Haven Plush Dog Bed for Couch & Bed",
+     "handle": "dog-couch-bed-with-bolsters",
      "price": 69.95,
-     "compare_at": 139.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+     "compare_at": 242.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m23-v2-dark-gray-scene.webp?v=1797453784",
+     "type": "Dog Beds > Couch Beds",
+     "link": "https://vivaessencepet.com/products/dog-couch-bed-with-bolsters"
     },
     {
-     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
-     "price": 89.95,
-     "compare_at": 299.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
-    },
-    {
-     "title": "KoalaCloth BATHROOM REFRESH Bundle",
-     "handle": "koalacloth-bathroom-refresh-bundle",
-     "price": 179.95,
-     "compare_at": 491.6,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-bathroom-refresh-bundle"
-    },
-    {
-     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
-     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
-     "price": 79.95,
-     "compare_at": 449.55,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-cooling-towel-cool-in-a-snap"
-    },
-    {
-     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
-     "handle": "koalacloth-new-year-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2492.5,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-new-year-exclusive-bundles"
+     "title": "Igloo Haven Plush Cave Bed for Cats & Small Dogs",
+     "handle": "plush-igloo-cave-bed",
+     "price": 57.95,
+     "compare_at": 158.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m31-v2-light-gray-scene.webp?v=1797453745",
+     "type": "Pet Beds > Cave Beds",
+     "link": "https://vivaessencepet.com/products/plush-igloo-cave-bed"
     }
    ],
    "products": [
     {
-     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
-     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
+     "title": "Burrow Haven Indoor Dog House with Removable Cushion",
+     "handle": "washable-indoor-dog-house",
+     "price": 52.95,
+     "compare_at": 225.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m33-07-pink-dog_572d6e3b-2842-42a4-b647-ceed54d19690.webp?v=1797453820",
+     "type": "Pet Beds > Pet Houses",
+     "link": "https://vivaessencepet.com/products/washable-indoor-dog-house"
+    },
+    {
+     "title": "Couch Haven Plush Dog Bed for Couch & Bed",
+     "handle": "dog-couch-bed-with-bolsters",
      "price": 69.95,
-     "compare_at": 139.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
+     "compare_at": 242.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m23-v2-dark-gray-scene.webp?v=1797453784",
+     "type": "Dog Beds > Couch Beds",
+     "link": "https://vivaessencepet.com/products/dog-couch-bed-with-bolsters"
     },
     {
-     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
-     "price": 89.95,
-     "compare_at": 299.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
+     "title": "Igloo Haven Plush Cave Bed for Cats & Small Dogs",
+     "handle": "plush-igloo-cave-bed",
+     "price": 57.95,
+     "compare_at": 158.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m31-v2-light-gray-scene.webp?v=1797453745",
+     "type": "Pet Beds > Cave Beds",
+     "link": "https://vivaessencepet.com/products/plush-igloo-cave-bed"
     },
     {
-     "title": "KoalaCloth BATHROOM REFRESH Bundle",
-     "handle": "koalacloth-bathroom-refresh-bundle",
-     "price": 179.95,
-     "compare_at": 491.6,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-bathroom-refresh-bundle"
+     "title": "Custom Digital Pet Portrait",
+     "handle": "custom-digital-pet-portrait",
+     "price": 19.99,
+     "compare_at": 59.97,
+     "created": "2026-07-10",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/01-featured-transformation.png?v=1793380651",
+     "type": "Digital Pet Portrait",
+     "link": "https://vivaessencepet.com/products/custom-digital-pet-portrait"
     },
     {
-     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
-     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
-     "price": 79.95,
-     "compare_at": 449.55,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-cooling-towel-cool-in-a-snap"
+     "title": "Paw-Perfect Nail Grinder",
+     "handle": "quiet-pet-nail-grinder",
+     "price": 45.95,
+     "compare_at": 57.95,
+     "created": "2025-11-05",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Quiet_Paw-Perfect_Nail_Grinder_-_pdp_3_ugc_in_action.webp?v=1762579633",
+     "type": "Pet Grooming > Nail Tools",
+     "link": "https://vivaessencepet.com/products/quiet-pet-nail-grinder"
     },
     {
-     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
-     "handle": "koalacloth-new-year-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2492.5,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-new-year-exclusive-bundles"
-    },
-    {
-     "title": "KoalaBrush 2.0 – The Deep Clean Bundle",
-     "handle": "koalabrush-2-0-the-deep-clean-bundle",
+     "title": "Cozy Cave Pet Bed for Security & Warmth",
+     "handle": "cave-bed",
      "price": 49.95,
-     "compare_at": 239.8,
-     "created": "2026-10-30",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_1_1.jpg?v=1793284407",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalabrush-2-0-the-deep-clean-bundle"
+     "compare_at": 92.95,
+     "created": "2025-11-02",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/CozyCavePetBedforSecurity_Warmth-VivaEssencePet_18.webp?v=1762144499",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/cave-bed"
     },
     {
-     "title": "3x KoalaCloth Gift Pouches",
-     "handle": "3pcs-premium-packaging-zip-lock-bags",
-     "price": 6.95,
-     "compare_at": null,
-     "created": "2026-10-25",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/koala_zip_bags_3_pcs.png?v=1793021088",
-     "type": null,
-     "link": "https://koalacloth.com/products/3pcs-premium-packaging-zip-lock-bags"
-    },
-    {
-     "title": "KoalaCloth BLACK FRIDAY Exclusive Bundles",
-     "handle": "koalacloth-black-friday-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2162.75,
-     "created": "2026-10-17",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Hero2_Home_Car_GiftBundle.jpg?v=1792209014",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-black-friday-exclusive-bundles"
-    },
-    {
-     "title": "KoalaCloth XXL Forest Green Bundle (60x40cm)",
-     "handle": "koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water",
-     "price": 99.95,
-     "compare_at": 449.7,
-     "created": "2026-10-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Forest_Green_Bundle.jpg?v=1793716017",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water"
-    },
-    {
-     "title": "KoalaCloth Essentials Bundle 2.0 – The Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth",
-     "price": 99.95,
-     "compare_at": 239.9,
-     "created": "2026-09-23",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth"
-    },
-    {
-     "title": "1-Year Replace Warranty",
-     "handle": "1-year-replace-warranty",
-     "price": 14.9,
-     "compare_at": null,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth1YearLimitedWarranty.png?v=1788435776",
-     "type": null,
-     "link": "https://koalacloth.com/products/1-year-replace-warranty"
-    },
-    {
-     "title": "FREE Gift - The KoalaCloth E-Book: Get It Right First Time",
-     "handle": "free-gift-the-koalacloth-handbook-get-it-right-first-time",
-     "price": 19.9,
-     "compare_at": null,
-     "created": "2026-08-26",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaClothJustWater.png?v=1787737234",
-     "type": null,
-     "link": "https://koalacloth.com/products/free-gift-the-koalacloth-handbook-get-it-right-first-time"
-    },
-    {
-     "title": "KoalaBrush 2.0 – Deep Cleaning Made Easy",
-     "handle": "koalabrush-2-gen-deep-cleaning-made-easy",
-     "price": 69.95,
-     "compare_at": 297.2,
-     "created": "2026-08-14",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/CI_3_3_bf9016ed-77d4-40b1-a5fe-fd9c8ca2e006.jpg?v=1788775953",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalabrush-2-gen-deep-cleaning-made-easy"
-    },
-    {
-     "title": "KoalaCloth - LITE COLOURED EDITION Bundle (40x30cm)",
-     "handle": "koalacloth-lite-coloured-edition-bundle-40x30cm",
-     "price": 92.95,
-     "compare_at": 265.9,
-     "created": "2026-07-29",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/6_v2.jpg?v=1785407026",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-lite-coloured-edition-bundle-40x30cm"
-    },
-    {
-     "title": "KoalaGlove - All-Purpose Cleaning Glove (2pcs)",
-     "handle": "koalaglove-all-purpose-cleaning-glove-2pcs",
-     "price": 79.95,
-     "compare_at": null,
-     "created": "2026-07-17",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove-2pcs"
-    },
-    {
-     "title": "Koala Bottle Brush – Soft Bristle Cleaning Brush for Bottles, Glasses & Carafes",
-     "handle": "koala-bottle-brush-soft-bristle-cleaning-brush",
-     "price": 49.95,
-     "compare_at": 0.0,
-     "created": "2026-07-07",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v1_f98ea7ac-364c-4141-b39b-555af4741d7d.jpg?v=1783432851",
-     "type": null,
-     "link": "https://koalacloth.com/products/koala-bottle-brush-soft-bristle-cleaning-brush"
-    },
-    {
-     "title": "KoalaScrub Single – Hygienic Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
-     "handle": "koalascrub-single-scratch-free-cleaning-20x20cm",
-     "price": 44.95,
-     "compare_at": 0.0,
-     "created": "2026-05-30",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaScrub_1pc.jpg?v=1780225495",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalascrub-single-scratch-free-cleaning-20x20cm"
-    },
-    {
-     "title": "KoalaCloth MINI (20x20cm) – For Small Jobs & Tight Spots",
-     "handle": "koalacloth-mini-the-streak-free-original-20x20cm",
-     "price": 41.95,
-     "compare_at": null,
-     "created": "2026-05-22",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_8597737f-fb63-49c8-a69e-4152d164bc04.jpg?v=1779953823",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-mini-the-streak-free-original-20x20cm"
-    },
-    {
-     "title": "KoalaCloth LITE (40x30cm) - Smaller Size, Handy & Just As Effective",
-     "handle": "koalacloth-lite-the-streak-free-original-40x30cm",
-     "price": 44.95,
-     "compare_at": null,
-     "created": "2026-05-21",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_1_646c1d60-e126-4404-9913-8dc9f81ae00d.jpg?v=1779953824",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-lite-the-streak-free-original-40x30cm"
-    },
-    {
-     "title": "KoalaCloth Ultimate Car Kit – Wash, Dry & Detail for a Showroom Finish",
-     "handle": "koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish",
-     "price": 104.95,
-     "compare_at": 209.9,
-     "created": "2026-05-16",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2_c31bf093-476a-4638-8b2b-7d83b3c51487.jpg?v=1783086446",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish"
-    },
-    {
-     "title": "KoalaCloth XXL — Canada's Window & Glass Door Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm",
-     "price": 78.5,
-     "compare_at": 599.4,
-     "created": "2026-05-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm"
-    },
-    {
-     "title": "Koala Mammoth Towel – 1300 GSM Car Cleaning & Drying Cloth (90×60 cm)",
-     "handle": "koalacloth-mammoth-car-drying-cloth-90-60-cm",
-     "price": 79.95,
-     "compare_at": 299.9,
-     "created": "2026-05-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/8_48f03453-769b-4b35-b523-5789dce74302.jpg?v=1777718244",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-mammoth-car-drying-cloth-90-60-cm"
-    },
-    {
-     "title": "KoalaCloth - XXL COLOURED EDITION Bundle (60x40cm)",
-     "handle": "koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm",
-     "price": 99.95,
-     "compare_at": 299.7,
-     "created": "2026-04-29",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_06c45827-ab0e-4db5-820d-bc4c0b42521f.jpg?v=1782112843",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm"
-    },
-    {
-     "title": "KoalaGlove - All-Purpose Cleaning Glove",
-     "handle": "koalaglove-all-purpose-cleaning-glove",
-     "price": 29.95,
-     "compare_at": 79.9,
-     "created": "2026-04-06",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove"
-    },
-    {
-     "title": "Shipping Protection by Route",
-     "handle": "routeins",
-     "price": 1.42,
-     "compare_at": null,
-     "created": "2026-04-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/route-package-protection-logo-v3.png?v=1775296389",
-     "type": "Insurance",
-     "link": "https://koalacloth.com/products/routeins"
-    },
-    {
-     "title": "Shipping Protection (Insured against theft, loss & damage)",
-     "handle": "koala-shipping-protection",
-     "price": 3.99,
-     "compare_at": null,
-     "created": "2026-04-03",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/4_a6b6c52d-4b6e-4fa9-8d9b-24a424202243.png?v=1745630155",
-     "type": null,
-     "link": "https://koalacloth.com/products/koala-shipping-protection"
-    },
-    {
-     "title": "KoalaCloth XXL — Window & Glass Door Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm",
-     "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm"
-    },
-    {
-     "title": "KoalaCloth — the Aussie Favourite XXL (60x40cm)",
-     "handle": "koalacloth-the-1-aussie-favourite-xxl-60x40cm",
-     "price": 79.95,
-     "compare_at": 379.9,
-     "created": "2026-02-11",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-the-1-aussie-favourite-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth - Canada's Favourite XXL Cleaning Cloth (60x40cm)",
-     "handle": "koalacloth-the-1-canadian-favourite-xxl-60x40cm",
-     "price": 78.5,
-     "compare_at": 599.4,
-     "created": "2026-02-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-the-1-canadian-favourite-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth Bath Towel - Ultra Plush 100% Cotton (600 GSM)",
-     "handle": "koalacloth_ultra_plush-100-cotton-towel-600-gsm",
-     "price": 139.95,
-     "compare_at": 559.9,
-     "created": "2026-01-20",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/10_df509fd3-8435-48ca-a50b-5dedeaf4fe30.jpg?v=1794051965",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth_ultra_plush-100-cotton-towel-600-gsm"
-    },
-    {
-     "title": "KoalaCloth XXL (60x40cm) – Streak-Free Cleaning With Just Water",
-     "handle": "1x-koalacloth-xxl-60x40cm",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2026-01-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth_Single_XXL.png?v=1778759322",
-     "type": null,
-     "link": "https://koalacloth.com/products/1x-koalacloth-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth XXL (60x40cm) – 3 Months Supply Care Plan",
-     "handle": "koalacloth-xxl-60x40cm-3-months-supply",
-     "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2026-01-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-xxl-60x40cm-3-months-supply"
-    },
-    {
-     "title": "KoalaCloth Gift Card",
-     "handle": "koalacloth-gift-card",
-     "price": 100.0,
-     "compare_at": null,
-     "created": "2026-01-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_Gift_Card_815637ba-f87d-4f51-bf19-1508428e6522.png?v=1767937184",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-gift-card"
-    },
-    {
-     "title": "KoalaGlove – All-Purpose Cleaning Glove",
-     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy",
+     "title": "Duck Puzzle Feeder for Playful Mealtimes",
+     "handle": "interactive-puzzle-feeder-toy",
      "price": 39.95,
-     "compare_at": 79.9,
-     "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy"
+     "compare_at": 70.95,
+     "created": "2025-10-30",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/interactive-puzzle-feeder-toy--rosie-nudging-duck-feeder--1x1.webp?v=1793912174",
+     "type": "Pet Feeders & Waterers",
+     "link": "https://vivaessencepet.com/products/interactive-puzzle-feeder-toy"
     },
     {
-     "title": "Power Brush 3x Replacement Heads",
-     "handle": "power-brush-3x-replacement-heads",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2025-12-08",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.66A.jpg?v=1765196448",
-     "type": null,
-     "link": "https://koalacloth.com/products/power-brush-3x-replacement-heads"
+     "title": "LumaWrap Red Light Pet Wrap",
+     "handle": "red-light-wrap",
+     "price": 218.95,
+     "compare_at": 364.95,
+     "created": "2025-10-28",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/red-light-wrap-position-01-feature-bichon-wearable.webp?v=1789112368",
+     "type": "Pet Wellness",
+     "link": "https://vivaessencepet.com/products/red-light-wrap"
     },
     {
-     "title": "FREE GIFT - KoalaCloth XXL (60x40cm)",
-     "handle": "free-gift-1x-koalacloth-xxl-60x40cm",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2025-12-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/free_gift_xxl.png?v=1764678634",
-     "type": null,
-     "link": "https://koalacloth.com/products/free-gift-1x-koalacloth-xxl-60x40cm"
+     "title": "Gentle Slope Pet Ramp for Beds & Sofas",
+     "handle": "gentle-slope-pet-ramp",
+     "price": 88.95,
+     "compare_at": 240.95,
+     "created": "2025-10-21",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/gentle-slope-pet-ramp--puddle-stepping-up-yellow-ramp--1x1.webp?v=1793913468",
+     "type": "Pet Steps & Ramps",
+     "link": "https://vivaessencepet.com/products/gentle-slope-pet-ramp"
     },
     {
-     "title": "KoalaCloth XXL – Car & Bathroom Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm",
+     "title": "Ever-With-Me Pet Fur Keepsake Keychain",
+     "handle": "fur-keychain",
+     "price": 9.95,
+     "compare_at": 22.95,
+     "created": "2025-07-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/rank21-schnauzer-standing-v2.webp?v=1787680193",
+     "type": "Pet Keepsakes",
+     "link": "https://vivaessencepet.com/products/fur-keychain"
+    },
+    {
+     "title": "AdventureShield UV Dog Goggles",
+     "handle": "dog-goggles",
+     "price": 33.95,
+     "compare_at": 44.95,
+     "created": "2025-05-21",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/UV_Dog_Goggle05.webp?v=1762465223",
+     "type": "Dog Apparel > Goggles",
+     "link": "https://vivaessencepet.com/products/dog-goggles"
+    },
+    {
+     "title": "CozyGlow Adjustable Pet Heating Pad",
+     "handle": "heathaven-plush-thermal-pad",
+     "price": 63.95,
+     "compare_at": 149.95,
+     "created": "2024-12-09",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/HeatHaven_Plush_Thermal_Pad01.webp?v=1762464538",
+     "type": "Pet Heating Pads",
+     "link": "https://vivaessencepet.com/products/heathaven-plush-thermal-pad"
+    },
+    {
+     "title": "Cuddle Cloud Cozy Pet Pillow",
+     "handle": "cuddle-cloud-pillow",
+     "price": 22.95,
+     "compare_at": 40.95,
+     "created": "2024-11-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/cuddle-cloud-pillow--no-text-pet-scale-proof-shopify-gallery--1x1.webp?v=1780109025",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/cuddle-cloud-pillow"
+    },
+    {
+     "title": "ComfortCradle Orthopedic Dog Bed",
+     "handle": "comfortcradle-dog-bed",
      "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2025-11-10",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm"
+     "compare_at": 280.95,
+     "created": "2024-11-14",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/ComfortCradle_Dog_Bed01.webp?v=1762464446",
+     "type": "Dog Beds > Orthopedic Beds",
+     "link": "https://vivaessencepet.com/products/comfortcradle-dog-bed"
     },
     {
-     "title": "KoalaScrub – Hygienic Steel Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
-     "handle": "koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning",
-     "price": 69.95,
-     "compare_at": 449.5,
-     "created": "2025-10-27",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.51_A_v1.jpg?v=1761618380",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning"
+     "title": "WigglePaws Dancing Cactus Toy",
+     "handle": "pawtycactus-dancemate",
+     "price": 34.95,
+     "compare_at": 45.95,
+     "created": "2024-11-12",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/PawtyCactus_DanceMate01.webp?v=1762464443",
+     "type": "Dog Toys",
+     "link": "https://vivaessencepet.com/products/pawtycactus-dancemate"
     },
     {
-     "title": "KoalaCloth – Pro Cleaning Set Bundle",
-     "handle": "koalacloth-pro-cleaning-set",
-     "price": 139.95,
-     "compare_at": 299.9,
-     "created": "2025-10-20",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Updated_Pro_Cleaning_Set.jpg?v=1780496399",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalacloth-pro-cleaning-set"
+     "title": "Chillbuddy Oasis Cooling Pet Bed",
+     "handle": "chillbuddy-bed",
+     "price": 57.95,
+     "compare_at": 311.95,
+     "created": "2024-11-09",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/chillbuddy-bed--benefit-no-text-relaxed-sprawl--4x5_P.webp?v=1780203939",
+     "type": "Dog Beds > Cooling Beds",
+     "link": "https://vivaessencepet.com/products/chillbuddy-bed"
     },
     {
-     "title": "KoalaGlove – All-Purpose Cleaning Glove for Effortless Shine",
-     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine",
-     "price": 79.95,
-     "compare_at": 479.7,
-     "created": "2025-10-10",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine"
+     "title": "Plush Haven Calming Pet Bed",
+     "handle": "plush-haven-bed",
+     "price": 57.95,
+     "compare_at": 235.95,
+     "created": "2024-11-01",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Plush_Haven_Luxe_Comfort_Pet_Bed01.webp?v=1762464366",
+     "type": "Dog Beds > Orthopedic Beds",
+     "link": "https://vivaessencepet.com/products/plush-haven-bed"
+    },
+    {
+     "title": "PlushNest Deluxe Plush Pet Bed",
+     "handle": "plushnest-deluxe-bed",
+     "price": 65.95,
+     "compare_at": 225.95,
+     "created": "2024-10-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/plushnest-deluxe-bed--gray-elaine-bolster-rest-r4--1x1.webp?v=1793894181",
+     "type": "Dog Beds > Orthopedic Beds",
+     "link": "https://vivaessencepet.com/products/plushnest-deluxe-bed"
+    },
+    {
+     "title": "SnuggleSoft Orthopedic Calming Pet Bed",
+     "handle": "snugglesoft-deluxe-pet-bed",
+     "price": 57.95,
+     "compare_at": 288.95,
+     "created": "2024-10-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/SnuggleSoft_Deluxe_Pet_Bed_for_Dogs___Cats01.webp?v=1762464363",
+     "type": "Dog Beds > Orthopedic Beds",
+     "link": "https://vivaessencepet.com/products/snugglesoft-deluxe-pet-bed"
+    },
+    {
+     "title": "Shipment Protection+",
+     "handle": "shipment-protection",
+     "price": 3.95,
+     "compare_at": null,
+     "created": "2024-10-18",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/shipment-protection-plus.webp?v=1786302777",
+     "type": "Service",
+     "link": "https://vivaessencepet.com/products/shipment-protection"
+    },
+    {
+     "title": "Bat Cat™ Halloween Pet Costume",
+     "handle": "pet-festive-costumes",
+     "price": 25.95,
+     "compare_at": 45.95,
+     "created": "2024-09-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/pet-festive-costumes--scene-bat-costume-jack-mantel--1x1.webp?v=1793937821",
+     "type": "Cat Apparel > Costumes",
+     "link": "https://vivaessencepet.com/products/pet-festive-costumes"
+    },
+    {
+     "title": "Festive Halloween Dog Bandana | Spooky & Cute",
+     "handle": "halloween-dog-bandana",
+     "price": 11.95,
+     "compare_at": 17.95,
+     "created": "2024-09-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/halloween-dog-bandana--scene-black-bandana-charlie-porch--1x1.webp?v=1793937746",
+     "type": "Dog Apparel > Bandanas",
+     "link": "https://vivaessencepet.com/products/halloween-dog-bandana"
+    },
+    {
+     "title": "Urban Pet Harness Backpack for Small Dogs",
+     "handle": "dog-harness-backpack",
+     "price": 40.95,
+     "compare_at": 74.95,
+     "created": "2024-09-27",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-harness-backpack--milo-front-three-quarter-red-r5--1x1.webp?v=1793906786",
+     "type": "Dog Collars & Harnesses > Harness Backpacks",
+     "link": "https://vivaessencepet.com/products/dog-harness-backpack"
+    },
+    {
+     "title": "Monster Chew Dental Dog Toy",
+     "handle": "chewsmart-dental-delight",
+     "price": 22.95,
+     "compare_at": 57.95,
+     "created": "2024-09-23",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/chewsmart-dental-delight--hero-blue-turned-low-cream-r3--1x1.webp?v=1793894263",
+     "type": "Dog Toys > Dental Toys",
+     "link": "https://vivaessencepet.com/products/chewsmart-dental-delight"
+    },
+    {
+     "title": "HydroGuard LED Waterproof Paw Groomer",
+     "handle": "waterproof-paw-groomer",
+     "price": 45.95,
+     "compare_at": 57.95,
+     "created": "2024-09-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/waterproof-paw-groomer--no-text-led-tip-macro--1x1.webp?v=1780109687",
+     "type": "Pet Grooming",
+     "link": "https://vivaessencepet.com/products/waterproof-paw-groomer"
+    },
+    {
+     "title": "Snuggle Haven Cozy Cave Pet Bed",
+     "handle": "snuggle-haven-deluxe-pet-bed",
+     "price": 57.95,
+     "compare_at": 289.95,
+     "created": "2024-09-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/snuggle-haven-deluxe-pet-bed--lifestyle-sofa-side-small-dog--1x1.webp?v=1794377833",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/snuggle-haven-deluxe-pet-bed"
+    },
+    {
+     "title": "Aura Carry Small Pet Car Seat & Carrier",
+     "handle": "portable-pet-car-seat",
+     "price": 63.95,
+     "compare_at": 90.95,
+     "created": "2024-08-28",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/portable-pet-car-seat--hero-gray-overhead-short-end-cream-r3--1x1.webp?v=1793894352",
+     "type": "Pet Carriers & Crates",
+     "link": "https://vivaessencepet.com/products/portable-pet-car-seat"
+    },
+    {
+     "title": "The Cloud Bed: Human-Sized Bed for You and Your Dog",
+     "handle": "orthopedic-human-dog-bed",
+     "price": 250.95,
+     "compare_at": 418.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/GiantCalmingOrthopedicHumanDogBed.webp?v=1756583283",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/orthopedic-human-dog-bed"
+    },
+    {
+     "title": "UFO Flying Saucer Ball for Dogs, Transforming Fetch Toy",
+     "handle": "pet-flying-saucer-ball",
+     "price": 22.95,
+     "compare_at": 39.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/pet-flying-saucer-ball--poster-no-text-ufo-hero-shopify-gallery--1x1.webp?v=1780112729",
+     "type": "Dog Toys",
+     "link": "https://vivaessencepet.com/products/pet-flying-saucer-ball"
+    },
+    {
+     "title": "Human Dog Bed Sofa for You & Your Pet",
+     "handle": "giant-dog-bed-sofa",
+     "price": 299.95,
+     "compare_at": 428.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/giant-dog-bed-sofa--scene-white-sofa-bed-bedroom--1x1.webp?v=1793937729",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/giant-dog-bed-sofa"
+    },
+    {
+     "title": "Human-Sized Dog Bed for You and Your Pet",
+     "handle": "cozy-oversized-pet-bed",
+     "price": 487.95,
+     "compare_at": 849.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/cozy-oversized-pet-bed--scene-dark-grey-giant-bed-living-room--1x1.webp?v=1793937671",
+     "type": "Dog Beds",
+     "link": "https://vivaessencepet.com/products/cozy-oversized-pet-bed"
+    },
+    {
+     "title": "Indestructi-Chew Squeaky Dog Toy",
+     "handle": "durable-squeaky-dog-toy",
+     "price": 26.95,
+     "compare_at": 44.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/durable-squeaky-dog-toy--hero-orange-side-profile--1x1.webp?v=1793906755",
+     "type": "Dog Toys",
+     "link": "https://vivaessencepet.com/products/durable-squeaky-dog-toy"
+    },
+    {
+     "title": "Precision Pet Food Scoop Scale",
+     "handle": "digital-pet-food-scoop",
+     "price": 22.95,
+     "compare_at": 39.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Advanced_Care_Pet_Food_Measuring_Scoop_with_Screen_Display01_9dd85d2e-9807-4a37-b05b-0fa9a0d754f7.webp?v=1786809597",
+     "type": "Pet Feeders & Waterers > Food Scoops",
+     "link": "https://vivaessencepet.com/products/digital-pet-food-scoop"
+    },
+    {
+     "title": "AuraEase Soft Dog Stairs for Bed & Couch",
+     "handle": "soft-dog-stairs",
+     "price": 81.95,
+     "compare_at": 201.95,
+     "created": "2024-08-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/AuraEasPetStepsforCouchandBed.webp?v=1761331926",
+     "type": "Pet Steps & Ramps",
+     "link": "https://vivaessencepet.com/products/soft-dog-stairs"
+    },
+    {
+     "title": "Non-Slip Foam Dog Stairs for Bed & Couch",
+     "handle": "non-slip-dog-cat-stairs",
+     "price": 83.95,
+     "compare_at": 170.95,
+     "created": "2024-08-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/non-slip-dog-cat-stairs--rosie-sofa-two-step-yellow-r3--1x1.webp?v=1793894391",
+     "type": "Pet Steps & Ramps",
+     "link": "https://vivaessencepet.com/products/non-slip-dog-cat-stairs"
+    },
+    {
+     "title": "Upgraded Nail-Resistant Cooling Water Bed",
+     "handle": "upgraded-thickness-pet-cooling-water-bed",
+     "price": 34.95,
+     "compare_at": 97.95,
+     "created": "2024-08-13",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/UpgradedPetCoolingWaterBed1_17d17a46-5f83-447f-baf4-3e98c55a1e98.webp?v=1787804323",
+     "type": "Dog Beds > Cooling Beds",
+     "link": "https://vivaessencepet.com/products/upgraded-thickness-pet-cooling-water-bed"
+    },
+    {
+     "title": "Viva Pet Spa Handheld Massager",
+     "handle": "comfort-rotation-head-massager",
+     "price": 58.95,
+     "compare_at": 102.95,
+     "created": "2024-08-08",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Viva_Pet_Spa_Handheld_Calming_Massager_-_The_Caring_Solution_2_-_The_Calming_Touch_Ritual.webp?v=1786809819",
+     "type": "Pet Grooming",
+     "link": "https://vivaessencepet.com/products/comfort-rotation-head-massager"
+    },
+    {
+     "title": "Viva PetZen Ergonomic Pet Massager",
+     "handle": "comfort-head-massager",
+     "price": 67.95,
+     "compare_at": 126.95,
+     "created": "2024-08-08",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Viva_PetZen_Ergonomic_Pet_Massager_-_The_Caring_Solution_-_The_Gentle_Wellness_Ritual_a0c9cccc-b85e-4187-b9ba-fc6c77953353.webp?v=1760941675",
+     "type": "Pet Grooming",
+     "link": "https://vivaessencepet.com/products/comfort-head-massager"
+    },
+    {
+     "title": "AuraPet Gentle Scalp Massager",
+     "handle": "ipx7-pet-scalp-massager",
+     "price": 90.95,
+     "compare_at": 151.95,
+     "created": "2024-08-07",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Waterproof_3D_Pet_Scalp_Massager_with_360__Grip08.webp?v=1762463952",
+     "type": "Pet Grooming",
+     "link": "https://vivaessencepet.com/products/ipx7-pet-scalp-massager"
+    },
+    {
+     "title": "Fast-Track High-Vis Dog Life Jacket with Top Handle",
+     "handle": "dog-life-jacket-for-swimming",
+     "price": 35.95,
+     "compare_at": 78.95,
+     "created": "2024-08-06",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-life-jacket-for-swimming--flash-studio-green-r3--1x1.webp?v=1793894290",
+     "type": "Dog Apparel > Life Jackets",
+     "link": "https://vivaessencepet.com/products/dog-life-jacket-for-swimming"
     }
    ],
-   "price_min": 1.42,
-   "price_max": 179.95,
-   "price_avg": 71.36
-  },
-  {
-   "domain": "koalacloth.com.au",
-   "url": "https://koalacloth.com.au",
-   "source": "reklamadan topildi",
-   "first_tracked": "2026-12-23",
-   "products_count": 63,
-   "currency": "AUD",
-   "new_today": [],
-   "price_changes": [],
-   "recent_30d": [
-    {
-     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
-     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
-     "price": 69.95,
-     "compare_at": 139.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
-    },
-    {
-     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
-     "price": 89.95,
-     "compare_at": 299.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
-    },
-    {
-     "title": "KoalaCloth BATHROOM REFRESH Bundle",
-     "handle": "koalacloth-bathroom-refresh-bundle",
-     "price": 179.95,
-     "compare_at": 491.6,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-bathroom-refresh-bundle"
-    },
-    {
-     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
-     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
-     "price": 79.95,
-     "compare_at": 449.55,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-cooling-towel-cool-in-a-snap"
-    },
-    {
-     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
-     "handle": "koalacloth-new-year-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2492.5,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-new-year-exclusive-bundles"
-    }
-   ],
-   "products": [
-    {
-     "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
-     "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
-     "price": 69.95,
-     "compare_at": 139.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_8bcb2d7b-ff53-4402-a75b-d4cda79ed169.jpg?v=1797670603",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini"
-    },
-    {
-     "title": "KoalaCloth Essentials Bundle 2.0 – Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth",
-     "price": 89.95,
-     "compare_at": 299.9,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-perfect-starter-pack-to-try-koalacloth"
-    },
-    {
-     "title": "KoalaCloth BATHROOM REFRESH Bundle",
-     "handle": "koalacloth-bathroom-refresh-bundle",
-     "price": 179.95,
-     "compare_at": 491.6,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Cover_Image_v2_1a286318-8d9b-4626-bc88-e9d09f39ad9e.jpg?v=1797430616",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-bathroom-refresh-bundle"
-    },
-    {
-     "title": "KoalaCloth Cooling Towel – Cool in a Snap",
-     "handle": "koalacloth-cooling-towel-cool-in-a-snap",
-     "price": 79.95,
-     "compare_at": 449.55,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2v2w_tag.jpg?v=1796307025",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-cooling-towel-cool-in-a-snap"
-    },
-    {
-     "title": "KoalaCloth NEW YEAR Exclusive Bundles",
-     "handle": "koalacloth-new-year-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2492.5,
-     "created": "2026-12-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1._New_Year_Reset_Bundle_c711269c-0003-4166-8dfa-bca4d212510d.jpg?v=1796907458",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-new-year-exclusive-bundles"
-    },
-    {
-     "title": "KoalaBrush 2.0 – The Deep Clean Bundle",
-     "handle": "koalabrush-2-0-the-deep-clean-bundle",
-     "price": 49.95,
-     "compare_at": 239.8,
-     "created": "2026-10-30",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_1_1.jpg?v=1793284407",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalabrush-2-0-the-deep-clean-bundle"
-    },
-    {
-     "title": "3x KoalaCloth Gift Pouches",
-     "handle": "3pcs-premium-packaging-zip-lock-bags",
-     "price": 6.95,
-     "compare_at": null,
-     "created": "2026-10-25",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/koala_zip_bags_3_pcs.png?v=1793021088",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/3pcs-premium-packaging-zip-lock-bags"
-    },
-    {
-     "title": "KoalaCloth BLACK FRIDAY Exclusive Bundles",
-     "handle": "koalacloth-black-friday-exclusive-bundles",
-     "price": 159.95,
-     "compare_at": 2162.75,
-     "created": "2026-10-17",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Hero2_Home_Car_GiftBundle.jpg?v=1792209014",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-black-friday-exclusive-bundles"
-    },
-    {
-     "title": "KoalaCloth XXL Forest Green Bundle (60x40cm)",
-     "handle": "koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water",
-     "price": 99.95,
-     "compare_at": 449.7,
-     "created": "2026-10-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Forest_Green_Bundle.jpg?v=1793716017",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-xxl-forest-green-bundle-60x40cm-streak-free-cleaning-with-just-water"
-    },
-    {
-     "title": "KoalaCloth Essentials Bundle 2.0 – The Perfect Starter Pack to Try KoalaCloth",
-     "handle": "koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth",
-     "price": 99.95,
-     "compare_at": 239.9,
-     "created": "2026-09-23",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_fb874085-02fe-4b9e-8454-7c7e797829e7.jpg?v=1790928309",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-essentials-bundle-2-0-the-perfect-new-starter-pack-to-try-koalacloth"
-    },
-    {
-     "title": "1-Year Replace Warranty",
-     "handle": "1-year-replace-warranty",
-     "price": 14.9,
-     "compare_at": null,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth1YearLimitedWarranty.png?v=1788435776",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/1-year-replace-warranty"
-    },
-    {
-     "title": "FREE Gift - The KoalaCloth E-Book: Get It Right First Time",
-     "handle": "free-gift-the-koalacloth-handbook-get-it-right-first-time",
-     "price": 19.9,
-     "compare_at": null,
-     "created": "2026-08-26",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaClothJustWater.png?v=1787737234",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/free-gift-the-koalacloth-handbook-get-it-right-first-time"
-    },
-    {
-     "title": "KoalaBrush 2.0 – Deep Cleaning Made Easy",
-     "handle": "koalabrush-2-gen-deep-cleaning-made-easy",
-     "price": 69.95,
-     "compare_at": 297.2,
-     "created": "2026-08-14",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/CI_3_3_bf9016ed-77d4-40b1-a5fe-fd9c8ca2e006.jpg?v=1788775953",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalabrush-2-gen-deep-cleaning-made-easy"
-    },
-    {
-     "title": "KoalaCloth - LITE COLOURED EDITION Bundle (40x30cm)",
-     "handle": "koalacloth-lite-coloured-edition-bundle-40x30cm",
-     "price": 92.95,
-     "compare_at": 265.9,
-     "created": "2026-07-29",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/6_v2.jpg?v=1785407026",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-lite-coloured-edition-bundle-40x30cm"
-    },
-    {
-     "title": "KoalaGlove - All-Purpose Cleaning Glove (2pcs)",
-     "handle": "koalaglove-all-purpose-cleaning-glove-2pcs",
-     "price": 79.95,
-     "compare_at": null,
-     "created": "2026-07-17",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove-2pcs"
-    },
-    {
-     "title": "Koala Bottle Brush – Soft Bristle Cleaning Brush for Bottles, Glasses & Carafes",
-     "handle": "koala-bottle-brush-soft-bristle-cleaning-brush",
-     "price": 49.95,
-     "compare_at": 0.0,
-     "created": "2026-07-07",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v1_f98ea7ac-364c-4141-b39b-555af4741d7d.jpg?v=1783432851",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koala-bottle-brush-soft-bristle-cleaning-brush"
-    },
-    {
-     "title": "KoalaScrub Single – Hygienic Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
-     "handle": "koalascrub-single-scratch-free-cleaning-20x20cm",
-     "price": 44.95,
-     "compare_at": 0.0,
-     "created": "2026-05-30",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaScrub_1pc.jpg?v=1780225495",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalascrub-single-scratch-free-cleaning-20x20cm"
-    },
-    {
-     "title": "KoalaCloth MINI (20x20cm) – For Small Jobs & Tight Spots",
-     "handle": "koalacloth-mini-the-streak-free-original-20x20cm",
-     "price": 41.95,
-     "compare_at": null,
-     "created": "2026-05-22",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_8597737f-fb63-49c8-a69e-4152d164bc04.jpg?v=1779953823",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-mini-the-streak-free-original-20x20cm"
-    },
-    {
-     "title": "KoalaCloth LITE (40x30cm) - Smaller Size, Handy & Just As Effective",
-     "handle": "koalacloth-lite-the-streak-free-original-40x30cm",
-     "price": 44.95,
-     "compare_at": null,
-     "created": "2026-05-21",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/LITE_MINI_Cover_Images_1_646c1d60-e126-4404-9913-8dc9f81ae00d.jpg?v=1779953824",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-lite-the-streak-free-original-40x30cm"
-    },
-    {
-     "title": "KoalaCloth Ultimate Car Kit – Wash, Dry & Detail for a Showroom Finish",
-     "handle": "koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish",
-     "price": 104.95,
-     "compare_at": 209.9,
-     "created": "2026-05-16",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/2_c31bf093-476a-4638-8b2b-7d83b3c51487.jpg?v=1783086446",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-ultimate-car-kit-wash-dry-detail-for-a-showroom-finish"
-    },
-    {
-     "title": "KoalaCloth XXL — Canada's Window & Glass Door Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm",
-     "price": 78.5,
-     "compare_at": 599.4,
-     "created": "2026-05-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-xxl-canada-window-glass-door-cleaning-cloth-60-40-cm"
-    },
-    {
-     "title": "Koala Mammoth Towel – 1300 GSM Car Cleaning & Drying Cloth (90×60 cm)",
-     "handle": "koalacloth-mammoth-car-drying-cloth-90-60-cm",
-     "price": 79.95,
-     "compare_at": 299.9,
-     "created": "2026-05-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/8_48f03453-769b-4b35-b523-5789dce74302.jpg?v=1777718244",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-mammoth-car-drying-cloth-90-60-cm"
-    },
-    {
-     "title": "KoalaCloth - XXL COLOURED EDITION Bundle (60x40cm)",
-     "handle": "koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm",
-     "price": 99.95,
-     "compare_at": 299.7,
-     "created": "2026-04-29",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/1_06c45827-ab0e-4db5-820d-bc4c0b42521f.jpg?v=1782112843",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-the-aussie-favourite-xxl-limited-edition-60x40cm"
-    },
-    {
-     "title": "KoalaGlove - All-Purpose Cleaning Glove",
-     "handle": "koalaglove-all-purpose-cleaning-glove",
-     "price": 29.95,
-     "compare_at": 79.9,
-     "created": "2026-04-06",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove"
-    },
-    {
-     "title": "Shipping Protection by Route",
-     "handle": "routeins",
-     "price": 1.42,
-     "compare_at": null,
-     "created": "2026-04-04",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/route-package-protection-logo-v3.png?v=1775296389",
-     "type": "Insurance",
-     "link": "https://koalacloth.com.au/products/routeins"
-    },
-    {
-     "title": "Shipping Protection (Insured against theft, loss & damage)",
-     "handle": "koala-shipping-protection",
-     "price": 3.99,
-     "compare_at": null,
-     "created": "2026-04-03",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/4_a6b6c52d-4b6e-4fa9-8d9b-24a424202243.png?v=1745630155",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koala-shipping-protection"
-    },
-    {
-     "title": "KoalaCloth XXL — Window & Glass Door Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm",
-     "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-xxl-australias-1-window-glass-door-cloth-60-40-cm"
-    },
-    {
-     "title": "KoalaCloth — the Aussie Favourite XXL (60x40cm)",
-     "handle": "koalacloth-the-1-aussie-favourite-xxl-60x40cm",
-     "price": 79.95,
-     "compare_at": 379.9,
-     "created": "2026-02-11",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-the-1-aussie-favourite-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth - Canada's Favourite XXL Cleaning Cloth (60x40cm)",
-     "handle": "koalacloth-the-1-canadian-favourite-xxl-60x40cm",
-     "price": 78.5,
-     "compare_at": 599.4,
-     "created": "2026-02-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-the-1-canadian-favourite-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth Bath Towel - Ultra Plush 100% Cotton (600 GSM)",
-     "handle": "koalacloth_ultra_plush-100-cotton-towel-600-gsm",
-     "price": 139.95,
-     "compare_at": 559.9,
-     "created": "2026-01-20",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/10_df509fd3-8435-48ca-a50b-5dedeaf4fe30.jpg?v=1794051965",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth_ultra_plush-100-cotton-towel-600-gsm"
-    },
-    {
-     "title": "KoalaCloth XXL (60x40cm) – Streak-Free Cleaning With Just Water",
-     "handle": "1x-koalacloth-xxl-60x40cm",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2026-01-15",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/KoalaCloth_Single_XXL.png?v=1778759322",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/1x-koalacloth-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth XXL (60x40cm) – 3 Months Supply Care Plan",
-     "handle": "koalacloth-xxl-60x40cm-3-months-supply",
-     "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2026-01-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/44.png?v=1764596472",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-xxl-60x40cm-3-months-supply"
-    },
-    {
-     "title": "KoalaCloth Gift Card",
-     "handle": "koalacloth-gift-card",
-     "price": 100.0,
-     "compare_at": null,
-     "created": "2026-01-09",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/v2_Gift_Card_815637ba-f87d-4f51-bf19-1508428e6522.png?v=1767937184",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-gift-card"
-    },
-    {
-     "title": "KoalaGlove – All-Purpose Cleaning Glove",
-     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy",
-     "price": 39.95,
-     "compare_at": 79.9,
-     "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine-copy"
-    },
-    {
-     "title": "Power Brush 3x Replacement Heads",
-     "handle": "power-brush-3x-replacement-heads",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2025-12-08",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.66A.jpg?v=1765196448",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/power-brush-3x-replacement-heads"
-    },
-    {
-     "title": "FREE GIFT - KoalaCloth XXL (60x40cm)",
-     "handle": "free-gift-1x-koalacloth-xxl-60x40cm",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2025-12-02",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/free_gift_xxl.png?v=1764678634",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/free-gift-1x-koalacloth-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaCloth XXL – Car & Bathroom Cleaning Cloth (60×40 cm)",
-     "handle": "koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm",
-     "price": 79.95,
-     "compare_at": 599.4,
-     "created": "2025-11-10",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/46_011cb9ad-d3ba-4c33-9812-a99d2b6b2cd8.png?v=1769679994",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-canada-s-1-cleaning-favourite-xxl-60x40cm"
-    },
-    {
-     "title": "KoalaScrub – Hygienic Steel Mesh for Tough, Scratch-Free Cleaning (20x20cm)",
-     "handle": "koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning",
-     "price": 69.95,
-     "compare_at": 449.5,
-     "created": "2025-10-27",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.51_A_v1.jpg?v=1761618380",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalascrub-hygienic-steel-mesh-for-tough-scratch-free-cleaning"
-    },
-    {
-     "title": "KoalaCloth – Pro Cleaning Set Bundle",
-     "handle": "koalacloth-pro-cleaning-set",
-     "price": 139.95,
-     "compare_at": 299.9,
-     "created": "2025-10-20",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/Updated_Pro_Cleaning_Set.jpg?v=1780496399",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalacloth-pro-cleaning-set"
-    },
-    {
-     "title": "KoalaGlove – All-Purpose Cleaning Glove for Effortless Shine",
-     "handle": "koalaglove-all-purpose-cleaning-glove-for-effortless-shine",
-     "price": 79.95,
-     "compare_at": 479.7,
-     "created": "2025-10-10",
-     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/7.53_A_V2.jpg?v=1762331346",
-     "type": null,
-     "link": "https://koalacloth.com.au/products/koalaglove-all-purpose-cleaning-glove-for-effortless-shine"
-    }
-   ],
-   "price_min": 1.42,
-   "price_max": 179.95,
-   "price_avg": 71.36
+   "price_min": 3.95,
+   "price_max": 487.95,
+   "price_avg": 59.22
   },
   {
    "domain": "uprootclean.com",
@@ -5146,10 +5655,10 @@
    "ads_library: HTTP Error 403: Forbidden"
   ],
   "skipped": [
-   "Apify oylik sarf $5.02 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
+   "Apify oylik sarf $5.04 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
   ],
   "google_trends_count": 50,
-  "competitors_count": 12,
+  "competitors_count": 13,
   "videos": {
    "mirrored": 0,
    "skipped": null

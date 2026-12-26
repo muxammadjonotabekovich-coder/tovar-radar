@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1243,7 +1243,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -2035,7 +2035,7 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -3925,7 +3925,7 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -8468,7 +8468,7 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -8486,7 +8486,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -8532,7 +8532,7 @@
      "price": 54.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-2-in-1-travel-blanket-pillow_2ec4f4e8-6260-4210-b14b-45ed1889a224.jpg?v=1798113261",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-2-in-1-travel-blanket-pillow_9d078089-d76a-4c16-88c3-d129777a28f5.jpg?v=1798113261",
      "type": "Travel Blankets"
     },
     "15656901738685": {
@@ -8541,7 +8541,7 @@
      "price": 49.99,
      "compare_at": 59.99,
      "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-owl-kids-bluetooth-sleep-headband_a0649e2d-f9b3-4190-be2d-edd83efac9ee.jpg?v=1798116720",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/penguin-kids-bluetooth-sleep-headband_42953202-c2cb-41ae-ae40-fbb7b55a8334.jpg?v=1798116720",
      "type": "Kids Headphones"
     },
     "15673335611581": {
@@ -8550,7 +8550,7 @@
      "price": 24.99,
      "compare_at": null,
      "created": "2026-12-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tray-table-cup-holder-pink.jpg?v=1796790254",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-tray-table-cup-phone-holder.jpg?v=1798215047",
      "type": "Cup Holders"
     },
     "15640202543293": {
@@ -8568,7 +8568,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-11-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/skytune-bluetooth-adapter-for-planes-adapter-only.jpg?v=1795418841",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/bluetooth-adapter-for-planes.jpg?v=1798250635",
      "type": "Travel Electronics"
     },
     "15403530387645": {
@@ -8613,7 +8613,7 @@
      "price": 29.99,
      "compare_at": null,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sunbuddy-kids-beach-sun-hat-dinosaur-beige.jpg?v=1795047952",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/dinosaur-beige-kids-sun-hat-with-neck-flap.jpg?v=1798279309",
      "type": "Kids Travel"
     },
     "15560199831741": {
@@ -8622,7 +8622,7 @@
      "price": 45.99,
      "compare_at": 67.99,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/splashseat-baby-swim-float-with-canopy.jpg?v=1795047955",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/with-canopy-baby-swim-float.jpg?v=1798279310",
      "type": "Kids Travel"
     },
     "15560198193341": {
@@ -8676,7 +8676,7 @@
      "price": 39.99,
      "compare_at": 59.99,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sleekgo-cordless-mini-hair-straightener-brush-pink.jpg?v=1794978494",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/pink-cordless-hair-straightener-brush.jpg?v=1798254218",
      "type": "Hair Tools"
     },
     "15560174436541": {
@@ -8748,7 +8748,7 @@
      "price": 49.99,
      "compare_at": null,
      "created": "2026-10-05",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/wg_main.jpg?v=1794443910",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/charcoal-grey-portable-travel-wash-bag.jpg?v=1798284839",
      "type": "Travel Wash Bags"
     },
     "15560199143613": {
@@ -8757,7 +8757,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-11-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/stayclose-child-safety-wrist-link-blue.jpg?v=1795047918",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-child-safety-wrist-link.jpg?v=1798279310",
      "type": "Kids Travel"
     },
     "15591645774013": {
@@ -8775,7 +8775,7 @@
      "price": 34.99,
      "compare_at": 69.98,
      "created": "2026-11-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sa_main.jpg?v=1795418755",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-personal-safety-alarm-keyring.jpg?v=1798284838",
      "type": "Personal Safety Alarms"
     },
     "15403531010237": {
@@ -8784,7 +8784,7 @@
      "price": 79.99,
      "compare_at": 142.74,
      "created": "2026-10-05",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/ff_main_open.jpg?v=1794442672",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/coffee-family-passport-wallet.jpg?v=1798284838",
      "type": "Travel Wallets"
     },
     "15403531370685": {
@@ -8793,7 +8793,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-10-05",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/ag_blue.jpg?v=1795419149",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/ag_black.jpg?v=1795419282",
      "type": "Water Shoes"
     },
     "15405293830333": {
@@ -8811,7 +8811,7 @@
      "price": 79.99,
      "compare_at": 94.99,
      "created": "2025-07-02",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/litetrek-tote-bag-grey-featured-fixed.png?v=1789460927",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/green-travel-tote-bag-shoe-compartment.jpg?v=1798209419",
      "type": "Tote Bags"
     },
     "15443249397949": {
@@ -8820,7 +8820,7 @@
      "price": 62.99,
      "compare_at": 69.99,
      "created": "2026-10-22",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-underwear-organiser-bag-grey-bra-socks-storage.webp?v=1793950086",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-travel-bra-and-underwear-organiser.jpg?v=1798279279",
      "type": "Packing Organisers"
     },
     "15443319161021": {
@@ -8829,7 +8829,7 @@
      "price": 44.99,
      "compare_at": 49.99,
      "created": "2026-10-22",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/weekly-travel-pill-organiser-bag-light-blue-14-pouches.jpg?v=1795419242",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-weekly-pill-organiser-case-14-pouches.jpg?v=1798279279",
      "type": "Pill Organisers"
     },
     "15464491057341": {
@@ -8982,7 +8982,7 @@
      "price": 24.99,
      "compare_at": null,
      "created": "2026-10-05",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/retractable-keychain-carabiner-colours.webp?v=1792843473",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-and-white-2-pack-retractable-carabiner-key-reel.jpg?v=1798284839",
      "type": "Keychains"
     },
     "8169082388669": {
@@ -8991,7 +8991,7 @@
      "price": 39.99,
      "compare_at": 0.0,
      "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tsa-travel-bottles-silicone-main.webp?v=1791776036",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/purple-silicone-travel-bottles.jpg?v=1798250678",
      "type": "Travel Bottles"
     },
     "8168754315453": {
@@ -9000,7 +9000,7 @@
      "price": 29.99,
      "compare_at": 0.0,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/quick-dry-microfibre-travel-towel-main.webp?v=1791774300",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-quick-dry-microfibre-travel-towel.jpg?v=1798254219",
      "type": "Towels"
     },
     "8168754282685": {
@@ -9045,7 +9045,7 @@
      "price": 39.99,
      "compare_at": 59.99,
      "created": "2026-06-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/stealthclip-belt-wallet-card-slots-open.png?v=1791294371",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-hidden-belt-wallet.jpg?v=1798209418",
      "type": "Travel Wallets"
     },
     "8434974097597": {
@@ -9063,7 +9063,7 @@
      "price": 59.99,
      "compare_at": 0.0,
      "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-cable-organiser-tech-pouch-main.webp?v=1791763787",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-travel-cable-organiser-bag.jpg?v=1798250678",
      "type": "Tech Organisers"
     },
     "8168753856701": {
@@ -9072,7 +9072,7 @@
      "price": 194.99,
      "compare_at": 0.0,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/mommyluxe-leather-diaper-bag-backpack-main.webp?v=1791773950",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-vegan-leather-nappy-bag-backpack.jpg?v=1798279281",
      "type": "Baby Travel"
     },
     "8168753889469": {
@@ -9117,7 +9117,7 @@
      "price": 29.99,
      "compare_at": 8.44,
      "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/shavemate-travel-grooming-case-main.png?v=1791774275",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/razor-travel-case-grey-hard-shell.jpg?v=1798250638",
      "type": "Grooming Kits"
     },
     "8169082552509": {
@@ -9126,7 +9126,7 @@
      "price": 54.99,
      "compare_at": 69.99,
      "created": "2025-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-makeup-bag-led-mirror-main.webp?v=1788652779",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/beige-travel-makeup-bag-with-led-mirror.jpg?v=1798254217",
      "type": "Toiletry Bags"
     },
     "8168753168573": {
@@ -9162,7 +9162,7 @@
      "price": 34.99,
      "compare_at": 39.99,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/groomkit-nail-care-set-size-comparison.webp?v=1788618566",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-manicure-set-6-piece-green-case.jpg?v=1798250638",
      "type": "Grooming Kits"
     },
     "8168710799549": {
@@ -9171,7 +9171,7 @@
      "price": 34.99,
      "compare_at": 44.99,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/magmount-phone-holder-open-storage.webp?v=1788618566",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-magnetic-travel-phone-holder.jpg?v=1798215046",
      "type": "Phone Accessories"
     },
     "8168710668477": {
@@ -9189,7 +9189,7 @@
      "price": 44.99,
      "compare_at": 49.99,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/passafebelt-rfid-money-belt-black.webp?v=1788618533",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-slim-rfid-money-belt.jpg?v=1798209414",
      "type": "Travel Wallets"
     },
     "8167390511293": {
@@ -9261,7 +9261,7 @@
      "price": 49.99,
      "compare_at": 41.58,
      "created": "2025-10-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/jetset-luxe-wristlet-wallet-brown.webp?v=1788618420",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-rfid-passport-wristlet-wallet.jpg?v=1798209414",
      "type": "Travel Wallets"
     },
     "8103274053821": {
@@ -9270,7 +9270,7 @@
      "price": 39.99,
      "compare_at": 49.59,
      "created": "2025-10-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/purefold-rfid-clutch-brown-features.webp?v=1788618403",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-womens-rfid-wallet-clutch.jpg?v=1798209414",
      "type": "Travel Wallets"
     },
     "8102077759677": {
@@ -9279,7 +9279,7 @@
      "price": 39.9,
      "compare_at": 49.9,
      "created": "2025-10-07",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/water-bottle-blue.png?v=1791773287",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-insulated-water-bottle-straw-lid-750ml.jpg?v=1798209423",
      "type": "Water Bottles"
     },
     "8101696176317": {
@@ -9297,7 +9297,7 @@
      "price": 54.9,
      "compare_at": 79.9,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/carrycool-mini-fan-power-bank-pink.webp?v=1792843542",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-portable-mini-fan-with-power-bank.jpg?v=1798250635",
      "type": "Travel Accessories"
     },
     "8101501239485": {
@@ -9306,7 +9306,7 @@
      "price": 34.99,
      "compare_at": 79.9,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/packcheck-luggage-scale-main.webp?v=1788618365",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/silver-digital-luggage-scale.jpg?v=1798209422",
      "type": "Luggage Scales"
     },
     "8101500158141": {
@@ -9315,7 +9315,7 @@
      "price": 24.99,
      "compare_at": 54.99,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/glamfold-mirror-comb-set.webp?v=1788618243",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/purple-foldable-hair-brush-with-mirror.jpg?v=1798209423",
      "type": "Hair Care"
     },
     "8101496881341": {
@@ -9324,7 +9324,7 @@
      "price": 134.99,
      "compare_at": 0.0,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/mini-4k-wearable-body-camera-black-kit.jpg?v=1795767024",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-mini-4k-body-camera.jpg?v=1798250636",
      "type": "Camera Accessories"
     },
     "8101477155005": {
@@ -9333,7 +9333,7 @@
      "price": 71.91,
      "compare_at": 79.9,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/inflatable-seat-cushion-main.jpg?v=1788586639",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-inflatable-travel-seat-cushion.jpg?v=1798209418",
      "type": "Seat Cushions"
     },
     "8101477089469": {
@@ -9342,7 +9342,7 @@
      "price": 24.99,
      "compare_at": 0.0,
      "created": "2025-10-06",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/packfresh-roll-top-soap-pouch-mesh-bag-grey.webp?v=1796374046",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/silver-travel-soap-pouch-with-mesh-bag.jpg?v=1798250639",
      "type": "Personal Care"
     },
     "8093160243389": {
@@ -9378,7 +9378,7 @@
      "price": 29.99,
      "compare_at": 59.99,
      "created": "2025-09-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/foldable-travel-clothes-hangers-cruise-use.webp?v=1788618117",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/10-pack-foldable-travel-clothes-hangers.jpg?v=1798209420",
      "type": "Packing Organisers"
     },
     "8091585937597": {
@@ -9387,7 +9387,7 @@
      "price": 29.99,
      "compare_at": 39.99,
      "created": "2025-09-24",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/toothbrush-travel-case-main.webp?v=1791772070",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/electric-toothbrush-travel-case-white-open-and-closed.jpg?v=1798250636",
      "type": "Oral Care"
     },
     "8091585872061": {
@@ -9396,7 +9396,7 @@
      "price": 59.9,
      "compare_at": 163.24,
      "created": "2025-09-24",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/vibecore-p9-wireless-headphones-silver-main.webp?v=1788618016",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/silver-wireless-over-ear-headphones.jpg?v=1798250679",
      "type": "Headphones"
     },
     "8084923613373": {
@@ -9414,7 +9414,7 @@
      "price": 29.99,
      "compare_at": 39.99,
      "created": "2025-09-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-dental-storage-case-pink-front.webp?v=1788618016",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/green-toothbrush-and-toothpaste-travel-case.jpg?v=1798250637",
      "type": "Oral Care"
     },
     "8084923089085": {
@@ -9423,7 +9423,7 @@
      "price": 39.99,
      "compare_at": 59.99,
      "created": "2025-09-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/jewelry-travel-organizer-pink.webp?v=1788617997",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/pink-travel-jewellery-organiser-case.jpg?v=1798279278",
      "type": "Jewellery Cases"
     },
     "8083786236093": {
@@ -9432,7 +9432,7 @@
      "price": 34.99,
      "compare_at": null,
      "created": "2025-09-16",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/airplane-phone-holder-main.jpg?v=1788585721",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-airplane-tray-table-phone-holder.jpg?v=1798215046",
      "type": "Phone Accessories"
     },
     "8083785908413": {
@@ -9450,7 +9450,7 @@
      "price": 34.99,
      "compare_at": null,
      "created": "2025-09-16",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-bottles-storage-bag-containers.webp?v=1788617977",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-bottle-set-11-pieces-clear-zip-bag.jpg?v=1798250678",
      "type": "Travel Bottles"
     },
     "8083785482429": {
@@ -9468,7 +9468,7 @@
      "price": 29.99,
      "compare_at": 39.99,
      "created": "2025-09-12",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-pill-organiser-box-compartments-open-closed.png?v=1792844416",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-travel-pill-organiser-box.jpg?v=1798279278",
      "type": "Pill Organisers"
     },
     "8079627583677": {
@@ -9549,7 +9549,7 @@
      "price": 39.99,
      "compare_at": 17.12,
      "created": "2025-08-21",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/wireway-cable-pouch-white-background.webp?v=1788617826",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/pink-small-cable-organiser-pouch.jpg?v=1798250634",
      "type": "Tech Organisers"
     },
     "8063224086717": {
@@ -9702,7 +9702,7 @@
      "price": 29.99,
      "compare_at": 39.99,
      "created": "2025-06-10",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/codesafe-luggage-strap-studio-grey.png?v=1789459787",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-luggage-strap-combination-lock.jpg?v=1798209421",
      "type": "Luggage Straps"
     },
     "8021342159037": {
@@ -9711,7 +9711,7 @@
      "price": 54.99,
      "compare_at": 100.0,
      "created": "2025-06-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/plugmate-universal-travel-adapter-studio-grey.png?v=1789459787",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/blue-universal-travel-adapter.jpg?v=1798215047",
      "type": "Travel Adapters"
     },
     "7933569990845": {
@@ -9720,7 +9720,7 @@
      "price": 94.9,
      "compare_at": 250.0,
      "created": "2024-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/globecharge-power-bank-au-uk-europe-adapter.webp?v=1791769554",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-universal-power-bank-travel-plug.jpg?v=1798215047",
      "type": "Power Banks"
     },
     "7933569892541": {
@@ -9738,7 +9738,7 @@
      "price": 49.99,
      "compare_at": 59.99,
      "created": "2024-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/napmate-travel-pillow-dark-grey.png?v=1791769733",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/dark-grey-memory-foam-travel-neck-pillow.jpg?v=1798209416",
      "type": "Travel Pillows"
     },
     "8168754184381": {
@@ -9774,7 +9774,7 @@
      "price": 79.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/memory-foam-travel-pillow-grey-studio.jpg?v=1796357790",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-memory-foam-travel-pillow.jpg?v=1798209417",
      "type": "Travel Pillows"
     },
     "8367734882493": {
@@ -9792,7 +9792,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/mini-pocket-umbrella-uv-rain-white.webp?v=1788654307",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/sky-blue-mini-pocket-umbrella-with-case.jpg?v=1798284837",
      "type": "Umbrellas"
     },
     "8367734685885": {
@@ -9801,7 +9801,7 @@
      "price": 24.99,
      "compare_at": 54.99,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/wheeled-luggage-cover-main.webp?v=1791862247",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/clear-suitcase-cover-pvc.jpg?v=1798209423",
      "type": "Luggage Covers"
     },
     "8367734620349": {
@@ -9810,7 +9810,7 @@
      "price": 79.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/184-piece-first-aid-kit-red-travel-bag.jpg?v=1791294417",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/red-travel-first-aid-kit-184-pieces.jpg?v=1798254218",
      "type": "First Aid"
     },
     "8367734587581": {
@@ -9819,7 +9819,7 @@
      "price": 29.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-toothbrush-head-cover-main.webp?v=1791856957",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/toothbrush-head-cover-pink-and-blue-2-pack.jpg?v=1798250637",
      "type": "Oral Care"
     },
     "8367734554813": {
@@ -9828,7 +9828,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/foldable-travel-toothbrush-pack.webp?v=1791860431",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/folding-travel-toothbrush-4-pack.jpg?v=1798250637",
      "type": "Oral Care"
     },
     "8367734522045": {
@@ -9837,7 +9837,7 @@
      "price": 39.99,
      "compare_at": 5.11,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-perfume-atomizer-refillable-main.webp?v=1791856886",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/refillable-perfume-atomiser-gold-silver-black.jpg?v=1798250677",
      "type": "Travel Bottles"
     },
     "8367734456509": {
@@ -9846,7 +9846,7 @@
      "price": 49.99,
      "compare_at": 89.99,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/cordless-travel-hair-straightener-black.jpg?v=1791856736",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/pink-mini-cordless-hair-straightener.jpg?v=1798254218",
      "type": "Hair Care"
     },
     "8367734390973": {
@@ -9891,7 +9891,7 @@
      "price": 19.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/anti-drop-phone-lanyard-main.webp?v=1788585960",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/carabiner-strap-retractable-phone-lanyard.jpg?v=1798215046",
      "type": "Phone Accessories"
     },
     "8367734194365": {
@@ -9900,7 +9900,7 @@
      "price": 39.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/rfid-money-belt-anti-theft-main.webp?v=1791852672",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-large-rfid-money-pouch-with-clip.jpg?v=1798209416",
      "type": "Travel Wallets"
     },
     "8367734161597": {
@@ -9909,7 +9909,7 @@
      "price": 69.99,
      "compare_at": null,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/suitcase-hanging-organiser-shelves-black.webp?v=1788654110",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-hanging-suitcase-organiser-shelves.jpg?v=1798209420",
      "type": "Packing Organisers"
     },
     "8367734128829": {
@@ -9918,7 +9918,7 @@
      "price": 59.99,
      "compare_at": 0.0,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/baby-head-cushion-hat-main.webp?v=1791780075",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-baby-head-cushion-hat.jpg?v=1798279309",
      "type": "Baby Travel"
     },
     "8367734096061": {
@@ -9927,7 +9927,7 @@
      "price": 69.99,
      "compare_at": 89.99,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/foldable-baby-high-chair-travel-sunshade-grey.jpg?v=1792843473",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/beige-foldable-baby-feeding-chair.jpg?v=1798279281",
      "type": "Baby Travel"
     },
     "8367716401341": {
@@ -9936,7 +9936,7 @@
      "price": 49.99,
      "compare_at": 84.0,
      "created": "2026-06-26",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/secure-lockable-money-bag-main.webp?v=1791779856",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-lockable-travel-money-bag.jpg?v=1798209418",
      "type": "Travel Wallets"
     },
     "8365918060733": {
@@ -9963,7 +9963,7 @@
      "price": 39.99,
      "compare_at": 49.99,
      "created": "2026-06-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/rfid-neck-wallet-rose-red.webp?v=1791851100",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-rfid-neck-wallet-5-zip-pockets.jpg?v=1798209415",
      "type": "Travel Wallets"
     },
     "8365614956733": {
@@ -9972,7 +9972,7 @@
      "price": 34.99,
      "compare_at": 59.99,
      "created": "2026-06-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/rfid-neck-pouch-black.jpg?v=1795419452",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-slim-rfid-neck-pouch.jpg?v=1798209415",
      "type": "Travel Wallets"
     },
     "8316661104829": {
@@ -10017,7 +10017,7 @@
      "price": 54.99,
      "compare_at": 145.31,
      "created": "2026-05-19",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/airpods-max-travel-case-main.webp?v=1788654020",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-hard-headphone-travel-case.jpg?v=1798250634",
      "type": "Headphone Cases"
     },
     "8296395604157": {
@@ -10026,7 +10026,7 @@
      "price": 29.9,
      "compare_at": 4.32,
      "created": "2026-05-07",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/luggage-connector-strap-main.jpg?v=1791780504",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-luggage-connector-strap-2-pack.jpg?v=1798209422",
      "type": "Luggage Straps"
     },
     "8296302575805": {
@@ -10035,7 +10035,7 @@
      "price": 49.99,
      "compare_at": 89.99,
      "created": "2026-05-07",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tiltrest-air-lightweight-travel-pillow-detail.jpg?v=1788653039",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/tiltrest-low-profile-memory-foam-neck-pillow.jpg?v=1798209417",
      "type": "Travel Pillows"
     },
     "8253362372797": {
@@ -10044,7 +10044,7 @@
      "price": 44.99,
      "compare_at": 54.89,
      "created": "2026-04-01",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travel-watch-roll-organizer-main.jpg?v=1788653039",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-1-slot-travel-watch-case.jpg?v=1798284838",
      "type": "Watch Cases"
     },
     "8250637025469": {
@@ -10089,7 +10089,7 @@
      "price": 79.99,
      "compare_at": 38.09,
      "created": "2026-03-25",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/foldable-clip-on-tote-bag-brown.webp?v=1791781012",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-foldable-tote-bag-keychain-clip.jpg?v=1798209420",
      "type": "Tote Bags"
     },
     "8248224841917": {
@@ -10125,7 +10125,7 @@
      "price": 29.0,
      "compare_at": null,
      "created": "2026-03-13",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/baby-pacifier-holder-main.jpg?v=1788586041",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/assorted-silicone-dummy-straps-set-of-3.jpg?v=1798279310",
      "type": "Baby Travel"
     },
     "8234613145789": {
@@ -10134,7 +10134,7 @@
      "price": 134.99,
      "compare_at": 189.99,
      "created": "2026-03-13",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/baby-bottle-warmer-main.jpg?v=1788586020",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-portable-baby-bottle-warmer.jpg?v=1798279281",
      "type": "Baby Travel"
     },
     "8233171091645": {
@@ -10161,7 +10161,7 @@
      "price": 94.99,
      "compare_at": 97.82,
      "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/ultrasonic-contact-lens-cleaner-main.webp?v=1788652908",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-portable-ultrasonic-contact-lens-cleaner.jpg?v=1798254218",
      "type": "Personal Care"
     },
     "8233162801341": {
@@ -10170,7 +10170,7 @@
      "price": 62.99,
      "compare_at": 69.99,
      "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/inflatable-travel-neck-pillow-gray.webp?v=1788586616",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-inflatable-lean-forward-travel-pillow.jpg?v=1798209418",
      "type": "Travel Pillows"
     },
     "8233162735805": {
@@ -10179,7 +10179,7 @@
      "price": 39.99,
      "compare_at": 49.99,
      "created": "2026-03-11",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/travelcharge-mobile-charging-kit-main.webp?v=1788652908",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/white-travel-charging-cable-kit.jpg?v=1798250634",
      "type": "Cables & Chargers"
     },
     "8231413842109": {
@@ -10188,7 +10188,7 @@
      "price": 53.91,
      "compare_at": 59.9,
      "created": "2026-03-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/kids-airplane-tray-table-cover-main.png?v=1788585757",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/mermaid-print-kids-airplane-tray-table-cover.jpg?v=1798279280",
      "type": "Kids Travel"
     },
     "8231408763069": {
@@ -10206,7 +10206,7 @@
      "price": 186.21,
      "compare_at": 239.9,
      "created": "2026-03-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/baby-travel-bed-main.jpg?v=1788586075",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-leaf-small-print-portable-baby-lounger.jpg?v=1798279309",
      "type": "Baby Travel"
     },
     "8231406567613": {
@@ -10224,7 +10224,7 @@
      "price": 79.99,
      "compare_at": 189.99,
      "created": "2026-02-24",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/toddler-airplane-travel-bed-main.png?v=1791774910",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/dream-blue-inflatable-kids-travel-bed.jpg?v=1798279280",
      "type": "Kids Travel"
     },
     "8169082749117": {
@@ -10241,10 +10241,37 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
+    "9516308103390": {
+     "title": "Realistic Werewolf Claw Gloves",
+     "handle": "realistic-werewolf-claw-gloves",
+     "price": 47.68,
+     "compare_at": 47.68,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/realistic-werewolf-claw-gloves-halloween-costume.webp?v=1798246461",
+     "type": "Costume Gloves"
+    },
+    "9516307284190": {
+     "title": "Women's Cozy Bunny Bathrobe",
+     "handle": "womens-cozy-bunny-bathrobe",
+     "price": 49.16,
+     "compare_at": 49.16,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/womens-cozy-bunny-bathrobe-pink-bedroom.webp?v=1798246409",
+     "type": "Women's Bathrobes"
+    },
+    "9516065456350": {
+     "title": "Titanium - Bolt Action Pen by Bastion®",
+     "handle": "titanium-bolt-action-pen-by-bastion",
+     "price": 64.99,
+     "compare_at": null,
+     "created": "2026-12-25",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/bastion-titanium-bolt-action-pen-premium-writing.webp?v=1798229757",
+     "type": "Ballpoint Pen"
+    },
     "9507593945310": {
      "title": "Dual Touchless Soap Dispenser",
      "handle": "dual-touchless-soap-dispenser",
@@ -14717,42 +14744,24 @@
      "created": "2026-09-05",
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-big-head-alien-costume-halloween-shopify-hero.webp?v=1788612198",
      "type": "Big-Head Inflatable Alien Costume"
-    },
-    "9327300804830": {
-     "title": "Halloween Welcome Garden Flag",
-     "handle": "halloween-welcome-garden-flag",
-     "price": 13.42,
-     "compare_at": 13.42,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-halloween-welcome-garden-flag-shopify-hero.webp?v=1788462430",
-     "type": "Halloween Garden Flag"
-    },
-    "9327278424286": {
-     "title": "Funny Duck Wig Cap",
-     "handle": "funny-duck-wig-cap",
-     "price": 14.27,
-     "compare_at": 14.27,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-funny-duck-wig-cap-mobile-shopify-hero.webp?v=1788460392",
-     "type": "Novelty Baseball Cap"
-    },
-    "9327196340446": {
-     "title": "Draining Bamboo Soap Dish",
-     "handle": "draining-bamboo-soap-dish",
-     "price": 19.16,
-     "compare_at": 19.16,
-     "created": "2026-09-03",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-draining-bamboo-soap-dish-shopify-hero.webp?v=1788453615",
-     "type": "Bamboo Soap Dish"
     }
    }
   },
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "AUD",
    "products": {
+    "15619589144854": {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null
+    },
     "15605586493718": {
      "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
      "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
@@ -15350,7 +15359,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -15458,9 +15467,18 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "AUD",
    "products": {
+    "15619589144854": {
+     "title": "KoalaGrill Rolling Basket – Effortless Grilling, Perfect Results",
+     "handle": "koalagrill-rolling-basket-effortless-grilling-perfect-results",
+     "price": 89.95,
+     "compare_at": 379.9,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0934/3359/4134/files/15_ff980c9d-c54f-4a16-bed6-34feb5a43eed.jpg?v=1798194185",
+     "type": null
+    },
     "15605586493718": {
      "title": "KoalaCloth Starter Bundle - The Perfect Trio (XXL, LITE, MINI)",
      "handle": "koalacloth-starter-bundle-the-perfect-trio-xxl-lite-mini",
@@ -16034,7 +16052,7 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "currency": "USD",
    "products": {
     "8791445143596": {
@@ -20539,6 +20557,717 @@
     }
    },
    "first_tracked": "2026-12-25"
+  },
+  "vivaessencepet.com": {
+   "source": "siz qo'shgan",
+   "is_shopify": true,
+   "checked": "2026-12-26",
+   "currency": "USD",
+   "products": {
+    "15665117397234": {
+     "title": "Burrow Haven Indoor Dog House with Removable Cushion",
+     "handle": "washable-indoor-dog-house",
+     "price": 52.95,
+     "compare_at": 225.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m33-07-pink-dog_572d6e3b-2842-42a4-b647-ceed54d19690.webp?v=1797453820",
+     "type": "Pet Beds > Pet Houses"
+    },
+    "15665117102322": {
+     "title": "Couch Haven Plush Dog Bed for Couch & Bed",
+     "handle": "dog-couch-bed-with-bolsters",
+     "price": 69.95,
+     "compare_at": 242.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m23-v2-dark-gray-scene.webp?v=1797453784",
+     "type": "Dog Beds > Couch Beds"
+    },
+    "15665116840178": {
+     "title": "Igloo Haven Plush Cave Bed for Cats & Small Dogs",
+     "handle": "plush-igloo-cave-bed",
+     "price": 57.95,
+     "compare_at": 158.95,
+     "created": "2026-12-16",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m31-v2-light-gray-scene.webp?v=1797453745",
+     "type": "Pet Beds > Cave Beds"
+    },
+    "8397234340082": {
+     "title": "Toasty Comfort Pillow Blanket",
+     "handle": "toasty-cozy-buddy",
+     "price": 37.95,
+     "compare_at": 82.95,
+     "created": "2024-05-18",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/rank26-toasty-cozy-buddy-01-35766838329586.webp?v=1787682118",
+     "type": "Pillows"
+    },
+    "9165512179954": {
+     "title": "Custom Digital Pet Portrait",
+     "handle": "custom-digital-pet-portrait",
+     "price": 19.99,
+     "compare_at": 59.97,
+     "created": "2026-07-10",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/01-featured-transformation.png?v=1793380651",
+     "type": "Digital Pet Portrait"
+    },
+    "8875276468466": {
+     "title": "Paw-Perfect Nail Grinder",
+     "handle": "quiet-pet-nail-grinder",
+     "price": 45.95,
+     "compare_at": 57.95,
+     "created": "2025-11-05",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Quiet_Paw-Perfect_Nail_Grinder_-_pdp_3_ugc_in_action.webp?v=1762579633",
+     "type": "Pet Grooming > Nail Tools"
+    },
+    "8872463859954": {
+     "title": "Cozy Cave Pet Bed for Security & Warmth",
+     "handle": "cave-bed",
+     "price": 49.95,
+     "compare_at": 92.95,
+     "created": "2025-11-02",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/CozyCavePetBedforSecurity_Warmth-VivaEssencePet_18.webp?v=1762144499",
+     "type": "Dog Beds"
+    },
+    "8870855278834": {
+     "title": "Duck Puzzle Feeder for Playful Mealtimes",
+     "handle": "interactive-puzzle-feeder-toy",
+     "price": 39.95,
+     "compare_at": 70.95,
+     "created": "2025-10-30",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/interactive-puzzle-feeder-toy--rosie-nudging-duck-feeder--1x1.webp?v=1793912174",
+     "type": "Pet Feeders & Waterers"
+    },
+    "8863716147442": {
+     "title": "LumaWrap Red Light Pet Wrap",
+     "handle": "red-light-wrap",
+     "price": 218.95,
+     "compare_at": 364.95,
+     "created": "2025-10-28",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/red-light-wrap-position-01-feature-bichon-wearable.webp?v=1789112368",
+     "type": "Pet Wellness"
+    },
+    "8556016664818": {
+     "title": "AuraEase Soft Dog Stairs for Bed & Couch",
+     "handle": "soft-dog-stairs",
+     "price": 81.95,
+     "compare_at": 201.95,
+     "created": "2024-08-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/AuraEasPetStepsforCouchandBed.webp?v=1761331926",
+     "type": "Pet Steps & Ramps"
+    },
+    "8856156438770": {
+     "title": "Gentle Slope Pet Ramp for Beds & Sofas",
+     "handle": "gentle-slope-pet-ramp",
+     "price": 88.95,
+     "compare_at": 240.95,
+     "created": "2025-10-21",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/gentle-slope-pet-ramp--puddle-stepping-up-yellow-ramp--1x1.webp?v=1793913468",
+     "type": "Pet Steps & Ramps"
+    },
+    "8566609150194": {
+     "title": "The Cloud Bed: Human-Sized Bed for You and Your Dog",
+     "handle": "orthopedic-human-dog-bed",
+     "price": 250.95,
+     "compare_at": 418.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/GiantCalmingOrthopedicHumanDogBed.webp?v=1756583283",
+     "type": "Dog Beds"
+    },
+    "8619978653938": {
+     "title": "PlushNest Deluxe Plush Pet Bed",
+     "handle": "plushnest-deluxe-bed",
+     "price": 65.95,
+     "compare_at": 225.95,
+     "created": "2024-10-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/plushnest-deluxe-bed--gray-elaine-bolster-rest-r4--1x1.webp?v=1793894181",
+     "type": "Dog Beds > Orthopedic Beds"
+    },
+    "8620156551410": {
+     "title": "Plush Haven Calming Pet Bed",
+     "handle": "plush-haven-bed",
+     "price": 57.95,
+     "compare_at": 235.95,
+     "created": "2024-11-01",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Plush_Haven_Luxe_Comfort_Pet_Bed01.webp?v=1762464366",
+     "type": "Dog Beds > Orthopedic Beds"
+    },
+    "8635706179826": {
+     "title": "Cuddle Cloud Cozy Pet Pillow",
+     "handle": "cuddle-cloud-pillow",
+     "price": 22.95,
+     "compare_at": 40.95,
+     "created": "2024-11-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/cuddle-cloud-pillow--no-text-pet-scale-proof-shopify-gallery--1x1.webp?v=1780109025",
+     "type": "Dog Beds"
+    },
+    "8628627177714": {
+     "title": "ComfortCradle Orthopedic Dog Bed",
+     "handle": "comfortcradle-dog-bed",
+     "price": 79.95,
+     "compare_at": 280.95,
+     "created": "2024-11-14",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/ComfortCradle_Dog_Bed01.webp?v=1762464446",
+     "type": "Dog Beds > Orthopedic Beds"
+    },
+    "8624276930802": {
+     "title": "Chillbuddy Oasis Cooling Pet Bed",
+     "handle": "chillbuddy-bed",
+     "price": 57.95,
+     "compare_at": 311.95,
+     "created": "2024-11-09",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/chillbuddy-bed--benefit-no-text-relaxed-sprawl--4x5_P.webp?v=1780203939",
+     "type": "Dog Beds > Cooling Beds"
+    },
+    "8619601690866": {
+     "title": "SnuggleSoft Orthopedic Calming Pet Bed",
+     "handle": "snugglesoft-deluxe-pet-bed",
+     "price": 57.95,
+     "compare_at": 288.95,
+     "created": "2024-10-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/SnuggleSoft_Deluxe_Pet_Bed_for_Dogs___Cats01.webp?v=1762464363",
+     "type": "Dog Beds > Orthopedic Beds"
+    },
+    "8566572089586": {
+     "title": "UFO Flying Saucer Ball for Dogs, Transforming Fetch Toy",
+     "handle": "pet-flying-saucer-ball",
+     "price": 22.95,
+     "compare_at": 39.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/pet-flying-saucer-ball--poster-no-text-ufo-hero-shopify-gallery--1x1.webp?v=1780112729",
+     "type": "Dog Toys"
+    },
+    "8791764402418": {
+     "title": "Ever-With-Me Pet Fur Keepsake Keychain",
+     "handle": "fur-keychain",
+     "price": 9.95,
+     "compare_at": 22.95,
+     "created": "2025-07-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/rank21-schnauzer-standing-v2.webp?v=1787680193",
+     "type": "Pet Keepsakes"
+    },
+    "8646270583026": {
+     "title": "CozyGlow Adjustable Pet Heating Pad",
+     "handle": "heathaven-plush-thermal-pad",
+     "price": 63.95,
+     "compare_at": 149.95,
+     "created": "2024-12-09",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/HeatHaven_Plush_Thermal_Pad01.webp?v=1762464538",
+     "type": "Pet Heating Pads"
+    },
+    "8627592462578": {
+     "title": "WigglePaws Dancing Cactus Toy",
+     "handle": "pawtycactus-dancemate",
+     "price": 34.95,
+     "compare_at": 45.95,
+     "created": "2024-11-12",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/PawtyCactus_DanceMate01.webp?v=1762464443",
+     "type": "Dog Toys"
+    },
+    "8600048795890": {
+     "title": "Bat Cat™ Halloween Pet Costume",
+     "handle": "pet-festive-costumes",
+     "price": 25.95,
+     "compare_at": 45.95,
+     "created": "2024-09-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/pet-festive-costumes--scene-bat-costume-jack-mantel--1x1.webp?v=1793937821",
+     "type": "Cat Apparel > Costumes"
+    },
+    "8600039325938": {
+     "title": "Festive Halloween Dog Bandana | Spooky & Cute",
+     "handle": "halloween-dog-bandana",
+     "price": 11.95,
+     "compare_at": 17.95,
+     "created": "2024-09-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/halloween-dog-bandana--scene-black-bandana-charlie-porch--1x1.webp?v=1793937746",
+     "type": "Dog Apparel > Bandanas"
+    },
+    "8599124869362": {
+     "title": "Urban Pet Harness Backpack for Small Dogs",
+     "handle": "dog-harness-backpack",
+     "price": 40.95,
+     "compare_at": 74.95,
+     "created": "2024-09-27",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-harness-backpack--milo-front-three-quarter-red-r5--1x1.webp?v=1793906786",
+     "type": "Dog Collars & Harnesses > Harness Backpacks"
+    },
+    "8595758153970": {
+     "title": "Monster Chew Dental Dog Toy",
+     "handle": "chewsmart-dental-delight",
+     "price": 22.95,
+     "compare_at": 57.95,
+     "created": "2024-09-23",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/chewsmart-dental-delight--hero-blue-turned-low-cream-r3--1x1.webp?v=1793894263",
+     "type": "Dog Toys > Dental Toys"
+    },
+    "8570856833266": {
+     "title": "Aura Carry Small Pet Car Seat & Carrier",
+     "handle": "portable-pet-car-seat",
+     "price": 63.95,
+     "compare_at": 90.95,
+     "created": "2024-08-28",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/portable-pet-car-seat--hero-gray-overhead-short-end-cream-r3--1x1.webp?v=1793894352",
+     "type": "Pet Carriers & Crates"
+    },
+    "8566604759282": {
+     "title": "Human Dog Bed Sofa for You & Your Pet",
+     "handle": "giant-dog-bed-sofa",
+     "price": 299.95,
+     "compare_at": 428.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/giant-dog-bed-sofa--scene-white-sofa-bed-bedroom--1x1.webp?v=1793937729",
+     "type": "Dog Beds"
+    },
+    "8566591324402": {
+     "title": "Human-Sized Dog Bed for You and Your Pet",
+     "handle": "cozy-oversized-pet-bed",
+     "price": 487.95,
+     "compare_at": 849.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/cozy-oversized-pet-bed--scene-dark-grey-giant-bed-living-room--1x1.webp?v=1793937671",
+     "type": "Dog Beds"
+    },
+    "8566532767986": {
+     "title": "Indestructi-Chew Squeaky Dog Toy",
+     "handle": "durable-squeaky-dog-toy",
+     "price": 26.95,
+     "compare_at": 44.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/durable-squeaky-dog-toy--hero-orange-side-profile--1x1.webp?v=1793906755",
+     "type": "Dog Toys"
+    },
+    "8566485156082": {
+     "title": "Precision Pet Food Scoop Scale",
+     "handle": "digital-pet-food-scoop",
+     "price": 22.95,
+     "compare_at": 39.95,
+     "created": "2024-08-24",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Advanced_Care_Pet_Food_Measuring_Scoop_with_Screen_Display01_9dd85d2e-9807-4a37-b05b-0fa9a0d754f7.webp?v=1786809597",
+     "type": "Pet Feeders & Waterers > Food Scoops"
+    },
+    "8555072061682": {
+     "title": "Upgraded Nail-Resistant Cooling Water Bed",
+     "handle": "upgraded-thickness-pet-cooling-water-bed",
+     "price": 34.95,
+     "compare_at": 97.95,
+     "created": "2024-08-13",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/UpgradedPetCoolingWaterBed1_17d17a46-5f83-447f-baf4-3e98c55a1e98.webp?v=1787804323",
+     "type": "Dog Beds > Cooling Beds"
+    },
+    "8548288102642": {
+     "title": "Viva Pet Spa Handheld Massager",
+     "handle": "comfort-rotation-head-massager",
+     "price": 58.95,
+     "compare_at": 102.95,
+     "created": "2024-08-08",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Viva_Pet_Spa_Handheld_Calming_Massager_-_The_Caring_Solution_2_-_The_Calming_Touch_Ritual.webp?v=1786809819",
+     "type": "Pet Grooming"
+    },
+    "8548063543538": {
+     "title": "Viva PetZen Ergonomic Pet Massager",
+     "handle": "comfort-head-massager",
+     "price": 67.95,
+     "compare_at": 126.95,
+     "created": "2024-08-08",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Viva_PetZen_Ergonomic_Pet_Massager_-_The_Caring_Solution_-_The_Gentle_Wellness_Ritual_a0c9cccc-b85e-4187-b9ba-fc6c77953353.webp?v=1760941675",
+     "type": "Pet Grooming"
+    },
+    "8547766010098": {
+     "title": "AuraPet Gentle Scalp Massager",
+     "handle": "ipx7-pet-scalp-massager",
+     "price": 90.95,
+     "compare_at": 151.95,
+     "created": "2024-08-07",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Waterproof_3D_Pet_Scalp_Massager_with_360__Grip08.webp?v=1762463952",
+     "type": "Pet Grooming"
+    },
+    "8546181710066": {
+     "title": "Fast-Track High-Vis Dog Life Jacket with Top Handle",
+     "handle": "dog-life-jacket-for-swimming",
+     "price": 35.95,
+     "compare_at": 78.95,
+     "created": "2024-08-06",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-life-jacket-for-swimming--flash-studio-green-r3--1x1.webp?v=1793894290",
+     "type": "Dog Apparel > Life Jackets"
+    },
+    "8543930810610": {
+     "title": "Dino-Spike Reflective Dog Raincoat",
+     "handle": "waterproof-reflective-dog-raincoat",
+     "price": 37.95,
+     "compare_at": 75.95,
+     "created": "2024-08-05",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Waterproof_Reflective_Dog_Raincoat_for_Large_Breeds01.webp?v=1786809335",
+     "type": "Dog Apparel > Raincoats"
+    },
+    "8543753076978": {
+     "title": "Duck Hood Reflective Dog Raincoat",
+     "handle": "dog-raincoat-for-safe-walks",
+     "price": 22.95,
+     "compare_at": 53.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-raincoat-for-safe-walks--hero-bath-duck-three-quarter-cream-r3--1x1.webp?v=1793894316",
+     "type": "Dog Apparel > Raincoats"
+    },
+    "8543677087986": {
+     "title": "ProCare Canine Hock Brace for Joint Support",
+     "handle": "adjustable-dog-hock-brace",
+     "price": 28.95,
+     "compare_at": 58.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/adjustable-dog-hock-brace--scene-hock-brace-rosie-living-room--1x1.webp?v=1793937565",
+     "type": "Pet Mobility > Braces & Supports"
+    },
+    "8543654314226": {
+     "title": "ProCare Canine Knee & Leg Brace",
+     "handle": "adjustable-dog-leg-brace",
+     "price": 29.95,
+     "compare_at": 62.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Adjustable_Dog_Knee_and_Leg_Support_Brace01.webp?v=1786809343",
+     "type": "Pet Mobility > Braces & Supports"
+    },
+    "8543619875058": {
+     "title": "ProCare Adjustable Dog Leg Brace",
+     "handle": "reflective-dog-leg-brace",
+     "price": 37.95,
+     "compare_at": 79.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/reflective-dog-leg-brace--milo-profile-black--1x1.webp?v=1793912090",
+     "type": "Pet Mobility > Braces & Supports"
+    },
+    "8543534711026": {
+     "title": "AuraGlow LED Retractable Dog Leash",
+     "handle": "led-retractable-dog-leash",
+     "price": 35.95,
+     "compare_at": 67.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/led-retractable-dog-leash--focus-mint-leash-oak-table--1x1.webp?v=1793952452",
+     "type": "Dog Leashes > Retractable Leashes"
+    },
+    "8543372968178": {
+     "title": "Safe & Dry Reflective Dog Raincoat",
+     "handle": "all-sizes-reflective-dog-raincoat",
+     "price": 22.95,
+     "compare_at": 71.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/all-sizes-reflective-dog-raincoat--scene-red-block-raincoat-jack-pavement--1x1.webp?v=1793937591",
+     "type": "Dog Apparel > Raincoats"
+    },
+    "8543353438450": {
+     "title": "RainGuard Hooded Reflective Dog Raincoat",
+     "handle": "waterproof-reflective-dog-raincoat-with-hood",
+     "price": 24.95,
+     "compare_at": 47.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/waterproof-reflective-dog-raincoat-with-hood--scene-ladybug-rain-suit-puddle-porch--1x1.webp?v=1793937912",
+     "type": "Dog Apparel > Raincoats"
+    },
+    "8543332368626": {
+     "title": "All-Weather Reflective Dog Coat",
+     "handle": "waterproof-reflective-winter-dog-coat",
+     "price": 41.95,
+     "compare_at": 83.95,
+     "created": "2024-08-04",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/waterproof-reflective-winter-dog-coat--scene-green-winter-coat-flash-frost--1x1.webp?v=1793937934",
+     "type": "Dog Apparel > Coats"
+    },
+    "8541005709554": {
+     "title": "Cozy Haven Plush Bolster Pet Bed",
+     "handle": "plush-house-basket",
+     "price": 55.95,
+     "compare_at": 159.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/plush-house-basket--scene-pink-bed-living-room--1x1.webp?v=1793920507",
+     "type": "Dog Beds"
+    },
+    "8556058738930": {
+     "title": "Non-Slip Foam Dog Stairs for Bed & Couch",
+     "handle": "non-slip-dog-cat-stairs",
+     "price": 83.95,
+     "compare_at": 170.95,
+     "created": "2024-08-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/non-slip-dog-cat-stairs--rosie-sofa-two-step-yellow-r3--1x1.webp?v=1793894391",
+     "type": "Pet Steps & Ramps"
+    },
+    "8541005676786": {
+     "title": "The Cozy Pop-Up Pet House & Cat Cave",
+     "handle": "foldable-indoor-pet-house",
+     "price": 57.95,
+     "compare_at": 132.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/foldable-indoor-pet-house--scene-white-pet-house-elaine-living-room--1x1.webp?v=1793937718",
+     "type": "Dog Beds"
+    },
+    "8541005644018": {
+     "title": "Haven Pop-Up Pet Tent & Travel Playpen",
+     "handle": "indoor-outdoor-pet-tent-shelter",
+     "price": 74.95,
+     "compare_at": 114.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/indoor-outdoor-pet-tent-shelter--scene-white-brown-tent-puddle-living-room--1x1.webp?v=1793937768",
+     "type": "Pet Playpens & Tents"
+    },
+    "8541005611250": {
+     "title": "WhiskerPlay Automatic Laser Cat Toy",
+     "handle": "automatic-led-laser-cat-toy",
+     "price": 67.95,
+     "compare_at": 97.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Automatic_LED_Laser_Cat_Interactive_Toy01.webp?v=1786811610",
+     "type": "Cat Toys > Interactive Toys"
+    },
+    "8541005578482": {
+     "title": "Cozy Bear Hug Dog Sweater for Small Breeds",
+     "handle": "adorable-bear-pattern-dog-sweater",
+     "price": 22.95,
+     "compare_at": 45.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/adorable-bear-pattern-dog-sweater--elaine-over-shoulder-pink--1x1.webp?v=1793912117",
+     "type": "Dog Apparel > Sweaters"
+    },
+    "8541005545714": {
+     "title": "Plush & Washable Calming Donut Pet Bed",
+     "handle": "soft-plush-washable-pet-bed",
+     "price": 61.95,
+     "compare_at": 162.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/soft-plush-washable-pet-bed--scene-pink-donut-bed-ragdoll-curled--1x1.webp?v=1793937863",
+     "type": "Dog Beds"
+    },
+    "8541005512946": {
+     "title": "HarmonyGuard Cat Scratch Protector",
+     "handle": "cat-scratching-mat",
+     "price": 25.95,
+     "compare_at": 67.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/cat-scratching-mat--scene-beige-scratch-mat-sofa-corner--1x1.webp?v=1793937626",
+     "type": "Cat Furniture > Scratchers & Accessories"
+    },
+    "8541005447410": {
+     "title": "Viva RainGuard Reflective Dog Raincoat",
+     "handle": "stylish-waterproof-dog-raincoat",
+     "price": 34.95,
+     "compare_at": 79.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/stylish-waterproof-dog-raincoat--scene-red-raincoat-charlie-porch--1x1.webp?v=1793937890",
+     "type": "Dog Apparel > Raincoats"
+    },
+    "8541005414642": {
+     "title": "Cozy & Washable Pet Training & Sleeping Pad",
+     "handle": "soft-flannel-pet-sleeping-pad",
+     "price": 30.95,
+     "compare_at": 76.95,
+     "created": "2024-07-31",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/soft-flannel-pet-sleeping-pad--grey-fold-curled--1x1.webp?v=1793912151",
+     "type": "Dog Beds"
+    },
+    "8535937286386": {
+     "title": "JoyStride Dog Wheelchair for Small Dogs (up to 22 lb)",
+     "handle": "dog-wheelchair",
+     "price": 99.95,
+     "compare_at": 167.95,
+     "created": "2024-07-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/dog-wheelchair--scene-wheelchair-elaine-living-room--1x1.webp?v=1793937708",
+     "type": "Pet Mobility > Wheelchairs"
+    },
+    "8530815123698": {
+     "title": "Secure & Stylish Cat Window Perch Hammock",
+     "handle": "deluxe-cat-window-perch",
+     "price": 43.95,
+     "compare_at": 72.95,
+     "created": "2024-07-25",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/deluxe-cat-window-perch--scene-mesh-gray-perch-ragdoll-loaf--1x1.webp?v=1793937689",
+     "type": "Cat Furniture > Window Perches"
+    },
+    "8522258120946": {
+     "title": "Whimsical Mermaid Pet Costume for Dogs & Cats",
+     "handle": "mermaid-pet-costume",
+     "price": 24.95,
+     "compare_at": 48.95,
+     "created": "2024-07-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Sparkling_Bikini_Mermaid_Pet_Costume04.webp?v=1762463867",
+     "type": "Cat Apparel > Costumes"
+    },
+    "8506503692530": {
+     "title": "PetPulse Grooming Dryer Brush",
+     "handle": "upgraded-grooming-hair-dryer-with-hair-comb",
+     "price": 57.95,
+     "compare_at": 114.95,
+     "created": "2024-07-13",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Upgraded_2-in-1_Pet_Blow_Dryer02.webp?v=1786810425",
+     "type": "Pet Grooming > Hair Dryers"
+    },
+    "8506411483378": {
+     "title": "AuraGlow Rechargeable LED Dog Collar",
+     "handle": "rechargeable-glowing-dog-collar",
+     "price": 25.95,
+     "compare_at": 64.95,
+     "created": "2024-07-13",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/rechargeable-glowing-dog-collar--scene-purple-collar-elaine-dusk--1x1.webp?v=1793937833",
+     "type": "Dog Collars > LED Collars"
+    },
+    "8501753479410": {
+     "title": "PawPod Automatic Dog Paw Cleaner Cup",
+     "handle": "pet-paw-cleaner-cup",
+     "price": 65.95,
+     "compare_at": 97.95,
+     "created": "2024-07-09",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/pet-paw-cleaner-cup--hero-cup-turned-high-cream-r3--1x1.webp?v=1793894217",
+     "type": "Pet Grooming > Paw Cleaners"
+    },
+    "8499773014258": {
+     "title": "PlushPop Cat Ball Launcher",
+     "handle": "engaging-plush-ball-launcher",
+     "price": 30.95,
+     "compare_at": 62.95,
+     "created": "2024-07-07",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/engaging-plush-ball-launcher--ragdoll-sniff-ball-twenty-r5--1x1.webp?v=1793906772",
+     "type": "Cat Toys > Interactive Toys"
+    },
+    "8499623067890": {
+     "title": "Halo Safety Ring for Blind Pets",
+     "handle": "collision-guard-ring",
+     "price": 49.95,
+     "compare_at": 102.95,
+     "created": "2024-07-07",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/collision-guard-ring--hero-halo-ring-flat-lay-r3--1x1.webp?v=1793894227",
+     "type": "Dog Collars & Harnesses > Safety Rings"
+    },
+    "8499543376114": {
+     "title": "Aqua-Feast Travel Water Bottle & Food Capsule",
+     "handle": "ultimate-pet-water-and-feeding-bottle",
+     "price": 28.95,
+     "compare_at": 57.95,
+     "created": "2024-07-07",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/ultimate-pet-water-and-feeding-bottle--focus-white-bottle-regular-oak-table--1x1.webp?v=1793952427",
+     "type": "Pet Feeders & Waterers > Travel Bottles"
+    },
+    "8499142459634": {
+     "title": "SwiftDry Dog Drying Bag",
+     "handle": "dog-hair-drying-bag",
+     "price": 41.95,
+     "compare_at": 96.95,
+     "created": "2024-07-06",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Dog_Hair_Drying_Bag01_ef20a941-6ae1-4b1c-8ff8-c9697c526e50.webp?v=1786809581",
+     "type": "Pet Grooming > Hair Dryers"
+    },
+    "8489464725746": {
+     "title": "Pet Cooling Mat for Warm-Day Rest",
+     "handle": "chill-ice-tech-mat",
+     "price": 56.95,
+     "compare_at": 171.95,
+     "created": "2024-06-29",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/chill-ice-tech-mat--scene-corgi-print-cooling-mat-hallway--1x1.webp?v=1793937642",
+     "type": "Dog Beds > Cooling Beds"
+    },
+    "8487885177074": {
+     "title": "IntelliRoll Smart Interactive Ball",
+     "handle": "autopath-escaping-teasing-ball",
+     "price": 29.95,
+     "compare_at": 91.95,
+     "created": "2024-06-27",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/autopath-escaping-teasing-ball--scene-blue-ball-living-room-floor--1x1.webp?v=1793937612",
+     "type": "Cat Toys > Interactive Toys"
+    },
+    "8486937723122": {
+     "title": "Whimsical Mushroom Cat Scratcher Tree",
+     "handle": "mushroom-cat-scratcher-tree",
+     "price": 102.95,
+     "compare_at": 168.95,
+     "created": "2024-06-27",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/mushroom-cat-scratcher-tree--scene-red-mushroom-scratcher-living-room--1x1.webp?v=1793937798",
+     "type": "Cat Furniture > Scratchers & Trees"
+    },
+    "8478610489586": {
+     "title": "Mess-Free Paw Print Keepsake Frame",
+     "handle": "paw-print-keepsake-frame-kit",
+     "price": 22.95,
+     "compare_at": 39.95,
+     "created": "2024-06-25",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/paw-print-keepsake-frame-kit--hero-wood-frame-turned-cream-r3--1x1.webp?v=1793894242",
+     "type": "Pet Keepsakes"
+    },
+    "8478442291442": {
+     "title": "Electric Spray Handle Massage Pet Spa Brush",
+     "handle": "viva-spray-handle-massage-brush",
+     "price": 27.95,
+     "compare_at": 52.95,
+     "created": "2024-06-25",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/viva-spray-handle-massage-brush--focus-cream-spray-brush-towel--1x1.webp?v=1793952489",
+     "type": "Pet Grooming"
+    },
+    "8473687818482": {
+     "title": "AquaPaw Dog Splash Pad & Sprinkler Mat",
+     "handle": "summer-pool-sprinkler-for-dogs",
+     "price": 45.95,
+     "compare_at": 106.95,
+     "created": "2024-06-23",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/summer-pool-sprinkler-for-dogs--custom-no-text-ring-detail--4x5_P.webp?v=1788146144",
+     "type": "Pet Cooling > Splash Pads"
+    },
+    "8366395392242": {
+     "title": "Whimsical Whiskers Cat Area Rug",
+     "handle": "whimsical-whiskers-cat-rug",
+     "price": 43.95,
+     "compare_at": 180.95,
+     "created": "2024-05-03",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/rank28-whimsical-whiskers-cat-rug-01-35746899820786.webp?v=1787682123",
+     "type": "Rugs"
+    },
+    "8366383464690": {
+     "title": "Cozy Cat Plush Accent Rug",
+     "handle": "cozy-cat-comfort-rug",
+     "price": 57.95,
+     "compare_at": 202.95,
+     "created": "2024-05-03",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/Cozy-Cat-Comfort-Rug-Viva-Essence-2805.jpg?v=1762463522",
+     "type": "Rugs"
+    },
+    "8749760282866": {
+     "title": "AdventureShield UV Dog Goggles",
+     "handle": "dog-goggles",
+     "price": 33.95,
+     "compare_at": 44.95,
+     "created": "2025-05-21",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/UV_Dog_Goggle05.webp?v=1762465223",
+     "type": "Dog Apparel > Goggles"
+    },
+    "8611572318450": {
+     "title": "Shipment Protection+",
+     "handle": "shipment-protection",
+     "price": 3.95,
+     "compare_at": null,
+     "created": "2024-10-18",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/shipment-protection-plus.webp?v=1786302777",
+     "type": "Service"
+    },
+    "8595211092210": {
+     "title": "HydroGuard LED Waterproof Paw Groomer",
+     "handle": "waterproof-paw-groomer",
+     "price": 45.95,
+     "compare_at": 57.95,
+     "created": "2024-09-22",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/waterproof-paw-groomer--no-text-led-tip-macro--1x1.webp?v=1780109687",
+     "type": "Pet Grooming"
+    },
+    "8589264912626": {
+     "title": "Snuggle Haven Cozy Cave Pet Bed",
+     "handle": "snuggle-haven-deluxe-pet-bed",
+     "price": 57.95,
+     "compare_at": 289.95,
+     "created": "2024-09-15",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/snuggle-haven-deluxe-pet-bed--lifestyle-sofa-side-small-dog--1x1.webp?v=1794377833",
+     "type": "Dog Beds"
+    },
+    "8471632806130": {
+     "title": "Paw Cool Oasis Dog Cooling Water Bed",
+     "handle": "pet-cooling-water-bed",
+     "price": 34.95,
+     "compare_at": 109.95,
+     "created": "2024-06-21",
+     "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/PawCoolOasisBed-VivaEssence.webp?v=1762463743",
+     "type": "Dog Beds > Cooling Beds"
+    }
+   },
+   "first_tracked": "2026-12-26"
   }
  }
 }
