@@ -1,0 +1,2797 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T13:00:43+05:00",
+ "summary": "Bugun eng tez o'sayotgani — rangi teriga moslashadigan CC krem (kuniga ~4 200 dona, noyabrda chiqqan). Qor va sovuq davom etmoqda, isitiladigan kiyim hali sotiladi. Valentin uchun tovarni 25-yanvargacha oling.",
+ "sources_status": {
+  "instagram": 0,
+  "tiktok": 0,
+  "ads": 0,
+  "errors": [
+   "raw/2026-12-28 papkasi yo'q: hisobot vaqtida (12:36 Toshkent) yig'uvchi hali ishlamagan — GitHub cron'ni kechiktiryapti (kecha 17:42 da ishladi). 27-dekabr yig'imi ishlatildi.",
+   "27-dekabr yig'imi: Instagram va TikTok o'tkazib yuborilgan (Apify oylik sarf $5.07 > $4.5), Ad Library 403 xato. Faqat 50 Google Trends va 13 raqobatchi do'kon bor."
+  ]
+ },
+ "trend_products": [
+  {
+   "name": "Color-changing CC cream (skin-tone adapting foundation)",
+   "name_uz": "Rangi teriga moslashadigan CC krem",
+   "category": "Go'zallik",
+   "image": null,
+   "why_now": "TikTok Shop'da 1–16-dekabrda 59 663 dona sotildi — noyabrdagi oddiy kunga nisbatan +1418%. Oxirgi 7 kunda 40 547 dona, kuniga ~4 200 dona.",
+   "problem": "\"Tonal krem rangini topa olmayman. Yo oqarib turadi, yo qorayib ketadi.\"",
+   "target_customer": "Ayollar 25–55, makiyajga ko'p vaqt sarflamaydiganlar. O'zi uchun oladi.",
+   "markets": [
+    "US",
+    "CA",
+    "GB",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 29.8,
+    "max": 29.8
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.5,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-color-changing-foundation.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=变色CC霜"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.5,
+   "margin_usd_est": 23.01,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "Deviantly: 1–16-dekabr, 59 663 dona, noyabr kuniga nisbatan +1418% (demak noyabrda chiqqan). AdMapix: jami 162 852 dona, 7 kunda 40 547. Aniq chiqish sanasi topilmadi."
+   },
+   "scores": {
+    "demand": 9,
+    "problem": 4,
+    "wow": 8,
+    "margin": 6,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 8,
+    "logistics": 7,
+    "ad_safety": 7,
+    "brand": 8,
+    "total": 71
+   },
+   "offer_idea": "Shoshib turgan ayollarga: bitta krem o'zi teringiz rangiga kiradi, 30 soniyada tekis yuz; rang to'g'ri kelmasa pulni qaytaramiz.",
+   "angles": [
+    "Qo'lga surtganda oq chiqib, rangga kirishi — 3 soniyada 'voy'",
+    "Rang tanlash azobi yo'q",
+    "Ertalab 1 daqiqada tayyor",
+    "Yoniq yoki qoramag'iz teriga ham mos — oldin/keyin video"
+   ],
+   "risks": [
+    "Suyuqlik — ba'zi pochta liniyalari kosmetikani olmaydi",
+    "Hamma teriga ham mos tushmasligi mumkin — qaytarish",
+    "Yorliqda tarkib va ishlab chiqaruvchi bo'lishi shart (FDA/EU)"
+   ],
+   "halal_note": "Tarkibida cho'chqa kollageni yoki ko'p spirt yo'qligini tekshiring.",
+   "sources": [
+    {
+     "title": "Deviantly: TikTok Shop, 1–16-dekabr sotuvlari",
+     "url": "https://deviantly.ai/trending/events/christmas-gifts/2026"
+    },
+    {
+     "title": "AdMapix: TikTok Shop AQSh, dekabr 2026",
+     "url": "https://www.admapix.com/tiktok-shop/reports/2026-12"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://shop.tiktok.com/view/product/1732269037800362064"
+    }
+   ]
+  },
+  {
+   "name": "40-piece heatless hair curlers set",
+   "name_uz": "Issiqliksiz soch jingalak qilgich to'plami (40 dona)",
+   "category": "Go'zallik / soch",
+   "image": null,
+   "why_now": "TikTok Shop'ning soch bo'limida yangi chiqdi (4 500 dona). Soch roliklari 2026 yilda yana modaga qaytdi. Qishda soch quriydi — odamlar issiq asboblardan qochmoqda.",
+   "problem": "\"Har kuni ployka ishlatsam sochim kuyib, uchlari sinyapti.\"",
+   "target_customer": "Ayollar 18–45, uzun sochlilar. Sovg'a sifatida ham olinadi.",
+   "markets": [
+    "US",
+    "GB",
+    "CA",
+    "AU",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 19.99,
+    "max": 29.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.2,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-heatless-hair-curlers-40-pcs.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=无热卷发器 40件"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.0,
+   "margin_usd_est": 14.59,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "RisingTrends 22-dek: 'CCBD Atelier 30/40-Piece Heatless Hair Curlers Set' soch bo'limida 'yangi', 4.5K dona; listing raqami (1732609…) dekabrda ochilganga o'xshaydi. Kategoriya o'zi eski (2022 dan beri), yangilik — ko'p donali rolik to'plami."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 5,
+    "wow": 7,
+    "margin": 5,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 6,
+    "logistics": 9,
+    "ad_safety": 10,
+    "brand": 6,
+    "total": 68
+   },
+   "offer_idea": "Sochini kuydirishdan qo'rqqan ayollarga: kechqurun o'rang, ertalab tayyor jingalak, issiqlik yo'q; 30 kunda yoqmasa pul qaytadi.",
+   "angles": [
+    "Uxlab turib jingalak",
+    "Sochni kuydirmaydi",
+    "Ertalab 5 daqiqa tejaladi",
+    "Oldin/keyin video oson"
+   ],
+   "risks": [
+    "Narx past — foyda kam",
+    "Raqobat ko'p, Amazon'da arzon",
+    "Uzun sochda yaxshi ishlaydi, kaltada yo'q"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "RisingTrends: TikTok viral tovarlar (22-dek)",
+     "url": "https://www.risingtrends.co/blog/viral-tiktok-products"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://www.tiktok.com/shop/pdp/1732609044454871230"
+    },
+    {
+     "title": "The Quality Edit: soch roliklari 2026 yilda qaytdi",
+     "url": "https://www.thequalityedit.com/articles/best-hair-rollers"
+    }
+   ]
+  },
+  {
+   "name": "Cute robot-shaped mini electric massager",
+   "name_uz": "Robot shaklidagi kichik massajyor",
+   "category": "Sovg'a / dam olish",
+   "image": null,
+   "why_now": "Dekabr boshida TikTok Shop'da chiqdi, fitnes bo'limida 'yangi' — 2 500 dona. Ko'rinishi o'yinchoqdek, shuning uchun sovg'a sifatida olinmoqda.",
+   "problem": "\"Kun bo'yi kompyuterda o'tiraman, kechqurun yelkam qotib qoladi.\"",
+   "target_customer": "Ofis xodimlari 22–45. Ko'pincha sovg'a: xotin erga, qiz ota-onaga.",
+   "markets": [
+    "US",
+    "CA",
+    "GB",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 24.99,
+    "max": 34.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 4.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-robot-mini-massager.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=机器人 迷你按摩器"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 4.0,
+   "margin_usd_est": 15.49,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "RisingTrends 22-dek: 'Cute Robot-Shaped Electric Massager' (pddtimi), yangi, 2.5K dona; listing raqami (1732911…) dekabr boshiga to'g'ri keladi. Macy's'da o'xshash 'mini pingvin massajyor' bor."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 5,
+    "wow": 8,
+    "margin": 5,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 9,
+    "logistics": 8,
+    "ad_safety": 7,
+    "brand": 5,
+    "total": 65
+   },
+   "offer_idea": "Kun bo'yi o'tirib ishlaydiganlarga: cho'ntakdagi robot 10 daqiqada yelkani bo'shatadi; sovg'a qutisida, 1 yil kafolat.",
+   "angles": [
+    "Shirin robot — stolda turadi",
+    "Sevgilisiga/hamkasbiga sovg'a",
+    "10 daqiqalik dam",
+    "Valentin uchun 'unga g'amxo'rlik' sovg'asi"
+   ],
+   "risks": [
+    "Batareyali — agentdan batareya liniyasi so'rang",
+    "'Og'riqni davolaydi' deb yozmang — Meta rad etadi",
+    "Sifat past bo'lsa tez buziladi"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "RisingTrends: TikTok viral tovarlar (22-dek)",
+     "url": "https://www.risingtrends.co/blog/viral-tiktok-products"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://www.tiktok.com/shop/pdp/1732911408383168994"
+    }
+   ]
+  },
+  {
+   "name": "Kids hair gem stamper set (180 gems)",
+   "name_uz": "Bolalar uchun sochga tosh yopishtirgich to'plami",
+   "category": "Bolalar / sovg'a",
+   "image": null,
+   "why_now": "TikTok Shop'da 7 kunda 3 241 dona sotildi. Qizlar uchun sovg'a bo'lib ketdi — tug'ilgan kun va Valentin uchun ham mos.",
+   "problem": "\"Qizim har kuni sochini chiroyli qilishni so'raydi, menda vaqt yo'q.\"",
+   "target_customer": "Onalar 28–45, qizlari 5–12 yosh. Oluvchi ona, ishlatuvchi bola.",
+   "markets": [
+    "US",
+    "GB",
+    "CA",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 19.99,
+    "max": 29.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 2.5,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-hair-gem-stamper-kit.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=头发钻贴 印章"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.5,
+   "margin_usd_est": 12.79,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": false,
+    "evidence": "AdMapix dekabr: 'Glitter Diamond Hair Gemstone Styling Set 180' 7 kunda 3 241 dona. Listing raqami (1731495…) noyabr. Lekin bu g'oya 2023 dan beri bor (Blinger brendi) — yangi emas, yangi listing xolos."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 2,
+    "wow": 8,
+    "margin": 5,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 5,
+    "logistics": 9,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 64
+   },
+   "offer_idea": "Qizi bor onalarga: 10 soniyada sochga yaltiroq tosh, issiqlik va yelim yo'q; 180 tosh + qo'shimcha to'plam sovg'a.",
+   "angles": [
+    "Bir bosishda yaltiroq soch",
+    "Tug'ilgan kun sovg'asi",
+    "Qizlar bazmi uchun",
+    "Yuvilganda chiqadi — zararsiz"
+   ],
+   "risks": [
+    "'Blinger' nomi va dizaynini ishlatmang — brend",
+    "Bolalar mahsuloti talablari (CPSC, CE)",
+    "Yangi emas — raqobat bor"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "AdMapix: TikTok Shop AQSh, dekabr 2026",
+     "url": "https://www.admapix.com/tiktok-shop/reports/2026-12"
+    },
+    {
+     "title": "Fizzy Mag: soch tosh qolipi trendi",
+     "url": "https://fizzymag.com/articles/try-this-viral-gem-hair-stamper-for-your-next-summer-concert"
+    }
+   ]
+  },
+  {
+   "name": "Butterfly-knot sequin wide-leg party pants",
+   "name_uz": "Kapalak bog'ichli payetkali keng shim",
+   "category": "Kiyim",
+   "image": null,
+   "why_now": "1–16-dekabrda 99 177 dona sotildi, odatdagi kunga nisbatan +462%. Bayram kechalari uchun olishdi; endi Valentin va Mardi Gras kechalari bor.",
+   "problem": "\"Kechaga boraman, kiyadigan chiroyli narsam yo'q. Ko'ylak noqulay.\"",
+   "target_customer": "Ayollar 22–45, kecha va bazmlarga boradiganlar. Ko'pincha o'zi uchun.",
+   "markets": [
+    "US",
+    "CA",
+    "GB"
+   ],
+   "sell_price_usd": {
+    "min": 41.2,
+    "max": 41.2
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 7.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-sequin-wide-leg-pants-bow.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=亮片阔腿裤 蝴蝶结"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 5.0,
+   "margin_usd_est": 26.73,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "Deviantly: 1–16-dekabr, 99 177 dona, +462%. Listing raqami (1731871…) noyabrda ochilgan listinglarga o'xshaydi. Aniq sana topilmadi."
+   },
+   "scores": {
+    "demand": 9,
+    "problem": 3,
+    "wow": 7,
+    "margin": 7,
+    "offer": 6,
+    "trust": 5,
+    "fresh": 8,
+    "logistics": 4,
+    "ad_safety": 9,
+    "brand": 5,
+    "total": 63
+   },
+   "offer_idea": "Kechaga boradigan ayollarga: qulay keng shim, lekin ko'ylakdek yaltiraydi; o'lcham to'g'ri kelmasa bepul almashtiramiz.",
+   "angles": [
+    "Ko'ylakdan qulay, lekin yaltiroq",
+    "Valentin kechasi uchun tayyor obraz",
+    "Tunda chiroq ostida yaltirashi — video uchun zo'r",
+    "Har qanday tufli bilan mos"
+   ],
+   "risks": [
+    "O'lchamlar — qaytarish ko'p bo'ladi",
+    "Bayramdan keyin talab tushadi",
+    "Payetka sifati yomon bo'lsa to'kiladi"
+   ],
+   "halal_note": "Keng va uzun shim — yopiq kiyim. Reklamada ochiq ustki kiyim ishlatmang.",
+   "sources": [
+    {
+     "title": "Deviantly: TikTok Shop, 1–16-dekabr sotuvlari",
+     "url": "https://deviantly.ai/trending/events/christmas-gifts/2026"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://shop.tiktok.com/view/product/1731871233417187935"
+    }
+   ]
+  },
+  {
+   "name": "Door tassels / hotel-style bedroom decor",
+   "name_uz": "Eshik popugi (mehmonxona uslubidagi xona bezagi)",
+   "category": "Uy bezagi",
+   "image": null,
+   "why_now": "Pinterest 2027 bashoratida 'Room Service' trendi: 'door tassel' qidiruvi +215%. Ideal Home 19-dekabrda bu haqda yozdi.",
+   "problem": "\"Mehmonxonadagidek chiroyli xona istayman, lekin ta'mirga pulim yo'q.\"",
+   "target_customer": "Ayollar 25–55, uy bezashni yaxshi ko'radiganlar. Ko'pincha o'zi uchun.",
+   "markets": [
+    "GB",
+    "US",
+    "AU",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 12.0,
+    "max": 25.0
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-door-tassel.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=门把手 流苏挂件"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.0,
+   "margin_usd_est": 7.28,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-08",
+    "is_new": true,
+    "evidence": "Pinterest Predicts 2027 (dekabr boshida chiqdi): 'door tassel' +215%, 'hotel like bedroom' +70%. Ideal Home 19-dek maqolasi: ko'p popuklar £10 dan arzon."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 2,
+    "wow": 5,
+    "margin": 4,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 9,
+    "logistics": 9,
+    "ad_safety": 10,
+    "brand": 6,
+    "total": 63
+   },
+   "offer_idea": "Xonasini yangilamoqchi bo'lganlarga: 'mehmonxona xonasi' to'plami — 2 popuk, monogram yostiq jildi va xushbo'y sashe; bitta tushlik narxida.",
+   "angles": [
+    "Ta'mirsiz mehmonxona hissi",
+    "Mehmon xonasi uchun",
+    "To'plam qilib sotish — o'rtacha chek oshadi",
+    "Kichik sovg'a"
+   ],
+   "risks": [
+    "Yolg'iz sotsa arzon — faqat to'plamda",
+    "Trend hali boshlanmoqda, talab kam",
+    "Rasm sifati yaxshi bo'lishi kerak"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "Pinboostr: Pinterest Predicts 2027, 21 trend",
+     "url": "https://pinboostr.com/pinterest-trends-2027/"
+    },
+    {
+     "title": "Ideal Home: eshik popugi trendi (19-dek)",
+     "url": "https://www.idealhome.co.uk/all-rooms/bedroom/pinterest-door-tassel-guest-bedroom-trend-2027"
+    }
+   ]
+  },
+  {
+   "name": "Flame-effect aroma diffuser (humidifier)",
+   "name_uz": "Olov effektli aroma-namlagich",
+   "category": "Uy",
+   "image": null,
+   "why_now": "Qishda isitish havoni quritadi. TikTok qishki gadjetlar ro'yxatida bor. Google Trends'da bugun ham qor va sovuq qidiruvlari ko'p (CA, GB, DE).",
+   "problem": "\"Kechasi tomog'im quriydi, xona havosi qaqragan.\"",
+   "target_customer": "Ayollar 25–50, ijarada yashovchilar (kamin yo'q). Sovg'a ham.",
+   "markets": [
+    "US",
+    "CA",
+    "GB",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 25.0,
+    "max": 40.0
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 4.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-flame-aroma-diffuser.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=火焰香薰机 加湿器"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 5.0,
+   "margin_usd_est": 14.5,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek: qishki TikTok gadjetlari ro'yxatida. Mahsulot 2023 dan beri bor — yangi emas, mavsumiy."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 5,
+    "wow": 8,
+    "margin": 5,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 3,
+    "logistics": 7,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 63
+   },
+   "offer_idea": "Kamini yo'q uyga: olovdek yonadigan namlagich, xona havosi yumshaydi; 2 ta efir moyi sovg'a.",
+   "angles": [
+    "Kaminsiz kamin hissi",
+    "Quruq havoga qarshi",
+    "Kechki dam",
+    "Uyga sovg'a"
+   ],
+   "risks": [
+    "Yangi emas — raqobat ko'p",
+    "Suv to'kilsa buziladi — qaytarish",
+    "Elektr sertifikati kerak"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    }
+   ]
+  },
+  {
+   "name": "Mini 0.5-inch hair straightener",
+   "name_uz": "Kichik (1,3 sm) soch tekislagich",
+   "category": "Go'zallik / soch",
+   "image": null,
+   "why_now": "Noyabr oxirida TikTok Shop'da chiqdi, soch bo'limida 'yangi' (1 700 dona). Kalta soch, chakka va soqol uchun.",
+   "problem": "\"Katta utyug bilan kalta sochimni yoki chakkamni tekislay olmayman.\"",
+   "target_customer": "Ayollar 18–40 kalta sochli, erkaklar ham. Sayohatchilar.",
+   "markets": [
+    "US",
+    "GB",
+    "CA"
+   ],
+   "sell_price_usd": {
+    "min": 19.99,
+    "max": 29.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 3.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-mini-hair-straightener-0.5-inch.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=迷你直发夹板"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 4.0,
+   "margin_usd_est": 11.79,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "RisingTrends 22-dek: 'Wazor 0.5-Inch Plates Mini Hair Straightening' yangi, 1.7K dona; listing raqami (1732280…) noyabr oxiri."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 5,
+    "wow": 6,
+    "margin": 5,
+    "offer": 6,
+    "trust": 6,
+    "fresh": 7,
+    "logistics": 8,
+    "ad_safety": 9,
+    "brand": 5,
+    "total": 62
+   },
+   "offer_idea": "Kalta sochlilarga: kichik plastinka chakka va old sochni ham oladi, sumkaga sig'adi; 1 yil kafolat.",
+   "angles": [
+    "Chakka va kalta soch uchun",
+    "Sumkaga sig'adi",
+    "Sayohatga",
+    "Erkaklar soqoli uchun ham"
+   ],
+   "risks": [
+    "Vilka turlari: UK/EU/AU har xil",
+    "Elektr sertifikati",
+    "Qizib ketsa shikoyat"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "RisingTrends: TikTok viral tovarlar (22-dek)",
+     "url": "https://www.risingtrends.co/blog/viral-tiktok-products"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://www.tiktok.com/shop/pdp/1732280180997329507"
+    }
+   ]
+  },
+  {
+   "name": "Matching friends pajama sets (Galentine's)",
+   "name_uz": "Do'stlar uchun bir xil pijama to'plami",
+   "category": "Kiyim / sovg'a",
+   "image": null,
+   "why_now": "Pinterest 2027: 'matching pjs for friends' +340%. 13-fevral 'Galentine's Day' — dugonalar bir-biriga sovg'a qiladi.",
+   "problem": "\"Dugonalarim bilan uyda yig'ilamiz, birga suratga tushgani bir xil narsa yo'q.\"",
+   "target_customer": "Ayollar 18–35, dugonalar guruhi. Bir kishi 3–4 tasini birdan oladi.",
+   "markets": [
+    "US",
+    "GB",
+    "CA",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 35.0,
+    "max": 55.0
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 8.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-matching-pajama-set-satin.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=睡衣套装 闺蜜"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 6.0,
+   "margin_usd_est": 18.9,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-08",
+    "is_new": true,
+    "evidence": "Pinterest Predicts 2027 'Slumber Squads': 'matching pjs for friends' +340%, 'movie marathon' +95% (Pinboostr). FashionUnited 8-dek: 'kattalar uchun pijama kechasi'."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 3,
+    "wow": 5,
+    "margin": 6,
+    "offer": 8,
+    "trust": 6,
+    "fresh": 8,
+    "logistics": 4,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 61
+   },
+   "offer_idea": "Dugonalar guruhiga: 3 ta pijama olsangiz 4-chisi yarim narxda, ismlar kashta bilan; Galentine's'gacha yetkazamiz.",
+   "angles": [
+    "Dugonalar bilan birga surat",
+    "Galentine's sovg'asi",
+    "Ismli kashta — shaxsiy",
+    "Guruh chegirmasi"
+   ],
+   "risks": [
+    "O'lchamlar — qaytarish",
+    "Kashta qo'shsa vaqt cho'ziladi",
+    "Fevraldan keyin talab tushadi"
+   ],
+   "halal_note": "Uzun yengli, uzun shimli yopiq to'plamlarni tanlang.",
+   "sources": [
+    {
+     "title": "Pinboostr: Pinterest Predicts 2027, 21 trend",
+     "url": "https://pinboostr.com/pinterest-trends-2027/"
+    },
+    {
+     "title": "FashionUnited: Pinterest Predicts 2027 (8-dek)",
+     "url": "https://fashionunited.uk/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120891760"
+    }
+   ]
+  },
+  {
+   "name": "Dangling waist chain (body jewelry)",
+   "name_uz": "Bel zanjiri (taqinchoq)",
+   "category": "Taqinchoq",
+   "image": null,
+   "why_now": "Pinterest 2027 'Back Story' trendi: 'dangling waist chain' saqlashlari +260%, 'waist bead designs' +435%.",
+   "problem": "\"Oddiy ko'ylakka bir narsa qo'shib, boshqacha ko'rinmoqchiman.\"",
+   "target_customer": "Ayollar 18–35. Konsert, bayram, ta'til uchun.",
+   "markets": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 15.0,
+    "max": 30.0
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-waist-chain.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=腰链"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.0,
+   "margin_usd_est": 10.1,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-08",
+    "is_new": true,
+    "evidence": "FashionUnited 8-dek: 'dangling waist chain' +260%. Pinboostr: 'waist bead designs' +435%, 'hip accessories' +105%."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 2,
+    "wow": 6,
+    "margin": 5,
+    "offer": 6,
+    "trust": 6,
+    "fresh": 9,
+    "logistics": 9,
+    "ad_safety": 7,
+    "brand": 6,
+    "total": 61
+   },
+   "offer_idea": "Konsert va ta'tilga boradigan qizlarga: sozlanadigan bel zanjiri, zanglamaydi; 2 dona olsangiz sovg'a qutisi bepul.",
+   "angles": [
+    "Oddiy kiyimni o'zgartiradi",
+    "Konsert obrazi",
+    "Yengil sovg'a",
+    "Zanglamaydi"
+   ],
+   "risks": [
+    "Reklamada ochiq tana ko'rsatilsa Meta cheklaydi",
+    "Arzon — foyda kam",
+    "Yozga yaqin kuchayadi"
+   ],
+   "halal_note": "Odatda ochiq kiyim bilan ko'rsatiladi. Agar sotsangiz — ko'ylak yoki kurtka ustidan taqib ko'rsating. Shubha bo'lsa, o'tkazib yuboring.",
+   "sources": [
+    {
+     "title": "FashionUnited: Pinterest Predicts 2027 (8-dek)",
+     "url": "https://fashionunited.uk/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120891760"
+    },
+    {
+     "title": "Pinboostr: Pinterest Predicts 2027, 21 trend",
+     "url": "https://pinboostr.com/pinterest-trends-2027/"
+    }
+   ]
+  }
+ ],
+ "problem_products": [
+  {
+   "name": "Kids wireless earbuds with volume limit",
+   "name_uz": "Bolalar uchun ovozi cheklangan simsiz quloqchin",
+   "category": "Bolalar / texnika",
+   "image": null,
+   "why_now": "Rojdestvoda bolalarga planshet sovg'a qilindi — endi quloqchin kerak. TikTok Shop'da noyabrda chiqqan MOKATA bolalar quloqchini 12 000 dona sotildi.",
+   "problem": "\"Bolam quloqchinda ovozni baland qo'yadi, qulog'iga zarar beradi deb qo'rqaman.\"",
+   "target_customer": "Ota-onalar 28–45, bolalari 4–12 yosh. Oluvchi ota-ona, ishlatuvchi bola.",
+   "markets": [
+    "US",
+    "GB",
+    "CA",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 19.99,
+    "max": 29.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 4.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-kids-wireless-earbuds-volume-limit.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=儿童蓝牙耳机 限音"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.5,
+   "margin_usd_est": 11.29,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "RisingTrends 22-dek: 'MOKATA Children's Wireless In-Ear Earbuds' telefon bo'limida yangi, 12K dona; listing raqami (1731618…) noyabr. JB Hi-Fi'da 'Mokipods' ham sotiladi."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 7,
+    "wow": 5,
+    "margin": 5,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 7,
+    "logistics": 8,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 66
+   },
+   "offer_idea": "Planshetli bolalar ota-onasiga: ovoz 85 dB dan oshmaydi, kichik quloqqa mos; 30 kunda yoqmasa pul qaytadi.",
+   "angles": [
+    "Bolaning qulog'ini asraydi",
+    "Mashinada va samolyotda tinchlik",
+    "Yangi planshetga qo'shimcha",
+    "Kichik quloqqa mos"
+   ],
+   "risks": [
+    "Batareyali",
+    "Sifat past bo'lsa tez buziladi",
+    "Bolalar mahsuloti talablari (CPSC, CE)",
+    "'Eshitishni davolaydi' demang"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "RisingTrends: TikTok viral tovarlar (22-dek)",
+     "url": "https://www.risingtrends.co/blog/viral-tiktok-products"
+    },
+    {
+     "title": "TikTok Shop listing",
+     "url": "https://www.tiktok.com/shop/pdp/1731618254815597159"
+    },
+    {
+     "title": "JB Hi-Fi: Mokipods (ovozi cheklangan)",
+     "url": "https://www.jbhifi.com.au/products/mokipods-mini-tws-volume-limited-in-ear-headphones-for-kids-white"
+    }
+   ]
+  },
+  {
+   "name": "USB rechargeable heated scarf",
+   "name_uz": "Isitiladigan sharf (USB, quvvat banki bilan)",
+   "category": "Kiyim / qish",
+   "image": null,
+   "why_now": "Sovuq kuchaydi: bugun Google Trends'da Kanadada qor bo'roni, UKda 'seshanba qor yog'adigan joylar', Germaniyada 'kalt' qidirilmoqda. Isitiladigan sharf TikTok qishki gadjetlar ro'yxatida.",
+   "problem": "\"Bekatda turganda bo'ynim muzlab ketadi, oddiy sharf yordam bermaydi.\"",
+   "target_customer": "Ayollar 30–60, piyoda yuradiganlar. Ota-onaga sovg'a.",
+   "markets": [
+    "CA",
+    "US",
+    "GB",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 29.99,
+    "max": 39.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 5.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-heated-scarf-usb.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=USB发热围巾"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 4.0,
+   "margin_usd_est": 19.19,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek ro'yxatida. Walmart'da ko'p sotuvchi bor — tovar yangi emas, lekin hozir mavsum."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 7,
+    "wow": 7,
+    "margin": 6,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 4,
+    "logistics": 8,
+    "ad_safety": 8,
+    "brand": 6,
+    "total": 65
+   },
+   "offer_idea": "Bekatda kutadiganlarga: tugmani bossangiz 30 soniyada bo'yin isiydi, 3 xil issiqlik; ota-onaga sovg'a qutisida.",
+   "angles": [
+    "30 soniyada issiq",
+    "Oddiy sharfdek ko'rinadi",
+    "Keksa ota-onaga sovg'a",
+    "Qishki ishga boradiganlar uchun"
+   ],
+   "risks": [
+    "'Bo'yin og'rig'ini davolaydi' demang",
+    "Quvvat banki alohida — batareya liniyasi",
+    "Fevraldan keyin talab tushadi"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    },
+    {
+     "title": "Walmart: isitiladigan sharflar",
+     "url": "https://www.walmart.com/ip/Heated-Scarf-for-Women-Men-USB-Heating-Scarf-Long-Shawl-Warm-Winter-Electric-Heated-Neck-Warmer-Neck-Heating-Pad-Scarves-Cape-Tan/2669542723"
+    }
+   ]
+  },
+  {
+   "name": "Portable mini dehumidifier (condensation & mould)",
+   "name_uz": "Kichik namlik yutgich (deraza terlashi va mog'orga qarshi)",
+   "category": "Uy",
+   "image": null,
+   "why_now": "UKda qishda deraza terlaydi, devorda mog'or chiqadi, kir qurimaydi. TikTok qishki gadjetlar ro'yxatida £41.99 narxda.",
+   "problem": "\"Har kuni ertalab deraza ho'l, burchakda qora mog'or chiqyapti. Ijaradagi uyim.\"",
+   "target_customer": "Ijarada yashovchilar 22–45, UK, Niderlandiya, Germaniya. O'zi uchun.",
+   "markets": [
+    "GB",
+    "NL",
+    "DE",
+    "IE"
+   ],
+   "sell_price_usd": {
+    "min": 45.0,
+    "max": 60.0
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 10.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-mini-dehumidifier.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=迷你除湿机 家用"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 9.0,
+   "margin_usd_est": 23.3,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek: 'Portable Mini Dehumidifier' £41.99. Argos, Currys'da kichik namlik yutgichlar bor — tovar yangi emas, mavsumiy og'riq."
+   },
+   "scores": {
+    "demand": 7,
+    "problem": 8,
+    "wow": 6,
+    "margin": 6,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 3,
+    "logistics": 5,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 64
+   },
+   "offer_idea": "Ijaradagi uyda yashovchilarga: tunda 500 ml suv yig'adi, ertalab deraza quruq; 1 yil kafolat, UK vilkasi bilan.",
+   "angles": [
+    "Ertalab ho'l deraza yo'q",
+    "Mog'or hidi yo'qoladi",
+    "Kir tezroq quriydi",
+    "Shovqinsiz, yotoqxonaga"
+   ],
+   "risks": [
+    "Og'irroq va katta — yetkazish qimmat",
+    "UKCA/CE elektr sertifikati shart",
+    "Kichik model katta xonaga yetmaydi — shikoyat"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    },
+    {
+     "title": "T3: Pro Breeze 500 ml mini namlik yutgich sharhi",
+     "url": "https://t3.com/reviews/pro-breeze-500-ml-compact-mini-dehumidifier-review"
+    }
+   ]
+  },
+  {
+   "name": "USB mug warmer (desk)",
+   "name_uz": "Stol ustidagi krujka isitgich (USB)",
+   "category": "Ofis / uy",
+   "image": null,
+   "why_now": "Yanvarda hamma ishga qaytadi. TikTok'da 'office desk gadgets' qidiruvi 7 kunda +169%. Krujka isitgich qishki gadjetlar ro'yxatida.",
+   "problem": "\"Choyimni quyaman, ishga berilib ketaman — ichishga kelganda sovib qolgan bo'ladi.\"",
+   "target_customer": "Ofis va uyda ishlaydiganlar 22–55. Hamkasbga sovg'a.",
+   "markets": [
+    "US",
+    "GB",
+    "CA",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 24.99,
+    "max": 34.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 3.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-usb-mug-warmer.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=USB恒温杯垫"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 4.0,
+   "margin_usd_est": 16.49,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek ro'yxatida. TokConnect 25-dek: 'Desk gadgets that boost office fun' qidiruvi +169%. Tovar o'zi yangi emas."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 5,
+    "wow": 6,
+    "margin": 6,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 3,
+    "logistics": 8,
+    "ad_safety": 10,
+    "brand": 6,
+    "total": 64
+   },
+   "offer_idea": "Kompyuterda ishlaydiganlarga: choy soatlab issiq turadi, krujkani olsangiz o'zi o'chadi; krujka bilan to'plam.",
+   "angles": [
+    "Choy doim issiq",
+    "Ishga qaytish sovg'asi",
+    "Krujka + isitgich to'plami",
+    "Stolni chiroyli qiladi"
+   ],
+   "risks": [
+    "Arzon analoglari ko'p",
+    "Elektr sertifikati",
+    "Faqat tekis tagli krujka bilan ishlaydi"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    },
+    {
+     "title": "TokConnect: TikTok qidiruv trendlari (25-dek)",
+     "url": "https://tokconnect.com/trends/products/"
+    }
+   ]
+  },
+  {
+   "name": "Pet toothpaste (nano-hydroxyapatite)",
+   "name_uz": "Uy hayvonlari uchun tish pastasi (nano-gidroksiapatit)",
+   "category": "Uy hayvonlari",
+   "image": null,
+   "why_now": "TikTok Shop'da CEELIKE nano-gidroksiapatit pastasi 1–16-dekabrda 49 356 dona sotildi (+183%). AdMapix uni 'Pet Supplies' bo'limida ko'rsatadi.",
+   "problem": "\"Itimning og'zidan yomon hid keladi, yonimga kelsa yuzimni burib olaman.\"",
+   "target_customer": "It va mushuk egalari 25–55, ayollar ko'proq. Har oy qayta oladi.",
+   "markets": [
+    "US",
+    "CA",
+    "GB",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 15.99,
+    "max": 24.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.5,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-pet-toothpaste-dog.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=宠物牙膏 狗"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.5,
+   "margin_usd_est": 10.03,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": true,
+    "evidence": "Deviantly: 1–16-dekabr 49 356 dona, +183%. AdMapix: 7 kunda 22 994 dona, 'Pet Supplies'. Diqqat: CEELIKE'ning boshqa listinglari odamlar uchun — bu listing aniq hayvon uchunmi, o'zingiz tekshiring. Chewy'da Arterra nano-HA it pastasi ham bor."
+   },
+   "scores": {
+    "demand": 7,
+    "problem": 7,
+    "wow": 4,
+    "margin": 4,
+    "offer": 7,
+    "trust": 5,
+    "fresh": 6,
+    "logistics": 7,
+    "ad_safety": 7,
+    "brand": 9,
+    "total": 63
+   },
+   "offer_idea": "Iti yonida yotadigan egalarga: 2 haftada og'iz hidi kamayadi, cho'tkasiz ham ishlatsa bo'ladi; obuna bo'lsangiz har oy 20% arzon.",
+   "angles": [
+    "Iti bilan yaqin bo'lish",
+    "Veterinarda tish tozalash qimmat",
+    "Cho'tkasiz usul",
+    "Har oy qayta xarid — obuna"
+   ],
+   "risks": [
+    "Tibbiy va'da bermang ('davolaydi' emas, 'og'iz hidini kamaytiradi')",
+    "Pasta — ba'zi liniyalar suyuqlikni olmaydi",
+    "Listing hayvon uchun ekanini tekshiring"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "Deviantly: TikTok Shop, 1–16-dekabr sotuvlari",
+     "url": "https://deviantly.ai/trending/events/christmas-gifts/2026"
+    },
+    {
+     "title": "AdMapix: TikTok Shop AQSh, dekabr 2026",
+     "url": "https://www.admapix.com/tiktok-shop/reports/2026-12"
+    },
+    {
+     "title": "Chewy: Arterra nano-HA it pastasi",
+     "url": "https://www.chewy.com/arterra-pet-science-peanut-butter/dp/1502958"
+    }
+   ]
+  },
+  {
+   "name": "Rechargeable heated socks",
+   "name_uz": "Zaryadlanadigan isitiladigan paypoq",
+   "category": "Kiyim / qish",
+   "image": null,
+   "why_now": "Kanada va AQShda qor bo'roni. TikTok qishki gadjetlar ro'yxatida £24.19. Ishlaydigan joyda tik turadiganlar uchun.",
+   "problem": "\"Kun bo'yi tashqarida ishlayman, oyog'im muzlab, his qilmay qolaman.\"",
+   "target_customer": "Erkaklar 25–60 — qurilish ishchilari, kuryerlar, ko'p yuradiganlar. Sovg'a.",
+   "markets": [
+    "CA",
+    "US",
+    "GB"
+   ],
+   "sell_price_usd": {
+    "min": 39.99,
+    "max": 54.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 9.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-heated-socks-rechargeable.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=充电发热袜"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 5.0,
+   "margin_usd_est": 23.59,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek ro'yxatida. 22-dekabrda isitiladigan patak (insole) bergan edik — bu boshqa tovar: botinkaga emas, paypoqqa. Yangi emas."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 8,
+    "wow": 6,
+    "margin": 7,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 3,
+    "logistics": 5,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 63
+   },
+   "offer_idea": "Tashqarida ishlaydiganlarga: 3 xil issiqlik, 8 soatgacha; muzlagan oyoq yo'q, 1 yil kafolat.",
+   "angles": [
+    "8 soat issiq oyoq",
+    "Tashqi ishchilarga",
+    "Erga/otaga sovg'a",
+    "Har qanday botinka bilan"
+   ],
+   "risks": [
+    "O'lcham va batareya",
+    "Yuvishda buzilishi mumkin — qaytarish",
+    "Narxi baland — ishonch kerak"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    }
+   ]
+  },
+  {
+   "name": "Rechargeable heated gloves",
+   "name_uz": "Zaryadlanadigan isitiladigan qo'lqop",
+   "category": "Kiyim / qish",
+   "image": null,
+   "why_now": "Qor va sovuq davom etmoqda (Google Trends: CA qor bo'roni 1000+, GB qor 2000+). TikTok qishki gadjetlar ro'yxatida.",
+   "problem": "\"Velosipedda yoki itni sayr qildirganda barmoqlarim muzlab, telefonni ham ushlay olmayman.\"",
+   "target_customer": "Erkak va ayollar 25–60, it egalari, velosipedchilar. Sovg'a.",
+   "markets": [
+    "CA",
+    "US",
+    "GB",
+    "DE"
+   ],
+   "sell_price_usd": {
+    "min": 34.99,
+    "max": 49.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 8.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-heated-gloves-rechargeable.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=充电发热手套"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 5.0,
+   "margin_usd_est": 19.89,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek: 'Rechargeable Heated Gloves' £12.88. Yangi emas — mavsumiy."
+   },
+   "scores": {
+    "demand": 6,
+    "problem": 8,
+    "wow": 6,
+    "margin": 6,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 3,
+    "logistics": 5,
+    "ad_safety": 9,
+    "brand": 6,
+    "total": 62
+   },
+   "offer_idea": "Itini ertalab sayr qildiradiganlarga: 3 xil issiqlik, sensorli barmoq bilan telefon ishlaydi; 1 yil kafolat.",
+   "angles": [
+    "Barmoq muzlamaydi",
+    "Telefonni yechmasdan ishlatish",
+    "It egalari uchun",
+    "Sovg'a"
+   ],
+   "risks": [
+    "O'lchamlar",
+    "Batareya liniyasi",
+    "Raqobat ko'p"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    }
+   ]
+  },
+  {
+   "name": "Memory foam seat cushion",
+   "name_uz": "Xotirali ko'pikli o'rindiq yostig'i",
+   "category": "Ofis / uy",
+   "image": null,
+   "why_now": "Yanvarda ishga qaytish. TikTok Shop'da Xkopefan yostig'i 7 kunda 2 411 dona sotildi (noyabrda chiqqan listing).",
+   "problem": "\"Kun bo'yi o'tiraman, kechga borib dumg'azam va belim og'riydi.\"",
+   "target_customer": "Ofis xodimlari, haydovchilar 25–60. O'zi uchun.",
+   "markets": [
+    "US",
+    "CA",
+    "GB",
+    "AU"
+   ],
+   "sell_price_usd": {
+    "min": 29.99,
+    "max": 39.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 5.0,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-memory-foam-seat-cushion.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=记忆棉坐垫"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 7.0,
+   "margin_usd_est": 16.19,
+   "ads": {
+    "verdict": "organik",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": null,
+    "is_new": false,
+    "evidence": "AdMapix dekabr: 'Xkopefan Non-Slip Memory Foam Deep Seat Cushion' 7 kunda 2 411 dona; listing raqami (1731854…) noyabr. Tovar turi yangi emas (2024 da ham Movers & Shakers'da bo'lgan)."
+   },
+   "scores": {
+    "demand": 7,
+    "problem": 7,
+    "wow": 4,
+    "margin": 5,
+    "offer": 7,
+    "trust": 7,
+    "fresh": 5,
+    "logistics": 5,
+    "ad_safety": 8,
+    "brand": 7,
+    "total": 62
+   },
+   "offer_idea": "Kun bo'yi o'tirib ishlaydiganlarga: 8 soat o'tirsangiz ham qulay, sirpanmaydi; 30 kun sinab ko'ring, yoqmasa qaytaring.",
+   "angles": [
+    "8 soat qulay o'tirish",
+    "Mashinada ham",
+    "Ishga qaytish uchun",
+    "Yuviladigan jild"
+   ],
+   "risks": [
+    "Katta hajm — yetkazish qimmat",
+    "'Bel og'rig'ini davolaydi' demang",
+    "Ko'pik sifati past bo'lsa tez yassilanadi"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "AdMapix: TikTok Shop AQSh, dekabr 2026",
+     "url": "https://www.admapix.com/tiktok-shop/reports/2026-12"
+    }
+   ]
+  },
+  {
+   "name": "Bluetooth beanie with LED light",
+   "name_uz": "Bluetooth quloqchinli va chiroqli shapka",
+   "category": "Kiyim / qish",
+   "image": null,
+   "why_now": "Qishda yuguruvchilar va it egalari qorong'ida yuradi. TikTok qishki gadjetlar ro'yxatida.",
+   "problem": "\"Qishda yugurganda quloqchin tushib ketadi, qulog'im muzlaydi, qorong'ida meni ko'rishmaydi.\"",
+   "target_customer": "Erkaklar 18–45, yuguruvchilar, it egalari. Sovg'a.",
+   "markets": [
+    "US",
+    "CA",
+    "GB"
+   ],
+   "sell_price_usd": {
+    "min": 24.99,
+    "max": 34.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 3.5,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-bluetooth-beanie-led.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=蓝牙帽子 LED灯"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 4.0,
+   "margin_usd_est": 15.99,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek ro'yxatida. Walmart'da ko'p sotuvchi — yangi emas."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 6,
+    "wow": 6,
+    "margin": 6,
+    "offer": 7,
+    "trust": 6,
+    "fresh": 3,
+    "logistics": 8,
+    "ad_safety": 10,
+    "brand": 5,
+    "total": 62
+   },
+   "offer_idea": "Ertalab qorong'ida yuguradiganlarga: shapkada musiqa va old chiroq, quloq issiq; yuviladi (elektronika chiqariladi).",
+   "angles": [
+    "Quloqchin tushmaydi",
+    "Qorong'ida ko'rinasiz",
+    "Qo'lingiz bo'sh",
+    "Sovg'a"
+   ],
+   "risks": [
+    "Yangi emas, arzon analoglar ko'p",
+    "Batareya",
+    "Ovoz sifati past bo'lsa shikoyat"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    }
+   ]
+  },
+  {
+   "name": "Ice scraper mitt (warm glove + scraper)",
+   "name_uz": "Qo'lqopli muz qirg'ich",
+   "category": "Avto / qish",
+   "image": null,
+   "why_now": "Kanada, AQSh va UKda qor yog'moqda (Google Trends bugun). Arzon, impuls xarid — to'plamga yaxshi qo'shimcha.",
+   "problem": "\"Har kuni ertalab oynani qirib, qo'lim muzlab qoladi.\"",
+   "target_customer": "Haydovchilar 25–65, sovuq hududlar. O'zi uchun.",
+   "markets": [
+    "CA",
+    "US",
+    "GB"
+   ],
+   "sell_price_usd": {
+    "min": 14.99,
+    "max": 19.99
+   },
+   "china_price": {
+    "aliexpress_usd": null,
+    "agent_1688_usd": 1.5,
+    "is_estimate": true,
+    "links": [
+     {
+      "title": "AliExpress qidiruv",
+      "url": "https://www.aliexpress.com/w/wholesale-ice-scraper-mitt.html"
+     },
+     {
+      "title": "1688 qidiruv (kirish kerak)",
+      "url": "https://s.1688.com/selloffer/offer_search.htm?keywords=除冰铲 手套"
+     }
+    ]
+   },
+   "videos": [],
+   "shipping_usd_est": 3.5,
+   "margin_usd_est": 9.09,
+   "ads": {
+    "verdict": "noma'lum",
+    "running": null,
+    "total_ads": null,
+    "first_seen": null,
+    "days_active": null,
+    "advertisers": null,
+    "links": []
+   },
+   "organic": {
+    "reels_found": null,
+    "top_views": null,
+    "accounts": [],
+    "posts_per_day_est": null,
+    "links": []
+   },
+   "freshness": {
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "evidence": "TechSpy 3-dek ro'yxatida £0.99. Yangi emas. Yolg'iz emas, to'plamda sotish kerak (16-dekabrdagi oyna g'ilofi bilan)."
+   },
+   "scores": {
+    "demand": 5,
+    "problem": 7,
+    "wow": 5,
+    "margin": 3,
+    "offer": 6,
+    "trust": 6,
+    "fresh": 3,
+    "logistics": 9,
+    "ad_safety": 10,
+    "brand": 4,
+    "total": 58
+   },
+   "offer_idea": "Ertalab mashinasi muzlaydiganlarga: qo'lqop ichida qo'l issiq, 1 daqiqada oyna toza; oyna g'ilofi bilan to'plamda chegirma.",
+   "angles": [
+    "Qo'l muzlamaydi",
+    "1 daqiqada toza oyna",
+    "To'plam: g'ilof + qirg'ich",
+    "Kichik sovg'a"
+   ],
+   "risks": [
+    "Juda arzon — yolg'iz sotsangiz foyda yo'q",
+    "Raqobat ko'p",
+    "Qor tugasa talab yo'q"
+   ],
+   "halal_note": null,
+   "sources": [
+    {
+     "title": "TechSpy: 25 ta qishki TikTok gadjet (3-dek)",
+     "url": "https://techspymagazine.com/2026/12/03/25-viral-tiktok-winter-gadgets-that-actually-worth-it/"
+    }
+   ]
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year resolutions (January)",
+   "name_uz": "Yangi yil va \"yangi odatlar\" oyi",
+   "countries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES"
+   ],
+   "official": true,
+   "known_locally": "high",
+   "days_left": 4,
+   "what_people_do": "Yanvar bo'yi sport, tartib, tejash, kitob o'qish kabi odatlar boshlanadi.",
+   "order_deadline_note": "1-yanvarga kech. Lekin yanvar bo'yi sotiladi: reklamani hozir boshlang, tovar 7–20-yanvarda yetadi.",
+   "product_ideas": [
+    {
+     "name": "Aqlli xula-xup",
+     "why": "Uyda sport",
+     "price_range": "$30–40"
+    },
+    {
+     "name": "Pul yig'ish qutisi",
+     "why": "Tejash",
+     "price_range": "$20–30"
+    },
+    {
+     "name": "Kitob chirog'i",
+     "why": "Ko'proq o'qish",
+     "price_range": "$35–60"
+    },
+    {
+     "name": "Mashq lentalari",
+     "why": "Uyda mashq",
+     "price_range": "$15–30"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "name": "Blue Monday (UK) / MLK Day (US)",
+   "name_uz": "\"Ko'k dushanba\" (UK) / Martin Lyuter King kuni (AQSh)",
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 21,
+   "what_people_do": "UKda \"yilning eng g'amgin kuni\" deyiladi — o'ziga kichik sovg'a, uyda dam olish. AQShda dam olish kuni va chegirmalar.",
+   "order_deadline_note": "Reklama 1–3-yanvardan boshlansin.",
+   "product_ideas": [
+    {
+     "name": "Dush chirog'i",
+     "why": "Uyda SPA",
+     "price_range": "$30–40"
+    },
+    {
+     "name": "Isitiladigan ko'z niqobi",
+     "why": "Dam olish",
+     "price_range": "$20–35"
+    },
+    {
+     "name": "Squishy to'plam",
+     "why": "Stressga",
+     "price_range": "$15–25"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Australia Day",
+   "name_uz": "Avstraliya kuni",
+   "countries": [
+    "AU"
+   ],
+   "official": true,
+   "known_locally": "high",
+   "days_left": 29,
+   "what_people_do": "Yoz! Plyaj, mangal, hovlida dam olish. Ba'zi joylarda maktabga qaytish (yanvar oxiri).",
+   "order_deadline_note": "AUga yetkazish uzoqroq: reklama 1-yanvargacha boshlansin, 10-yanvardan keyin kech. 4 kun qoldi.",
+   "product_ideas": [
+    {
+     "name": "Simsiz yuvish to'pponchasi",
+     "why": "Mashina va hovli",
+     "price_range": "$60–90"
+    },
+    {
+     "name": "Plyaj soyaboni",
+     "why": "Plyaj",
+     "price_range": "$40–70"
+    },
+    {
+     "name": "Maktab tushlik qutisi",
+     "why": "Maktabga qaytish",
+     "price_range": "$20–35"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Lunar New Year (Year of the Goat)",
+   "name_uz": "Xitoy yangi yili",
+   "countries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 40,
+   "what_people_do": "Osiyolik oilalar qizil buyumlar, sovg'a qilishadi. MUHIM: Xitoy zavodlari ~30-yanvardan 20-fevralgacha sekin ishlaydi.",
+   "order_deadline_note": "Valentin va 7-mart uchun tovarni 25-yanvargacha buyurtma qiling — keyin yetkazish to'xtaydi.",
+   "product_ideas": [
+    {
+     "name": "Qizil bilakuzuk",
+     "why": "Omad belgisi",
+     "price_range": "$15–25"
+    },
+    {
+     "name": "Qizil fonar chiroq",
+     "why": "Uy bezagi",
+     "price_range": "$20–35"
+    },
+    {
+     "name": "Choy to'plami idishi",
+     "why": "Sovg'a",
+     "price_range": "$25–45"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "name": "Ramadan begins (approx.)",
+   "name_uz": "Ramazon boshlanishi (taxminan)",
+   "countries": [
+    "GB",
+    "DE",
+    "FR",
+    "NL",
+    "US",
+    "CA",
+    "AU"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 42,
+   "what_people_do": "Musulmon oilalar uy bezagi, iftor idishlari, oy-yulduz chiroqlari oladi. Eid al-Fitr ~9–10-mart.",
+   "order_deadline_note": "Ramazon bezaklari uchun reklama 10-yanvardan. Eid sovg'alari uchun fevral boshigacha.",
+   "product_ideas": [
+    {
+     "name": "Oy-yulduz LED chiroq",
+     "why": "Uy bezagi",
+     "price_range": "$20–40"
+    },
+    {
+     "name": "Xurmo idishi",
+     "why": "Iftor",
+     "price_range": "$20–35"
+    },
+    {
+     "name": "Ramazon kalendari (bolalar)",
+     "why": "Bolalarga",
+     "price_range": "$25–40"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "name": "Mardi Gras / Pancake Day / Karneval",
+   "name_uz": "Mardi Gras (AQSh), Pancake Day (UK), Karneval (DE)",
+   "countries": [
+    "US",
+    "GB",
+    "DE",
+    "NL",
+    "FR"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 43,
+   "what_people_do": "AQSh va Germaniyada kostyum, bezak; UKda krep (blin) pishiriladi.",
+   "order_deadline_note": "Reklama 15-yanvargacha boshlansin.",
+   "product_ideas": [
+    {
+     "name": "Krep tovasi / qolip",
+     "why": "Pancake Day",
+     "price_range": "$20–35"
+    },
+    {
+     "name": "Kostyum aksessuari",
+     "why": "Karneval",
+     "price_range": "$15–30"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "name": "Valentine's Day (+ Super Bowl LXI same day)",
+   "name_uz": "Sevishganlar kuni (shu kuni Super Bowl ham)",
+   "countries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES"
+   ],
+   "official": false,
+   "known_locally": "high",
+   "days_left": 48,
+   "what_people_do": "Juftliklar sovg'a, gul, kechki ovqat. Bu yil Super Bowl ham 14-fevralda — erkaklar uchun o'yin kechasi tovarlari.",
+   "order_deadline_note": "Xitoydan: reklama 5–10-yanvardan boshlansin, buyurtma 1-fevralgacha. Xitoy yangi yili sababli tovarni 25-yanvargacha oling.",
+   "product_ideas": [
+    {
+     "name": "Yozuvli akril yurak",
+     "why": "Shaxsiy sovg'a",
+     "price_range": "$25–35"
+    },
+    {
+     "name": "Ism harfli bilakuzuk",
+     "why": "Arzon sovg'a",
+     "price_range": "$20–30"
+    },
+    {
+     "name": "Kitob chirog'i",
+     "why": "Kitobxon sevgiliga",
+     "price_range": "$35–60"
+    },
+    {
+     "name": "Proyeksiya o'yini",
+     "why": "Juftlik o'yin kechasi",
+     "price_range": "$70–90"
+    },
+    {
+     "name": "Dugonalar uchun bir xil pijama",
+     "why": "13-fevral Galentine's Day",
+     "price_range": "$35–55"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "name": "Presidents' Day (US) / Family Day (CA)",
+   "name_uz": "Prezidentlar kuni (AQSh) / Oila kuni (Kanada)",
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "official": true,
+   "known_locally": "high",
+   "days_left": 49,
+   "what_people_do": "Uzun dam olish, katta chegirmalar, oila bilan vaqt.",
+   "order_deadline_note": "Valentin bilan bir vaqtda — o'sha reklamani 15-fevralgacha davom ettiring.",
+   "product_ideas": [
+    {
+     "name": "Proyeksiya otish o'yini",
+     "why": "Oila o'yini",
+     "price_range": "$70–90"
+    },
+    {
+     "name": "Simsiz yuvish to'pponchasi",
+     "why": "Chegirmada",
+     "price_range": "$60–90"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "name": "Mothering Sunday (UK)",
+   "name_uz": "Onalar kuni (Buyuk Britaniya)",
+   "countries": [
+    "GB"
+   ],
+   "official": false,
+   "known_locally": "high",
+   "days_left": 69,
+   "what_people_do": "UKda onalarga gul, taqinchoq, shaxsiy sovg'a beriladi. AQSh onalar kuni mayda — chalkashtirmang.",
+   "order_deadline_note": "UKga 8–12 kun: reklama 1–5-fevraldan, buyurtma 22-fevralgacha.",
+   "product_ideas": [
+    {
+     "name": "Ism harfli bilakuzuk",
+     "why": "Onaga",
+     "price_range": "$20–30"
+    },
+    {
+     "name": "Yozuvli akril taxtacha",
+     "why": "Esdalik",
+     "price_range": "$25–35"
+    },
+    {
+     "name": "Isitiladigan massaj yostiq",
+     "why": "Dam olish",
+     "price_range": "$35–60"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "name": "International Women's Day",
+   "name_uz": "Xalqaro xotin-qizlar kuni",
+   "countries": [
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES",
+    "GB"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 70,
+   "what_people_do": "Germaniyada (Berlin) dam olish kuni, Yevropada gul va kichik sovg'a.",
+   "order_deadline_note": "Reklama fevral boshidan, buyurtma 25-fevralgacha.",
+   "product_ideas": [
+    {
+     "name": "Taqinchoq",
+     "why": "Kichik sovg'a",
+     "price_range": "$20–30"
+    },
+    {
+     "name": "Dush chirog'i",
+     "why": "O'zi uchun",
+     "price_range": "$30–40"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "name": "Eid al-Fitr (approx.)",
+   "name_uz": "Ramazon hayiti (taxminan)",
+   "countries": [
+    "GB",
+    "DE",
+    "FR",
+    "NL",
+    "US",
+    "CA",
+    "AU"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 71,
+   "what_people_do": "Yangi kiyim, bolalarga sovg'a, uy bezagi, mehmon kutish.",
+   "order_deadline_note": "Reklama 1-fevraldan, buyurtma 25-fevralgacha. Sana oyga qarab 1 kun surilishi mumkin.",
+   "product_ideas": [
+    {
+     "name": "Bolalar o'yini",
+     "why": "Hayit sovg'asi",
+     "price_range": "$25–90"
+    },
+    {
+     "name": "Uy bezagi chirog'i",
+     "why": "Mehmonga",
+     "price_range": "$20–40"
+    },
+    {
+     "name": "Taqinchoq",
+     "why": "Ayollarga",
+     "price_range": "$20–30"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "name": "St. Patrick's Day",
+   "name_uz": "Avliyo Patrik kuni",
+   "countries": [
+    "US",
+    "GB",
+    "CA",
+    "AU"
+   ],
+   "official": false,
+   "known_locally": "high",
+   "days_left": 79,
+   "what_people_do": "Yashil kiyim, parad, bezak. Ko'p bayram ichimlik bilan o'tadi — faqat kiyim/bezakka e'tibor bering.",
+   "order_deadline_note": "Reklama 10-fevraldan, buyurtma 1-martgacha.",
+   "product_ideas": [
+    {
+     "name": "Yashil aksessuar",
+     "why": "Bayram kiyimi",
+     "price_range": "$10–25"
+    },
+    {
+     "name": "Yashil LED bezak",
+     "why": "Uy bezagi",
+     "price_range": "$15–30"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "name": "First day of spring / spring cleaning",
+   "name_uz": "Bahor boshi — katta tozalash",
+   "countries": [
+    "US",
+    "CA",
+    "GB",
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES"
+   ],
+   "official": false,
+   "known_locally": "medium",
+   "days_left": 82,
+   "what_people_do": "Uy, mashina, hovlini tozalash, shkafni tartiblash.",
+   "order_deadline_note": "Reklama 20-fevraldan boshlansin.",
+   "product_ideas": [
+    {
+     "name": "Simsiz yuvish to'pponchasi",
+     "why": "Mashina, hovli",
+     "price_range": "$60–90"
+    },
+    {
+     "name": "Oyna yog'ini ketkazgich",
+     "why": "Mashina",
+     "price_range": "$20–30"
+    },
+    {
+     "name": "Kepka tozalagich",
+     "why": "Kiyim",
+     "price_range": "$40–60"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Easter Sunday",
+   "name_uz": "Pasxa (Fisih)",
+   "countries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "DE",
+    "FR",
+    "NL",
+    "IT",
+    "ES"
+   ],
+   "official": true,
+   "known_locally": "high",
+   "days_left": 90,
+   "what_people_do": "Bolalarga savat va o'yinchoq sovg'a qilinadi, tuxum qidirish o'yini, oilaviy tushlik, bahor bezaklari. Ko'p davlatda Juma va Dushanba dam olish.",
+   "order_deadline_note": "Reklama 20-fevraldan, buyurtma 15-martgacha. 90 kunlik oynaning chetida.",
+   "product_ideas": [
+    {
+     "name": "Bolalar savati uchun o'yinchoq to'plami",
+     "why": "Bolalarga savat sovg'asi",
+     "price_range": "$20–35"
+    },
+    {
+     "name": "Bahor dasturxon bezagi",
+     "why": "Oilaviy tushlik",
+     "price_range": "$20–40"
+    },
+    {
+     "name": "Tuxum bo'yash / bezash to'plami",
+     "why": "Bolalar bilan mashg'ulot",
+     "price_range": "$15–25"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "tiktok": {
+   "summary": "Bugun TikTok yig'imi yo'q (Apify limiti). Web ma'lumotida eng tez o'sayotgani — rangi teriga moslashadigan CC krem (kuniga ~4 200 dona).",
+   "items": [
+    {
+     "title": "Color-changing CC cream",
+     "title_uz": "Rangi teriga moslashadigan CC krem",
+     "note": "1–16-dekabrda noyabrga nisbatan +1418%. 7 kunda 40 547 dona.",
+     "chips": [
+      "⚡ ~4.2K/kun",
+      "+1418%",
+      "$29.80"
+     ],
+     "price_usd": 29.8,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://shop.tiktok.com/view/product/1732269037800362064",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Butterfly-knot sequin pants",
+     "title_uz": "Payetkali keng shim",
+     "note": "1–16-dekabrda 99 177 dona, +462%. Kiyim — o'lcham xavfi bor.",
+     "chips": [
+      "99K dona",
+      "+462%",
+      "$41.20"
+     ],
+     "price_usd": 41.2,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://shop.tiktok.com/view/product/1731871233417187935",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Pet nano-HA toothpaste",
+     "title_uz": "Hayvonlar tish pastasi",
+     "note": "1–16-dekabrda 49 356 dona, +183%. Hayvon uchun ekanini tekshiring.",
+     "chips": [
+      "49K dona",
+      "+183%",
+      "$15.99"
+     ],
+     "price_usd": 15.99,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://shop.tiktok.com/view/product/1730717861476995960",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Kids wireless earbuds (MOKATA)",
+     "title_uz": "Bolalar quloqchini",
+     "note": "Telefon bo'limida yangi, 12K dona. Rojdestvo planshetlaridan keyin kerak bo'ladi.",
+     "chips": [
+      "12K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1731618254815597159",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Cheese-shaped squishy cube",
+     "title_uz": "Pishloq shaklidagi squishy",
+     "note": "O'yinchoq bo'limida yangi, 19K dona. Squishy'larni oldin bergan edik — to'yinish bor.",
+     "chips": [
+      "19K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1732477910606778452",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "40-piece heatless curlers",
+     "title_uz": "Issiqliksiz soch roliklari",
+     "note": "Soch bo'limida yangi, 4.5K dona. Dekabrda ochilgan listing.",
+     "chips": [
+      "4.5K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1732609044454871230",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Men's fur slide slippers",
+     "title_uz": "Erkaklar mo'ynali shippagi",
+     "note": "Kiyim bo'limida yangi, 3.7K dona. O'lcham bor.",
+     "chips": [
+      "3.7K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1732392688511848740",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Hair gemstone stamper set",
+     "title_uz": "Sochga tosh yopishtirgich",
+     "note": "7 kunda 3 241 dona. Qizlar uchun sovg'a.",
+     "chips": [
+      "3.2K / 7 kun"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.admapix.com/tiktok-shop/product/glitter-diamond-styling-tools-hair-gemstone-styling-set-180-1731495591941083653",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Robot-shaped mini massager",
+     "title_uz": "Robot massajyor",
+     "note": "Fitnes bo'limida yangi, 2.5K dona. Dekabr boshida chiqqan.",
+     "chips": [
+      "2.5K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1732911408383168994",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Mini 0.5\" hair straightener",
+     "title_uz": "Kichik soch tekislagich",
+     "note": "Soch bo'limida yangi, 1.7K dona.",
+     "chips": [
+      "1.7K dona",
+      "yangi"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.tiktok.com/shop/pdp/1732280180997329507",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    }
+   ]
+  },
+  "amazon": {
+   "summary": "Amazon Movers & Shakers sahifasi bugun ochilmadi, yangi (dekabr 2026) ro'yxat maqolasi ham topilmadi. Bo'lim bugun bo'sh — o'ylab topmadik.",
+   "items": []
+  },
+  "aliexpress": {
+   "summary": "AliExpress va 1688 sahifalari ochilmadi. Har bir tovarda qidiruv havolasi bor, narxlar taxmin.",
+   "items": []
+  },
+  "google_trends": {
+   "summary": "27-dekabr ro'yxatida tovar qidiruvi yo'q, lekin hamma joyda qor va sovuq qidirilmoqda — isitiladigan kiyim va avto qish tovarlari uchun yaxshi signal. TikTok qidiruvida 'office desk gadgets' +169%.",
+   "items": [
+    {
+     "title": "areas facing snow tuesday",
+     "title_uz": "UKda qor yog'adigan joylar",
+     "note": "Qor kutilmoqda — muz qirg'ich, isitiladigan qo'lqop.",
+     "chips": [
+      "GB",
+      "2000+"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=areas%20facing%20snow%20tuesday",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "snow storm weather forecast",
+     "title_uz": "Kanadada qor bo'roni",
+     "note": "Isitiladigan paypoq, sharf, muz qirg'ich.",
+     "chips": [
+      "CA",
+      "1000+"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=snow%20storm%20weather%20forecast",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "kalt",
+     "title_uz": "Germaniyada 'sovuq'",
+     "note": "Isitiladigan kiyim, namlagich.",
+     "chips": [
+      "DE",
+      "500+"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=kalt",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "winter storm warnings snow gusts",
+     "title_uz": "AQShda qishki bo'ron ogohlantirishi",
+     "note": "Avto qish to'plami.",
+     "chips": [
+      "US",
+      "200+"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=winter%20storm%20warnings%20snow%20gusts",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Desk gadgets that boost office fun",
+     "title_uz": "Ofis stoli gadjetlari (TikTok qidiruv)",
+     "note": "Yanvarda ishga qaytish — krujka isitgich, stol o'yinchoqlari.",
+     "chips": [
+      "TikTok",
+      "1.1M",
+      "+169%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://tokconnect.com/trends/products/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "car trash can accessories",
+     "title_uz": "Mashina axlat qutisi (TikTok qidiruv)",
+     "note": "22-dekabrda bergan edik — qidiruv hali ham o'smoqda.",
+     "chips": [
+      "TikTok",
+      "1.5M",
+      "+127%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://tokconnect.com/trends/products/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "must have cleaning products",
+     "title_uz": "Tozalash vositalari (TikTok qidiruv)",
+     "note": "Yanvar tozalash mavsumi boshlanmoqda.",
+     "chips": [
+      "TikTok",
+      "310K",
+      "+112%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://tokconnect.com/trends/products/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    }
+   ]
+  },
+  "pinterest": {
+   "summary": "Pinterest 2027 bashorati: bel zanjiri, eshik popugi (mehmonxona uslubidagi xona), dugonalar pijamasi va katak naqsh o'smoqda.",
+   "items": [
+    {
+     "title": "Matching pjs for friends",
+     "title_uz": "Dugonalar uchun bir xil pijama",
+     "note": "Galentine's (13-fevral) uchun mos.",
+     "chips": [
+      "+340%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://pinboostr.com/pinterest-trends-2027/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Waist chain / waist beads",
+     "title_uz": "Bel zanjiri",
+     "note": "'Waist bead designs' +435%, 'dangling waist chain' +260%.",
+     "chips": [
+      "+435%",
+      "+260%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://fashionunited.uk/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120891760",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Door tassel (hotel-like bedroom)",
+     "title_uz": "Eshik popugi",
+     "note": "Arzon — 'mehmonxona xonasi' to'plamida soting.",
+     "chips": [
+      "+215%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://www.idealhome.co.uk/all-rooms/bedroom/pinterest-door-tassel-guest-bedroom-trend-2027",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Jelly plaid nails",
+     "title_uz": "Katak naqshli tirnoq",
+     "note": "Yopishtiriladigan (press-on) tirnoq to'plami g'oyasi.",
+     "chips": [
+      "saqlash +3570%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://fashionunited.uk/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120891760",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Retro tech aesthetic",
+     "title_uz": "Retro texnika uslubi",
+     "note": "Kasseta, CD pleyer uslubidagi gadjetlar.",
+     "chips": [
+      "+190%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://pinboostr.com/pinterest-trends-2027/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Striped rugby shirt outfit",
+     "title_uz": "Chiziqli regbi futbolka",
+     "note": "Kiyim — o'lcham bor.",
+     "chips": [
+      "+185%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://pinboostr.com/pinterest-trends-2027/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    },
+    {
+     "title": "Swans aesthetic",
+     "title_uz": "Oqqush bezaklari",
+     "note": "Uy bezagi, sham, kulon.",
+     "chips": [
+      "+120%"
+     ],
+     "price_usd": null,
+     "china_1688_usd": null,
+     "image": null,
+     "link": "https://pinboostr.com/pinterest-trends-2027/",
+     "link_title": "Ochish",
+     "links": [],
+     "videos": []
+    }
+   ]
+  },
+  "reddit": {
+   "summary": "Reddit ma'lumoti yo'q (yig'uvchi bloklangan, qidiruvda shu haftaning postlari chiqmadi). Bo'lim bugun bo'sh.",
+   "items": []
+  },
+  "competitors": {
+   "summary": "Bugungi yig'im hali yo'q, 27-dekabr ma'lumoti: 13 do'kondan hech biri yangi tovar qo'ymadi. Faqat triptopp.com 13 ta sayohat to'plamining narxini o'zgartirdi: bir qismini arzonlashtirdi (Packing Kit $119.98 → $99.98), bir qismini qimmatlashtirdi (Business Trip Kit $93.99 → $124.98). Bu — to'plam narxini sinab ko'rish: yanvar sayohat mavsumi uchun 'tovar + bepul sovg'a' formati qaysi narxda yaxshi sotilishini tekshirmoqda."
+  }
+ },
+ "notes": [
+  "Bugungi (28-dekabr) Apify ma'lumoti hisobot vaqtida yo'q edi. Instagram, TikTok va reklama 1-yanvargacha bo'lmaydi (Apify oylik limiti).",
+  "Hisobot web tadqiqotga tayangan: TokConnect, Deviantly, AdMapix, RisingTrends (TikTok Shop), Pinterest Predicts 2027, TechSpy.",
+  "1688, AliExpress va Amazon sahifalari ochilmadi. Barcha xitoy narxlari taxmin (is_estimate: true). Kurs: 1 USD = 6.68 CNY (XE), lekin 1688 narxi ko'rinmagani uchun ishlatilmadi.",
+  "Sotuv narxi taxmin bo'lgan tovarlar (aniq raqobatchi narxi topilmadi, o'xshash tovarlar bo'yicha): soch roliklari, robot massajyor, soch toshi to'plami, eshik popugi, pijama, bel zanjiri, namlagich, kichik utyug, bolalar quloqchini, sharf, namlik yutgich, krujka isitgich, paypoq, qo'lqop, yostiq, shapka, muz qirg'ich. Aniq narx: CC krem $29.80, payetkali shim $41.20, hayvon pastasi $15.99.",
+  "Foyda = sotuv narxining pastki chegarasi − 1688 taxmini − yetkazish − 6% to'lov, reklamasiz.",
+  "Video havolalari topilmadi — TikTok video sahifalari qidiruvda chiqmadi. O'ylab topilgan havola qo'ymadik. TikTok Shop listing havolalari 'sources' ichida.",
+  "Muammo tovarlarining ko'pi yangi emas (qishki mavsum) — 'fresh' balli past. Eng yangilari: CC krem, payetkali shim, robot massajyor, soch roliklari, bolalar quloqchini.",
+  "Hayvon tish pastasi: AdMapix uni 'Pet Supplies'da ko'rsatadi, lekin CEELIKE brendining boshqa listinglari odamlar uchun. Sotishdan oldin tekshiring.",
+  "Bel zanjiri — chegaradagi tovar (reklama odatda ochiq kiyimda). Halol izohini o'qing.",
+  "Rad etildi: G2 AI ko'zoynak, proyektor o'yinlari, bulut yostiq, ko'z soyasi (oxirgi 14 kunda bergan edik); Fear of God, Crocs, Bath & Body Works (brend); sarimsoq kapsulasi, kreatin, shilajit (tibbiy va'da); 'Jesus' chirog'i (diniy belgi); pishloq squishy (squishy'larni 3 marta bergan edik); qassob pichog'i (pichoq — yetkazish xavfi).",
+  "Bugun yangi Shopify do'kon topilmadi — config.json o'zgarmadi.",
+  "Avstraliya kuni (26-yanvar) uchun reklama 1-yanvargacha boshlanishi kerak — 4 kun qoldi."
+ ]
+}
