@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -679,7 +679,7 @@
      "price": 24.99,
      "compare_at": 197.97,
      "created": "2024-07-12",
-     "image": "https://cdn.shopify.com/s/files/1/0551/2957/1484/files/Pro_Mini_Max_Xtra_deshed_1_1.jpg?v=1762200431",
+     "image": "https://cdn.shopify.com/s/files/1/0551/2957/1484/files/AllCleaner.jpg?v=1762199565",
      "type": "Pet Hair Removers"
     },
     "8178228101276": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1243,17 +1243,26 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "15640536285258": {
+     "title": "360° Magnetic Ring Stand for iPhone Duo",
+     "handle": "360-magnetic-ring-stand-for-iphone-duo",
+     "price": 39.95,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Etuipliablebleunuitouvert.webp?v=1798486738",
+     "type": null
+    },
     "15638552182858": {
      "title": "Foldable Bluetooth Keyboard for iPhone Duo",
      "handle": "foldable-bluetooth-keyboard-for-iphone-duo",
-     "price": 49.95,
+     "price": 79.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798465458",
+     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798482404",
      "type": null
     },
     "15635858292810": {
@@ -1286,7 +1295,7 @@
     "15635333316682": {
      "title": "Wireless Charging Car Mount for iPhone Duo",
      "handle": "wireless-charging-car-mount-for-iphone-duo",
-     "price": 49.95,
+     "price": 59.95,
      "compare_at": 0.0,
      "created": "2026-12-27",
      "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/black_cfd4b006-4559-458e-8291-362cb3a1dc0b.png?v=1798386069",
@@ -2089,10 +2098,460 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "8364605866184": {
+     "title": "Electric Baby Nail Trimmer with 6 Heads and Light",
+     "handle": "electric-baby-nail-trimmer-with-6-heads-and-light",
+     "price": 33.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f67828972844a06bff7689aeb02460bb.webp?v=1798499191",
+     "type": "Baby Bath and Care"
+    },
+    "8364605702344": {
+     "title": "Stick-On Blackout Curtains for Kids Rooms, No Drill",
+     "handle": "stick-on-blackout-curtains-for-kids-rooms-no-drill",
+     "price": 63.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S21dbb257f0f94726ac58416e71353fd60.webp?v=1798499139",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605538504": {
+     "title": "Stroller Wagon Organizer with Mesh Pockets",
+     "handle": "stroller-wagon-organizer-with-mesh-pockets",
+     "price": 55.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se60dc4cc7f254aa2b1dc0eb70884dfb7J.webp?v=1798499091",
+     "type": "Baby Travel Gear"
+    },
+    "8364605898952": {
+     "title": "Mesh Laundry Bags for Baby Socks, 3 Pack",
+     "handle": "mesh-laundry-bags-for-baby-socks-3-pack",
+     "price": 34.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1ede3bd375ce45aa8487abd7aef0c4e4h.webp?v=1798499201",
+     "type": "Nursery Organizers"
+    },
+    "8364605833416": {
+     "title": "Closet Dividers for Baby Clothes, 30 Pack",
+     "handle": "closet-dividers-for-baby-clothes-30-pack",
+     "price": 38.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S99168e2d26594bd3ad214bf5c577ebef8.webp?v=1798499179",
+     "type": "Nursery Organizers"
+    },
+    "8364605800648": {
+     "title": "Rainbow Plug-In Night Lights with Sensor, 2 Pack",
+     "handle": "rainbow-plug-in-night-lights-with-sensor-2-pack",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfa73e4ac5b7440328394e6bd5d7706ccu.webp?v=1798499174",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605767880": {
+     "title": "Planetarium Projector Night Light with 12 Discs",
+     "handle": "planetarium-projector-night-light-with-12-discs",
+     "price": 62.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ab6c24b43be944af48c3dea413d719d60L.webp?v=1798499174",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605636808": {
+     "title": "Sound Machine with Night Light and Alarm Clock",
+     "handle": "sound-machine-with-night-light-and-alarm-clock",
+     "price": 53.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb92cde6219874e288a4a354e1dfadb8aT.webp?v=1798499129",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605604040": {
+     "title": "Mushroom Night Light for Kids, Rechargeable",
+     "handle": "mushroom-night-light-for-kids-rechargeable",
+     "price": 46.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sd7e1e416c9b74744a6941b2b744982d0g.webp?v=1798499119",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605407432": {
+     "title": "Interlocking Foam Floor Tiles for Babies, 6 x 4 ft",
+     "handle": "interlocking-foam-floor-tiles-for-babies-6-x-4-ft",
+     "price": 79.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S69914a895b9a4a5b8ea48393256762f5V.webp?v=1798499068",
+     "type": "Baby Play Mats"
+    },
+    "8364603998408": {
+     "title": "Axolotl Night Light with 20 Minute Timer",
+     "handle": "axolotl-night-light-with-20-minute-timer",
+     "price": 49.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S104eef4e636846db8a7bcee61289b31cj.webp?v=1798499120",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364605571272": {
+     "title": "Baby Car Mirror with Soft Light for Rear-Facing Seats",
+     "handle": "baby-car-mirror-with-soft-light-for-rear-facing-seats",
+     "price": 33.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sac3ebed60c37483e9289ca90465de756q.webp?v=1798499117",
+     "type": "Baby Travel Gear"
+    },
+    "8364605505736": {
+     "title": "Car Back Seat Organizer with Fold-Down Tray",
+     "handle": "car-back-seat-organizer-with-fold-down-tray",
+     "price": 40.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sdcb0d7bda0064a0dab2258adffddbcd9f.webp?v=1798499087",
+     "type": "Baby Travel Gear"
+    },
+    "8364605472968": {
+     "title": "Stroller Cup Holder with Rotating Phone Mount",
+     "handle": "stroller-cup-holder-with-rotating-phone-mount",
+     "price": 68.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2271f78860a44de99643c03b753d777bX.webp?v=1798499075",
+     "type": "Baby Travel Gear"
+    },
+    "8364605440200": {
+     "title": "3-in-1 Stroller Cup Holder with Phone Slot and Snack Tray",
+     "handle": "3-in-1-stroller-cup-holder-with-phone-slot-and-snack-tray",
+     "price": 83.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S26f3c7721db64c67912bbaf9608cba739.webp?v=1798499073",
+     "type": "Baby Travel Gear"
+    },
+    "8364605374664": {
+     "title": "Plush Padded Play Rug for Babies, 1.2 in Thick",
+     "handle": "plush-padded-play-rug-for-babies-1-2-in-thick",
+     "price": 86.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S77bbb9a33233471ab04c97477f4000c9O.webp?v=1798499041",
+     "type": "Baby Play Mats"
+    },
+    "8364605341896": {
+     "title": "Foldable Foam Baby Play Mat, Reversible Rainbow",
+     "handle": "foldable-foam-baby-play-mat-reversible-rainbow",
+     "price": 67.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S4c5980e3c786423484e34bc67faa7260h.webp?v=1798499041",
+     "type": "Baby Play Mats"
+    },
+    "8364605309128": {
+     "title": "Collapsible 3-Step Toddler Stool with Tall Handles",
+     "handle": "collapsible-3-step-toddler-stool-with-tall-handles",
+     "price": 83.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S50072331d7114b31953a03a779d792657.webp?v=1798499027",
+     "type": "Potty Training"
+    },
+    "8364605243592": {
+     "title": "Whale Potty with Lid for Toddlers",
+     "handle": "whale-potty-with-lid-for-toddlers",
+     "price": 58.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sacead6655ebc469b96bbb629911a40c07.webp?v=1798499015",
+     "type": "Potty Training"
+    },
+    "8364605178056": {
+     "title": "2-in-1 Potty Training Toilet Seat, Round or Elongated",
+     "handle": "2-in-1-potty-training-toilet-seat-round-or-elongated",
+     "price": 63.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sa0d363986fd8447e9349083deba3bf17Y.webp?v=1798498978",
+     "type": "Potty Training"
+    },
+    "8364605014216": {
+     "title": "Adhesive Cabinet Locks for Baby Proofing, 12 Pack",
+     "handle": "adhesive-cabinet-locks-for-baby-proofing-12-pack",
+     "price": 48.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3fdbf1db3ddd4878a3c502e62b1557f51.webp?v=1798498922",
+     "type": "Childproofing"
+    },
+    "8364605276360": {
+     "title": "Folding Toddler Step Stool with Handles, 3 Steps",
+     "handle": "folding-toddler-step-stool-with-handles-3-steps",
+     "price": 98.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S955762e6109a4d65a0e37004715bf56bH.webp?v=1798499025",
+     "type": "Potty Training"
+    },
+    "8364605145288": {
+     "title": "Family Toilet Seat with Built-In Child Seat, Elongated",
+     "handle": "family-toilet-seat-with-built-in-child-seat-elongated",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S597083bfe52047f88de299304536b30aw.webp?v=1798498965",
+     "type": "Potty Training"
+    },
+    "8364605112520": {
+     "title": "Motion Sensor Night Lights, Rechargeable, 3 Pack",
+     "handle": "motion-sensor-night-lights-rechargeable-3-pack",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sae6abf2cf29948e5a71c0487345e8182M.webp?v=1798498964",
+     "type": "Night Lights and Sleep Sounds"
+    },
+    "8364604981448": {
+     "title": "Animal Hooded Baby Towel with 2 Washcloths",
+     "handle": "animal-hooded-baby-towel-with-2-washcloths",
+     "price": 43.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S52f89152a76b42b8a460700721f2b651d.webp?v=1798498913",
+     "type": "Baby Bath and Care"
+    },
+    "8364604391624": {
+     "title": "Extra Long Bathtub Mat with Suction Cups, 40 x 16 in",
+     "handle": "extra-long-bathtub-mat-with-suction-cups-40-x-16-in",
+     "price": 24.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scfd843c80d4f4b90a343dc7a3b611f2bW.webp?v=1798498898",
+     "type": "Baby Bath and Care"
+    },
+    "8364604260552": {
+     "title": "Vertical Baby Bottle Drying Rack, 12 Pegs",
+     "handle": "vertical-baby-bottle-drying-rack-12-pegs",
+     "price": 35.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S4948156191604ca69adb62ca72db18a3t.webp?v=1798498860",
+     "type": "Bottle Care"
+    },
+    "8364604195016": {
+     "title": "Travel Bottle Brush Set in a Bear Case, 12 Pieces",
+     "handle": "travel-bottle-brush-set-in-a-bear-case-12-pieces",
+     "price": 47.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S241e9dd7fce9402ea85f9dedd86e89afP.webp?v=1798498848",
+     "type": "Bottle Care"
+    },
+    "8364604063944": {
+     "title": "Insulated Toddler Straw Cup with Handles, 10 oz",
+     "handle": "insulated-toddler-straw-cup-with-handles-10-oz",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ae69f79bb60b9429399e15569059041dev.webp?v=1798498794",
+     "type": "Baby Feeding"
+    },
+    "8364605210824": {
+     "title": "Toddler Potty Chair with Flush Sound and Wipes Storage",
+     "handle": "toddler-potty-chair-with-flush-sound-and-wipes-storage",
+     "price": 60.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S503dde63d0e842bdaff77ec8f8d34aedl.webp?v=1798498979",
+     "type": "Potty Training"
+    },
+    "8364605079752": {
+     "title": "Furniture Anti-Tip Straps, Kit for 2 Pieces",
+     "handle": "furniture-anti-tip-straps-kit-for-2-pieces",
+     "price": 54.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7eca82305b634f38a6908667d59ad6a43.webp?v=1798498952",
+     "type": "Childproofing"
+    },
+    "8364605046984": {
+     "title": "Corner Bath Toy Organizer with 4 Hooks",
+     "handle": "corner-bath-toy-organizer-with-4-hooks",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Seb832a05d08a42439cd76a0699ed83e9L.webp?v=1798498923",
+     "type": "Baby Bath and Care"
+    },
+    "8364604424392": {
+     "title": "Duck Hooded Bath Towel for Babies and Kids",
+     "handle": "duck-hooded-bath-towel-for-babies-and-kids",
+     "price": 56.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S72ee547caba5419ab540c7d5632858f0p.webp?v=1798498908",
+     "type": "Baby Bath and Care"
+    },
+    "8364604358856": {
+     "title": "Diaper Tote Bag with Changing Pad and 15 Pockets",
+     "handle": "diaper-tote-bag-with-changing-pad-and-15-pockets",
+     "price": 47.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6a800dd96259413abfcbbb86e7561421A_e624cbf5-dd15-47d3-9c24-5fdfe5573d72.webp?v=1798498685",
+     "type": "Diapering"
+    },
+    "8364604293320": {
+     "title": "Bath Kneeler and Elbow Rest Set with Toy Pockets",
+     "handle": "bath-kneeler-and-elbow-rest-set-with-toy-pockets",
+     "price": 67.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbf4d73627dbf424fb96b1e06a3521637n.webp?v=1798498858",
+     "type": "Baby Bath and Care"
+    },
+    "8364604096712": {
+     "title": "Long Sleeve Baby Bib Smock with Catch Pocket",
+     "handle": "long-sleeve-baby-bib-smock-with-catch-pocket",
+     "price": 40.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S40c70284c4694883acb9b56d82551a6bG.webp?v=1798498804",
+     "type": "Baby Feeding"
+    },
+    "8364603932872": {
+     "title": "10-Piece Silicone Baby Feeding Set with Suction Bowl",
+     "handle": "10-piece-silicone-baby-feeding-set-with-suction-bowl",
+     "price": 58.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S24740757d247462c8e645ff3e63a45f8o.webp?v=1798498745",
+     "type": "Baby Feeding"
+    },
+    "8364603670728": {
+     "title": "Rocket Toddler Feeding Set with Divided Suction Plate",
+     "handle": "rocket-toddler-feeding-set-with-divided-suction-plate",
+     "price": 53.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8082ff8c6d294ff9803a639299423afdH.webp?v=1798498788",
+     "type": "Baby Feeding"
+    },
+    "8364604227784": {
+     "title": "Pocket Bottle Brush Set with Case, 6 Pieces",
+     "handle": "pocket-bottle-brush-set-with-case-6-pieces",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S848641c8bedf46649b24178d2edc8e6dK.webp?v=1798498850",
+     "type": "Bottle Care"
+    },
+    "8364604162248": {
+     "title": "Insulated Kids Lunch Bag with Shoulder Strap",
+     "handle": "insulated-kids-lunch-bag-with-shoulder-strap",
+     "price": 54.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6822b54183294f90b59a4a32bb1f4560g_caf02973-f60e-4240-b32c-039ffda9de6c.webp?v=1798498798",
+     "type": "Baby Feeding"
+    },
+    "8364604129480": {
+     "title": "Travel Formula Dispenser with Scoop, 8 oz",
+     "handle": "travel-formula-dispenser-with-scoop-8-oz",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sdcbe3a32d4284ef894dab627142ef360D.webp?v=1798498836",
+     "type": "Bottle Care"
+    },
+    "8364604031176": {
+     "title": "Baby Food Prep Set with Strainer, Peeler and Spoon",
+     "handle": "baby-food-prep-set-with-strainer-peeler-and-spoon",
+     "price": 38.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S5b61cae097a8427e81eddc0c3ab2dd109.webp?v=1798498794",
+     "type": "Baby Feeding"
+    },
+    "8364603867336": {
+     "title": "Diaper Backpack with Insulated Bottle Pockets",
+     "handle": "diaper-backpack-with-insulated-bottle-pockets",
+     "price": 55.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb12c59111a55417c85e2f8978240eff9j.webp?v=1798498734",
+     "type": "Diapering"
+    },
+    "8364603703496": {
+     "title": "Frog Diaper Pail with Swing Lid, 15 L",
+     "handle": "frog-diaper-pail-with-swing-lid-15-l",
+     "price": 101.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1afaaffa2b244dd5a274f01d58069f22s.webp?v=1798498670",
+     "type": "Diapering"
+    },
+    "8364603965640": {
+     "title": "9-Piece Baby Feeding Set with Suction Plate and Bib",
+     "handle": "9-piece-baby-feeding-set-with-suction-plate-and-bib",
+     "price": 71.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se76732de5a424545a58dd3349b647ac11.webp?v=1798498746",
+     "type": "Baby Feeding"
+    },
+    "8364603900104": {
+     "title": "Over the Door Organizer for Diapers and Baby Things, 4 Tier",
+     "handle": "over-the-door-organizer-for-diapers-and-baby-things-4-tier",
+     "price": 59.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sef5ed95157b94205813a97ea1a6051b6Y.webp?v=1798498738",
+     "type": "Nursery Organizers"
+    },
+    "8364603736264": {
+     "title": "Fold-Up Diaper Changing Mat with 3 Pockets",
+     "handle": "fold-up-diaper-changing-mat-with-3-pockets",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/He2cd02bfe87a4eb3b8f15dbec98df8e1P.webp?v=1798498679",
+     "type": "Diapering"
+    },
+    "8364603801800": {
+     "title": "Stroller Diaper Bag That Converts to a Backpack",
+     "handle": "stroller-diaper-bag-that-converts-to-a-backpack",
+     "price": 46.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S97b1feb981294d5eb8f71cf209881956b.webp?v=1798498723",
+     "type": "Diapering"
+    },
+    "8364603769032": {
+     "title": "Portable Changing Pad Clutch with Wipes Window",
+     "handle": "portable-changing-pad-clutch-with-wipes-window",
+     "price": 48.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S12dc03c2f6a045bb98f4f73118029dfcj.webp?v=1798498682",
+     "type": "Diapering"
+    },
+    "8364603834568": {
+     "title": "Twist and Seal Diaper Pail with Refill Bag, 13 L",
+     "handle": "twist-and-seal-diaper-pail-with-refill-bag-13-l",
+     "price": 79.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6c70a62b47594dcc93434b986cdd5d917_3a87bf76-57fa-4d47-93fd-ae0f3176821c.webp?v=1798498677",
+     "type": "Diapering"
+    },
     "8364505530568": {
      "title": "Wooden Ice Cream Stand for Kids, Tabletop Play Shop",
      "handle": "wooden-ice-cream-stand-for-kids-tabletop-play-shop",
@@ -4771,10 +5230,73 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "15641197576407": {
+     "title": "Smooch Frog Valentine",
+     "handle": "smooch-frog-valentine",
+     "price": 12.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D0ADAF7-38BF-4D3A-B828-6614482FA134.png?v=1798500035",
+     "type": null
+    },
+    "15641177555159": {
+     "title": "Diva Dashund Valentine Muzzle",
+     "handle": "diva-dashund-valentine-muzzle",
+     "price": 16.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/15926.avif?v=1798499415",
+     "type": null
+    },
+    "15641171263703": {
+     "title": "Golden Valentine Teddy",
+     "handle": "golden-valentine-teddy",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
+     "type": null
+    },
+    "15641154879703": {
+     "title": "Valentine Teddy with Stitched Heart",
+     "handle": "valentine-teddy-with-stitched-heart",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D04DE7D-E906-4937-BB4A-3351FF5AB49B.png?v=1798498954",
+     "type": null
+    },
+    "15641121685719": {
+     "title": "Gummy Candy Kit- Hearts, Roses, And Cupids",
+     "handle": "gummy-candy-kit-hearts-roses-and-cupids",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_f6991422-ed6f-4b61-b7ad-f649413ed1db.jpg?v=1798498003",
+     "type": null
+    },
+    "7843800711383": {
+     "title": "Clifford Celebrates Hanukkah",
+     "handle": "clifford-celebrates-hanukkah",
+     "price": 4.99,
+     "compare_at": null,
+     "created": "2022-11-09",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/products/51zdEzMBGgL._SX218_BO1_204_203_200_QL40_FMwebp.webp?v=1668022009",
+     "type": "Toys"
+    },
+    "7844620730583": {
+     "title": "Creatto Holiday Classics - Dashing Reindeer, Shining Star, or Festive Bow",
+     "handle": "creatto-holiday-classics-dashing-reindeer-shining-star-or-festive-bow",
+     "price": 9.99,
+     "compare_at": null,
+     "created": "2022-11-10",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/products/GUEST_d1783b68-5115-4b65-a34f-fc2081c425e3.webp?v=1668111691",
+     "type": "Toys"
+    },
     "15633897423063": {
      "title": "Fluffmellies Slow rise 6 pack bread",
      "handle": "fluffmellies-slow-rise-6-pack-bread",
@@ -9014,15 +9536,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/e553e21f79cd433a6cf152d6224918f768ba1606a23312684dd6eb4e647c6053.webp?v=1788554083",
      "type": null
     },
-    "9404811542743": {
-     "title": "Stylish Writer, Groovy Flower",
-     "handle": "stylish-writer-groovy-flower",
-     "price": 18.99,
-     "compare_at": null,
-     "created": "2026-09-04",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/1068ccab55bd14e7d7311193e23f897c5f83f119754832e2a3c2a6c3c99a6e9e.webp?v=1788553814",
-     "type": null
-    },
     "9404806365399": {
      "title": "Coloring Journal, Groovy Flower",
      "handle": "coloring-journal-groovy-flower-1",
@@ -9220,60 +9733,6 @@
      "created": "2026-09-02",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/aeb5cbbfa5929fac89ca4cdc152ceb64e729086998ac97d0f7f38e34734217f2.webp?v=1788385944",
      "type": null
-    },
-    "9391598764247": {
-     "title": "Newtons' Cradle",
-     "handle": "newtons-cradle-1",
-     "price": 12.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/5e7f21cfb83d9ca831c8845d7dcff415609e57e00e62e68a47b7695db8d61d04.webp?v=1788385767",
-     "type": null
-    },
-    "9391588278487": {
-     "title": "Robot Arm Grabber",
-     "handle": "robot-arm-grabber",
-     "price": 9.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/dda30381d6e168f6cf4c13398f60e8c186193ac66fc6e8447d6140c5c99a42d3.webp?v=1788385652",
-     "type": null
-    },
-    "9391560655063": {
-     "title": "Sugarsqueez Squishy Fidget Jelly Iphone Case",
-     "handle": "sugarsqueez-squishy-fidget-jelly-iphone-case",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/7c76af879956e635d85e42a0d9a818fd8e157a7416c2c6d06e3ef8f60e194596.webp?v=1788385442",
-     "type": null
-    },
-    "9391550660823": {
-     "title": "Wax Clay Squishies® Mystery Wax Crack Fidget Toy Blind Box",
-     "handle": "wax-clay-squishies®-mystery-wax-crack-fidget-toy-blind-box",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/d41891406ff84822b8a1e5160a4d3fb76a2a52cae23c1970f6030dbf000aca9f.webp?v=1788385166",
-     "type": null
-    },
-    "9391515140311": {
-     "title": "Robot Spinner",
-     "handle": "robot-spinner",
-     "price": 7.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/9df54c32b9f1a63303778af8a8526ed5455138215fd8f12cfce1c9f1be4ae5ac.webp?v=1788384977",
-     "type": null
-    },
-    "9391468773591": {
-     "title": "Chatter Teeth with Eyes",
-     "handle": "chatter-teeth-with-eyes",
-     "price": 2.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/7274ab715fccecda46345e3b64381a8cddb4128e0006575b6ee18c400f107278.webp?v=1788384486",
-     "type": null
     }
    }
   },
@@ -9314,7 +9773,7 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -9332,7 +9791,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -9850,7 +10309,7 @@
      "type": "Towels"
     },
     "8168754282685": {
-     "title": "Inflatable Neck Pillow, B-Shape Support | TravelEase™",
+     "title": "Inflatable Travel Pillow for Camping & Flights | TravelEase™",
      "handle": "inflatable-travel-neck-pillow",
      "price": 39.99,
      "compare_at": 0.0,
@@ -9985,12 +10444,12 @@
      "type": "Backpacks"
     },
     "8168712208573": {
-     "title": "Roll-Top Dry Bag Duffle for Beach & Travel | DryMate™",
+     "title": "Gym Duffle Bag & Backpack with Shoe Compartment | DryMate™",
      "handle": "waterproof-duffel-bag-travel",
      "price": 99.99,
      "compare_at": 0.0,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/drymate-waterproof-duffel-bag-black.webp?v=1792843518",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/drymate-waterproof-duffel-bag-side.webp?v=1792843519",
      "type": "Duffel Bags"
     },
     "8168711585981": {
@@ -10624,7 +11083,7 @@
      "type": "Travel Pillows"
     },
     "8367734882493": {
-     "title": "Rechargeable Wallet Tracker Card for Android, 2-Pack",
+     "title": "Slim Wallet Tracker Card for Android, 2-Pack",
      "handle": "android-wallet-tracker-card",
      "price": 69.99,
      "compare_at": 52.89,
@@ -10948,7 +11407,7 @@
      "type": "Socks"
     },
     "8247238721725": {
-     "title": "Zipper Compression Socks for Flying, 15-20 mmHg",
+     "title": "Zipper Compression Socks for Flying, 20-30 mmHg",
      "handle": "compression-socks",
      "price": 39.99,
      "compare_at": 10.01,
@@ -11087,10 +11546,100 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
+    "9523287425246": {
+     "title": "Ceramic Coffee Sack Mug",
+     "handle": "ceramic-coffee-sack-mug",
+     "price": 22.79,
+     "compare_at": 22.79,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/ceramic-coffee-sack-mug-breakfast-scene.webp?v=1798522724",
+     "type": "Coffee Mugs"
+    },
+    "9522917671134": {
+     "title": "Vintage Pilot Winter Hat",
+     "handle": "vintage-pilot-winter-hat",
+     "price": 34.75,
+     "compare_at": 34.75,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/vintage-pilot-winter-hat-brown-leather-ranch.webp?v=1798513039",
+     "type": "Aviator Winter Hats"
+    },
+    "9522952601822": {
+     "title": "Kids Bicycle Parking Stand",
+     "handle": "kids-bicycle-parking-stand",
+     "price": 16.85,
+     "compare_at": 16.85,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/kids-bicycle-parking-stand-blue-bike.webp?v=1798512796",
+     "type": "Bicycle Kickstands"
+    },
+    "9522900271326": {
+     "title": "Airport Control Tower Model",
+     "handle": "airport-control-tower-model",
+     "price": 26.61,
+     "compare_at": 26.61,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/airport-control-tower-model-miniature-airport.webp?v=1798500706",
+     "type": "Scale Model Accessories"
+    },
+    "9522901745886": {
+     "title": "Shockwave Football Gloves",
+     "handle": "shockwave-football-gloves",
+     "price": 43.44,
+     "compare_at": 43.44,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/shockwave-football-gloves-white-scarlet-end-zone.webp?v=1798508038",
+     "type": "Football Receiver Gloves"
+    },
+    "9522905383134": {
+     "title": "Dinosaur Illusion Night Lights",
+     "handle": "dinosaur-illusion-night-lights",
+     "price": 21.9,
+     "compare_at": 21.9,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/dinosaur-illusion-night-lights-colorful-led-lamps.webp?v=1798501067",
+     "type": "Night Lights"
+    },
+    "9522740756702": {
+     "title": "Orbit Rainfall Shower Set",
+     "handle": "orbit-rainfall-shower-set",
+     "price": 27.54,
+     "compare_at": 27.54,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/orbit-rainfall-shower-set-black-rainfall-showerhead.webp?v=1798489554",
+     "type": "Shower Head Sets"
+    },
+    "9522737873118": {
+     "title": "Knitted Winter Beer Glove",
+     "handle": "knitted-winter-beer-glove",
+     "price": 12.72,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/knitted-winter-beer-glove-gray-white-claw.webp?v=1798489164",
+     "type": "Beverage Mittens"
+    },
+    "9520212345054": {
+     "title": "Adjustable Butter Slicer",
+     "handle": "adjustable-butter-slicer",
+     "price": 14.03,
+     "compare_at": 14.03,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/adjustable-butter-slicer-pancakes-kitchen.webp?v=1798486958",
+     "type": "Butter Slicers"
+    },
+    "9520206086366": {
+     "title": "LED Bike Turn Signals",
+     "handle": "led-bike-turn-signals",
+     "price": 35.09,
+     "compare_at": 35.09,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/led-bike-turn-signals-night-road.webp?v=1798486895",
+     "type": "Bicycle Tail Lights"
+    },
     "9516308103390": {
      "title": "Realistic Werewolf Claw Gloves",
      "handle": "realistic-werewolf-claw-gloves",
@@ -15500,103 +16049,13 @@
      "created": "2026-09-07",
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-2026-2027-weekly-planner-shopify-hero.webp?v=1788819779",
      "type": "Weekly & Monthly Planners"
-    },
-    "9331117621470": {
-     "title": "Glowing Eyeball Bouncy Balls",
-     "handle": "glowing-eyeball-bouncy-balls",
-     "price": 14.54,
-     "compare_at": 49.84,
-     "created": "2026-09-07",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-glowing-eyeball-bouncy-balls-shopify-hero.webp?v=1788817462",
-     "type": "Bouncy Balls"
-    },
-    "9331092783326": {
-     "title": "Billiard Ball Plush Set",
-     "handle": "billiard-ball-plush-set",
-     "price": 13.24,
-     "compare_at": 407.04,
-     "created": "2026-09-07",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-billiard-ball-plush-set-shopify-hero.webp?v=1788814481",
-     "type": "Billiard Ball Plush Toys"
-    },
-    "9331052282078": {
-     "title": "Inflatable Dog Bite Costume",
-     "handle": "inflatable-dog-bite-costume",
-     "price": 77.4,
-     "compare_at": 77.4,
-     "created": "2026-09-07",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-inflatable-dog-bite-costume-shopify-hero.webp?v=1788811839",
-     "type": "Inflatable Dog Bite Costume"
-    },
-    "9330068947166": {
-     "title": "3D Giraffe Wall Sculpture",
-     "handle": "3d-giraffe-wall-sculpture",
-     "price": 37.8,
-     "compare_at": 37.8,
-     "created": "2026-09-06",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-3d-giraffe-wall-sculpture-shopify-hero-premium-mobile.webp?v=1788709875",
-     "type": "Giraffe Wall Sculpture"
-    },
-    "9330057543902": {
-     "title": "Tactical Dog Backpack Harness",
-     "handle": "tactical-dog-backpack-harness",
-     "price": 36.16,
-     "compare_at": 36.16,
-     "created": "2026-09-06",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-tactical-dog-backpack-harness-shopify-hero-premium-mobile-q87.webp?v=1788701030",
-     "type": "Dog Backpack Harness"
-    },
-    "9330052694238": {
-     "title": "Flying Disc Target Game",
-     "handle": "flying-disc-target-game",
-     "price": 50.8,
-     "compare_at": 50.8,
-     "created": "2026-09-06",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-flying-disc-target-game-shopify-hero.webp?v=1788696379",
-     "type": "Flying Disc Target Game"
-    },
-    "9329463001310": {
-     "title": "Paw Heart Welcome Mat",
-     "handle": "paw-heart-welcome-mat",
-     "price": 16.29,
-     "compare_at": 47.03,
-     "created": "2026-09-05",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-paw-heart-welcome-mat-shopify-hero.webp?v=1788616068",
-     "type": "Paw Print Welcome Doormat"
-    },
-    "9329444454622": {
-     "title": "Waterproof Phone Pouch",
-     "handle": "waterproof-phone-pouch",
-     "price": 12.06,
-     "compare_at": 12.06,
-     "created": "2026-09-05",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-waterproof-phone-pouch-kayak-shopify-hero.webp?v=1788614156",
-     "type": "Waterproof Phone Pouch"
-    },
-    "9329436459230": {
-     "title": "Royal Prince Costume",
-     "handle": "royal-prince-costume",
-     "price": 40.87,
-     "compare_at": 40.87,
-     "created": "2026-09-05",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-royal-prince-costume-shopify-hero.webp?v=1788612723",
-     "type": "Boys Prince Costume Jacket"
-    },
-    "9329422991582": {
-     "title": "Big-Head Inflatable Alien Costume",
-     "handle": "big-head-inflatable-alien-costume",
-     "price": 65.27,
-     "compare_at": 65.27,
-     "created": "2026-09-05",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-big-head-alien-costume-halloween-shopify-hero.webp?v=1788612198",
-     "type": "Big-Head Inflatable Alien Costume"
     }
    }
   },
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -16214,7 +16673,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -16322,7 +16781,7 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -16916,7 +17375,7 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "USD",
    "products": {
     "8764672704556": {
@@ -21425,7 +21884,7 @@
   "vivaessencepet.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "currency": "USD",
    "products": {
     "15665117397234": {
@@ -21449,8 +21908,8 @@
     "15665116840178": {
      "title": "Igloo Haven Plush Cave Bed for Cats & Small Dogs",
      "handle": "plush-igloo-cave-bed",
-     "price": 57.95,
-     "compare_at": 158.95,
+     "price": 59.95,
+     "compare_at": 190.95,
      "created": "2026-12-16",
      "image": "https://cdn.shopify.com/s/files/1/0696/9324/3634/files/m31-v2-light-gray-scene.webp?v=1797453745",
      "type": "Pet Beds > Cave Beds"
