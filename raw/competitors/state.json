@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1114,7 +1114,7 @@
   "coverland.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "magicjohn.com": {
    "source": "reklamadan topildi",
@@ -1133,7 +1133,7 @@
   "carmount.uk": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "evolvedchargers.com": {
    "source": "reklamadan topildi",
@@ -1145,17 +1145,17 @@
   "prayersong.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "kindredpress.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "cloudheadcollections.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "lifeinbox.co": {
    "source": "reklamadan topildi",
@@ -1209,12 +1209,12 @@
   "scentbird.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "ollie.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "emma-sleep.in": {
    "source": "reklamadan topildi",
@@ -1226,7 +1226,7 @@
   "runway.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "flairfutbol.com": {
    "source": "reklamadan topildi",
@@ -1238,12 +1238,12 @@
   "universalyums.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -2098,7 +2098,7 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -2162,7 +2162,7 @@
      "price": 62.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ab6c24b43be944af48c3dea413d719d60L.webp?v=1798499174",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ab6c24b43be944af48c3dea413d719d60L.webp?v=1798582146",
      "type": "Night Lights and Sleep Sounds"
     },
     "8364605636808": {
@@ -2207,7 +2207,7 @@
      "price": 33.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sac3ebed60c37483e9289ca90465de756q.webp?v=1798499117",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sac3ebed60c37483e9289ca90465de756q.webp?v=1798582143",
      "type": "Baby Travel Gear"
     },
     "8364605505736": {
@@ -2270,7 +2270,7 @@
      "price": 58.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sacead6655ebc469b96bbb629911a40c07.webp?v=1798499015",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sacead6655ebc469b96bbb629911a40c07.webp?v=1798582143",
      "type": "Potty Training"
     },
     "8364605178056": {
@@ -2288,7 +2288,7 @@
      "price": 48.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3fdbf1db3ddd4878a3c502e62b1557f51.webp?v=1798498922",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6b31b277a2b94b4a8d2e40eb98f2f27aD.webp?v=1798498922",
      "type": "Childproofing"
     },
     "8364605276360": {
@@ -2333,7 +2333,7 @@
      "price": 24.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scfd843c80d4f4b90a343dc7a3b611f2bW.webp?v=1798498898",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scfd843c80d4f4b90a343dc7a3b611f2bW.webp?v=1798582143",
      "type": "Baby Bath and Care"
     },
     "8364604260552": {
@@ -2369,7 +2369,7 @@
      "price": 60.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S503dde63d0e842bdaff77ec8f8d34aedl.webp?v=1798498979",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S503dde63d0e842bdaff77ec8f8d34aedl.webp?v=1798582075",
      "type": "Potty Training"
     },
     "8364605079752": {
@@ -2378,7 +2378,7 @@
      "price": 54.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7eca82305b634f38a6908667d59ad6a43.webp?v=1798498952",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7eca82305b634f38a6908667d59ad6a43.webp?v=1798582143",
      "type": "Childproofing"
     },
     "8364605046984": {
@@ -2423,7 +2423,7 @@
      "price": 40.95,
      "compare_at": null,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S40c70284c4694883acb9b56d82551a6bG.webp?v=1798498804",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S40c70284c4694883acb9b56d82551a6bG.webp?v=1798582146",
      "type": "Baby Feeding"
     },
     "8364603932872": {
@@ -5230,10 +5230,19 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "15646043439319": {
+     "title": "Crunchy Rose Teddy Bear Squish",
+     "handle": "crunchy-rose-teddy-bear-squish",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_70e6969a-15d3-4613-b3d1-9acbaa71cc68.jpg?v=1798572082",
+     "type": null
+    },
     "15641197576407": {
      "title": "Smooch Frog Valentine",
      "handle": "smooch-frog-valentine",
@@ -5255,7 +5264,7 @@
     "15641171263703": {
      "title": "Golden Valentine Teddy",
      "handle": "golden-valentine-teddy",
-     "price": 19.99,
+     "price": 20.99,
      "compare_at": null,
      "created": "2026-12-28",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
@@ -9724,22 +9733,13 @@
      "created": "2026-09-02",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/5311dd73b583c62ab4ed3bd94fdf05802530e3a205a5fd189f1d5e33824f579c.webp?v=1788386291",
      "type": null
-    },
-    "9391614951639": {
-     "title": "Stretchy Dinosaur Hand Puppet",
-     "handle": "stretchy-dinosaur-hand-puppet",
-     "price": 8.0,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/aeb5cbbfa5929fac89ca4cdc152ceb64e729086998ac97d0f7f38e34734217f2.webp?v=1788385944",
-     "type": null
     }
    }
   },
   "offer.rapidradios.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "mellowsleep.com": {
    "source": "reklamadan topildi",
@@ -9751,7 +9751,7 @@
   "motohorn.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "iconic-puzzles.com": {
    "source": "reklamadan topildi",
@@ -9763,17 +9763,17 @@
   "tireagent.com": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "rides.sng.link": {
    "source": "reklamadan topildi",
    "is_shopify": false,
-   "checked": "2026-12-16"
+   "checked": "2026-12-30"
   },
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -9791,7 +9791,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -10449,7 +10449,7 @@
      "price": 99.99,
      "compare_at": 0.0,
      "created": "2025-12-17",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/drymate-waterproof-duffel-bag-side.webp?v=1792843519",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-grey-gym-duffle-bag-shoe-compartment.jpg?v=1798573157",
      "type": "Duffel Bags"
     },
     "8168711585981": {
@@ -10944,7 +10944,7 @@
      "price": 85.49,
      "compare_at": 219.99,
      "created": "2025-08-01",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/folding-weekender-duffle-bag-packed-clothes.png?v=1791770209",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/black-convertible-garment-weekender-bag.jpg?v=1798636765",
      "type": "Duffel Bags"
     },
     "8053649178813": {
@@ -10989,7 +10989,7 @@
      "price": 119.97,
      "compare_at": 169.99,
      "created": "2025-07-03",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/garment-duffle-bag-studio-grey.png?v=1789459788",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/brown-carry-on-garment-duffle-bag.jpg?v=1798636765",
      "type": "Duffel Bags"
     },
     "8021913764029": {
@@ -11502,7 +11502,7 @@
      "price": 85.41,
      "compare_at": 94.9,
      "created": "2026-03-09",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/kids-airplane-seat-extender-footrest-main.jpg?v=1788652908",
+     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/grey-kids-airplane-seat-extender-footrest.jpg?v=1798634936",
      "type": "Kids Travel"
     },
     "8231408337085": {
@@ -11546,10 +11546,28 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
+    "9523336446174": {
+     "title": "Retro Plaid Suspender Dress",
+     "handle": "retro-plaid-suspender-dress",
+     "price": 38.99,
+     "compare_at": 38.99,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/retro-plaid-suspender-dress-red-black-campus.webp?v=1798595988",
+     "type": "Mini Dresses"
+    },
+    "9523314393310": {
+     "title": "14-in-1 Power Strip",
+     "handle": "14-in-1-power-strip",
+     "price": 44.92,
+     "compare_at": 44.92,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/14-in-1-power-strip-black-gaming-desk.webp?v=1798593569",
+     "type": "Power Strips"
+    },
     "9523287425246": {
      "title": "Ceramic Coffee Sack Mug",
      "handle": "ceramic-coffee-sack-mug",
@@ -11637,7 +11655,7 @@
      "price": 35.09,
      "compare_at": 35.09,
      "created": "2026-12-27",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/led-bike-turn-signals-night-road.webp?v=1798486895",
+     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/led-bike-turn-signals-suburban-night-ride.webp?v=1798628756",
      "type": "Bicycle Tail Lights"
     },
     "9516308103390": {
@@ -16031,31 +16049,13 @@
      "created": "2026-09-07",
      "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-centipede-pet-costume-shopify-hero.webp?v=1788823447",
      "type": "Pet Costumes"
-    },
-    "9331139936478": {
-     "title": "Heated Foot & Leg Boots",
-     "handle": "heated-foot-leg-boots",
-     "price": 62.46,
-     "compare_at": 62.46,
-     "created": "2026-09-07",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-heated-foot-and-leg-boots-shopify-hero.webp?v=1788821477",
-     "type": "Heated Foot & Leg Warmers"
-    },
-    "9331121914078": {
-     "title": "26/27 Weekly Monthly Planner",
-     "handle": "26-27-weekly-monthly-planner",
-     "price": 34.17,
-     "compare_at": 34.17,
-     "created": "2026-09-07",
-     "image": "https://cdn.shopify.com/s/files/1/0595/2281/0008/files/highpeak-2026-2027-weekly-planner-shopify-hero.webp?v=1788819779",
-     "type": "Weekly & Monthly Planners"
     }
    }
   },
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -16673,7 +16673,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -16781,7 +16781,7 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -17375,9 +17375,63 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "USD",
    "products": {
+    "8811102142508": {
+     "title": "Football Taba Squishy",
+     "handle": "football-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
+     "type": "Sports Ball"
+    },
+    "8811101749292": {
+     "title": "Tennis Ball Taba Squishy",
+     "handle": "tennis-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
+     "type": "Sports Ball"
+    },
+    "8811101257772": {
+     "title": "Baseball Taba Squishy",
+     "handle": "baseball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
+     "type": "Sports Ball"
+    },
+    "8811101126700": {
+     "title": "Volleyball Taba Squishy",
+     "handle": "volleyball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
+     "type": "Sports Ball"
+    },
+    "8811100569644": {
+     "title": "Basketball Taba Squishy",
+     "handle": "basketball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
+     "type": "Sports Ball"
+    },
+    "8811099652140": {
+     "title": "Soccer Ball Taba Squishy",
+     "handle": "soccer-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
+     "type": "Sports Ball"
+    },
     "8764672704556": {
      "title": "TABASQUISHY® Cozy Knit Taba Squishy Series 2 Full Case / Single Blind Box",
      "handle": "tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box",
@@ -21823,60 +21877,6 @@
      "created": "2025-03-21",
      "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/719053d1e0cc765a10f99007f3979a92.jpg?v=1778640614",
      "type": "Blingbling"
-    },
-    "7843666493484": {
-     "title": "Blingbling Purple Ice Cube Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-purple-ice-cube-squeeze-toys",
-     "price": 11.99,
-     "compare_at": 0.0,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/04171923ad25c795cea0897510e7d343.jpg?v=1775615714",
-     "type": "Blingbling"
-    },
-    "7843666952236": {
-     "title": "Blingbling Pink Strawberry Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-pink-strawberry-squeeze-toys",
-     "price": 17.99,
-     "compare_at": 0.0,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/834ee915f1a4478c575694a940aa0c23.jpg?v=1775615707",
-     "type": "Blingbling"
-    },
-    "7843667083308": {
-     "title": "Blingbling Purple Paw Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-purple-paw-squeeze-toys",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/11be55fd81a5795a25f6b7f9969b849b.jpg?v=1775615766",
-     "type": "Blingbling"
-    },
-    "7843666886700": {
-     "title": "Blingbling Pink Ice Cube Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-pink-ice-cube-squeeze-toys",
-     "price": 11.99,
-     "compare_at": 0.0,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/1eceeb9a18114828b1ec991938cfff49.jpg?v=1778640675",
-     "type": "Blingbling"
-    },
-    "7838133878828": {
-     "title": "Flocked White Teddy Dog with Pink Bow Taba Squishy",
-     "handle": "taba-squishy-white-teddy-dog-with-pink-bow-squeeze-toys",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2025-03-14",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/b0d8749b2e3d1f720c5b80634af433e5.jpg?v=1778640673",
-     "type": "Animals"
-    },
-    "7838133846060": {
-     "title": "Flocked Poodle Dog Taba Squishy",
-     "handle": "taba-squishy-poodle-dog-squeeze-toys",
-     "price": 18.99,
-     "compare_at": null,
-     "created": "2025-03-14",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/b06679dee46bd723e3b1e2ed66414787.jpg?v=1778640617",
-     "type": "Animals"
     }
    },
    "first_tracked": "2026-12-25"
@@ -21884,7 +21884,7 @@
   "vivaessencepet.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "currency": "USD",
    "products": {
     "15665117397234": {
