@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1243,7 +1243,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1352,7 +1352,7 @@
      "price": 79.95,
      "compare_at": 129.95,
      "created": "2026-11-29",
-     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Sdaee0f2c88e84d0491c383b5258cd7e5b.webp?v=1795941533",
+     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/01-nova-1.webp?v=1798665783",
      "type": "Foldable Wireless Keyboard with Touchpad"
     },
     "15509578219594": {
@@ -2098,7 +2098,7 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -5230,10 +5230,19 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "15652333682903": {
+     "title": "Fuggler Squishy Cube",
+     "handle": "fuggler-squishy-cube",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-30",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
+     "type": null
+    },
     "15646043439319": {
      "title": "Crunchy Rose Teddy Bear Squish",
      "handle": "crunchy-rose-teddy-bear-squish",
@@ -9724,15 +9733,6 @@
      "created": "2026-09-02",
      "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_1167b23f-104a-4999-b860-87921a331036.jpg?v=1788387270",
      "type": null
-    },
-    "9391650308311": {
-     "title": "Dino Squishimals, Assorted Size & Colors",
-     "handle": "dino-squishimals-assorted-size-colors",
-     "price": 10.99,
-     "compare_at": null,
-     "created": "2026-09-02",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/5311dd73b583c62ab4ed3bd94fdf05802530e3a205a5fd189f1d5e33824f579c.webp?v=1788386291",
-     "type": null
     }
    }
   },
@@ -9773,15 +9773,15 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
     "16706241298823": {
      "title": "BikeBlink - Turn Signal Bike Light with Ground Projection",
      "handle": "bikeblink",
-     "price": 61.0,
-     "compare_at": 101.0,
+     "price": 60.0,
+     "compare_at": 100.0,
      "created": "2026-11-11",
      "image": "https://cdn.shopify.com/s/files/1/1119/0645/5943/files/179b19fc-0380-4d37-a319-b9ce8b1a59cb.jpg?v=1794426283",
      "type": "Bike Light"
@@ -9791,7 +9791,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -11546,7 +11546,7 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -16055,7 +16055,7 @@
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -16673,7 +16673,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -16781,7 +16781,7 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -17375,7 +17375,7 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "USD",
    "products": {
     "8811102142508": {
@@ -21884,7 +21884,7 @@
   "vivaessencepet.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "currency": "USD",
    "products": {
     "15665117397234": {
