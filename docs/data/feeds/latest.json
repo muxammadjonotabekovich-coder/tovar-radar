@@ -1,940 +1,1040 @@
 {
- "date": "2026-12-31",
- "collected_at": "2026-12-31T18:56:08.463164+05:00",
+ "date": "2027-01-01",
+ "collected_at": "2027-01-01T19:32:52.347575+05:00",
  "apify": {
-  "used_usd": 5.12,
+  "used_usd": 5.13,
   "limit_usd": 5
  },
  "google_trends": [
   {
    "geo": "US",
-   "term": "jonathan bennett",
+   "term": "college football today",
+   "traffic": "10000+",
+   "news_title": "CFP quarters' big spreads, stylistic showdowns and more. Here's how they play out",
+   "news_url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=college%20football%20today"
+  },
+  {
+   "geo": "US",
+   "term": "wrexham vs bolton",
    "traffic": "200+",
-   "news_title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Growing Connection to Lucas (Exclusive)",
-   "news_url": "https://www.soapoperadigest.com/content/general-hospitals-jonathan-bennett-teases-joes-past-and-growing-connection-to-lucas-exclusive/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=jonathan%20bennett"
+   "news_title": "Ben Whiteman: Always available midfielder loving life at Wrexham",
+   "news_url": "https://www.bbc.com/sport/football/articles/cqgmm8ljjz2xo",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=wrexham%20vs%20bolton"
   },
   {
    "geo": "US",
-   "term": "tsa precheck id",
-   "traffic": "500+",
-   "news_title": "TSA launches digital ID for PreCheck, eases Touchless ID access",
-   "news_url": "https://www.newsnationnow.com/travel/tsa-digital-id-precheck-touchless-id/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=tsa%20precheck%20id"
-  },
-  {
-   "geo": "US",
-   "term": "cyberattack",
+   "term": "browns jaguars trade travis hunter",
    "traffic": "200+",
-   "news_title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-   "news_url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=cyberattack"
+   "news_title": "Browns still won the Travis Hunter trade despite his Pro Bowl breakthrough",
+   "news_url": "https://dawgpounddaily.com/browns-still-won-the-travis-hunter-trade-despite-his-pro-bowl-breakthrough-01mb6dmf63tk",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=browns%20jaguars%20trade%20travis%20hunter"
   },
   {
    "geo": "US",
-   "term": "kurten tx",
-   "traffic": "1000+",
-   "news_title": "Kurten oil facility fire mostly contained; some residents cleared to return home",
-   "news_url": "https://www.kbtx.com/2026/12/30/evacuations-ordered-following-major-fire-explosion-northeastern-brazos-county/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=kurten%20tx"
-  },
-  {
-   "geo": "US",
-   "term": "when is chinese new year 2027",
-   "traffic": "500+",
-   "news_title": "When Is Chinese New Year 2027? Get Ready For The Year Of The Fire Goat",
-   "news_url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=when%20is%20chinese%20new%20year%202027"
-  },
-  {
-   "geo": "US",
-   "term": "hygge",
+   "term": "skyblivion march 20 2027 release",
    "traffic": "200+",
-   "news_title": "Does Sanpete Have Hygge?",
-   "news_url": "https://www.heraldextra.com/sanpete-county/2026/dec/30/does-sanpete-have-hygge/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=hygge"
+   "news_title": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
+   "news_url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=skyblivion%20march%2020%202027%20release"
   },
   {
    "geo": "US",
-   "term": "al-ettifaq vs al-fayha",
+   "term": "new years parade",
    "traffic": "200+",
-   "news_title": "[LIVE/FREE]Al Ettifaq vs Al Fayha Live Stream Saudi Pro League on 31 December 2026",
-   "news_url": "https://steady.page/en/59a4bdd9-1341-44cf-a106-77cf0e43cc0b/posts/7b27a3eb-39c0-48f8-abcb-f2345ced0d6c?gty=",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=al-ettifaq%20vs%20al-fayha"
+   "news_title": "Teletubbies and road closures: London's New Year's Day Parade",
+   "news_url": "https://www.bbc.com/news/articles/cm1wwn985wp1o",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=new%20years%20parade"
   },
   {
    "geo": "US",
-   "term": "water bill",
-   "traffic": "200+",
-   "news_title": "Trump vetoes Boebert water bill, permitting reform tweaks",
-   "news_url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=water%20bill"
-  },
-  {
-   "geo": "US",
-   "term": "roger cador",
+   "term": "uga game",
    "traffic": "100+",
-   "news_title": "Son of Southern Jaguars legend Roger Cador passes away",
-   "news_url": "https://www.wafb.com/2026/12/31/son-southern-jaguars-legend-roger-cador-passes-away/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=roger%20cador"
+   "news_title": "Roundtable: Analyzing, grading Glenn Schumann’s inaugural FSU coaching staff",
+   "news_url": "https://www.tomahawknation.com/florida-state-football/142730/roundtable-analyzing-grading-glen-schumann-inaugural-coaching-staff-nagle-guerrieri-sims-weinke-wiggins-stewart",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=uga%20game"
   },
   {
    "geo": "US",
-   "term": "columbus blue jackets",
+   "term": "theme park closes after years",
    "traffic": "100+",
-   "news_title": "How to watch Capitals vs. Blue Jackets: TV channel and streaming options for December 31",
-   "news_url": "https://www.nytimes.com/athletic/7900519/2026/12/31/capitals-vs-blue-jackets-stream-how-to-watch-dec-31/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=columbus%20blue%20jackets"
+   "news_title": "Surge Adventure Park in Virginia Beach closes permanently",
+   "news_url": "https://www.wavy.com/news/local-news/surge-adventure-park-in-virginia-beach-closes-permanently/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=theme%20park%20closes%20after%20years"
   },
   {
-   "geo": "GB",
-   "term": "scotland",
-   "traffic": "200+",
-   "news_title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
-   "news_url": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=scotland"
-  },
-  {
-   "geo": "GB",
-   "term": "ola aina",
+   "geo": "US",
+   "term": "ncaa games today",
    "traffic": "100+",
-   "news_title": "Ola Aina is surely destined for Nottingham Forest exit after 'talks' open",
-   "news_url": "https://www.footballinsider247.com/nottingham-forest/ola-aina-is-surely-destined-for-nottingham-forest-exit-after-talks-open",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=ola%20aina"
+   "news_title": "Which SEC teams could make the NCAA tournament?",
+   "news_url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=ncaa%20games%20today"
   },
   {
-   "geo": "GB",
-   "term": "sydney fireworks 2026",
-   "traffic": "200+",
-   "news_title": "New Year's Eve road and station closures in London",
-   "news_url": "https://www.bbc.co.uk/news/articles/cq4ggemnm38no",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=sydney%20fireworks%202026"
-  },
-  {
-   "geo": "GB",
-   "term": "ollie cumber thornbury tribute",
-   "traffic": "200+",
-   "news_title": "Tributes for Ollie Cumber killed in Christmas Day Thornbury crash",
-   "news_url": "https://www.bbc.co.uk/news/articles/cxp88v1mgg40o",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=ollie%20cumber%20thornbury%20tribute"
-  },
-  {
-   "geo": "GB",
-   "term": "post office",
-   "traffic": "1000+",
-   "news_title": "‘I'm not going to believe it until I see it’: 2 indefinitely closed Lehigh Valley post offices announce plans to reopen",
-   "news_url": "https://www.wfmz.com/news/area/lehighvalley/northampton-county/easton-area/im-not-going-to-believe-it-until-i-see-it-2-indefinitely-closed-lehigh-valley/article_7077c64e-73fa-4bc1-b9b9-a7af5105a8e8.html",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=post%20office"
-  },
-  {
-   "geo": "GB",
-   "term": "trump iran news",
-   "traffic": "500+",
-   "news_title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-   "news_url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=trump%20iran%20news"
-  },
-  {
-   "geo": "GB",
-   "term": "lamine camara",
-   "traffic": "200+",
-   "news_title": "Lamine Camara decides on blockbuster Liverpool transfer as broad agreement is reached - Exclusive",
-   "news_url": "https://www.teamtalk.com/liverpool/lamine-camara-decides-blockbuster-liverpool-transfer-broad-agreement-reached-exclusive",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=lamine%20camara"
-  },
-  {
-   "geo": "GB",
-   "term": "max dowman",
+   "geo": "US",
+   "term": "john connolly",
    "traffic": "2000+",
-   "news_title": "Max Dowman signs long-term professional contract",
-   "news_url": "https://www.arsenal.com/news/max-dowman-signs-long-term-professional-contract-aL1Nb9Z1SiD3",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=max%20dowman"
+   "news_title": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86",
+   "news_url": "https://www.bostonglobe.com/2026/12/31/metro/john-connolly-whitey-bulgers-fbi-handler-died/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=john%20connolly"
+  },
+  {
+   "geo": "US",
+   "term": "celebrity",
+   "traffic": "200+",
+   "news_title": "24 Celebrity Couples Who Got Married on New Year’s Eve",
+   "news_url": "https://people.com/celebrities-married-on-new-years-eve-12434618",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=celebrity"
   },
   {
    "geo": "GB",
-   "term": "alex scott",
-   "traffic": "200+",
-   "news_title": "Arsenal ready to rival Chelsea for £100m Scott amid Lewis-Skelly saga",
-   "news_url": "https://talksport.com/football/4795441/arsenal-chelsea-alex-scott-myles-lewis-skelly-exit/",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=alex%20scott"
+   "term": "middlesbrough vs preston",
+   "traffic": "1000+",
+   "news_title": "Middlesbrough v Preston North End: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cm4gg762v334t",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=middlesbrough%20vs%20preston"
   },
   {
    "geo": "GB",
-   "term": "sovereign trust guernsey pilot payout",
-   "traffic": "5000+",
-   "news_title": "Ex-pilot calls for apology after $15m judgement",
-   "news_url": "https://www.bbc.co.uk/news/articles/c5vggwgzr2v1o",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=sovereign%20trust%20guernsey%20pilot%20payout"
-  },
-  {
-   "geo": "CA",
-   "term": "boeing",
-   "traffic": "200+",
-   "news_title": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks",
-   "news_url": "https://nypost.com/2026/12/30/us-news/faa-orders-emergency-boeing-inspections-after-cracks-found-on-wings/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=boeing"
-  },
-  {
-   "geo": "CA",
-   "term": "chinese new year 2027",
-   "traffic": "100+",
-   "news_title": "When Is Chinese New Year 2027? Get Ready For The Year Of The Fire Goat",
-   "news_url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=chinese%20new%20year%202027"
-  },
-  {
-   "geo": "CA",
-   "term": "spengler cup 2026",
-   "traffic": "100+",
-   "news_title": "Julian Schmutz did not finish this afternoon's game",
-   "news_url": "https://swisshockeynews.ch/en/shn/medical/julian-schmutz-did-not-finish-this-afternoons-game",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=spengler%20cup%202026"
-  },
-  {
-   "geo": "CA",
-   "term": "tariff",
+   "term": "wrexham vs bolton",
    "traffic": "1000+",
-   "news_title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "news_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=tariff"
+   "news_title": "Wrexham v Bolton Wanderers: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cq8jj8w13wk8t",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=wrexham%20vs%20bolton"
   },
   {
-   "geo": "CA",
-   "term": "reine camilla",
-   "traffic": "200+",
-   "news_title": "Le roi Charles III fait le point sur l'état de santé de son épouse Camilla",
-   "news_url": "https://www.tvanouvelles.ca/2026/12/31/le-roi-charles-iii-fait-le-point-sur-letat-de-sante-de-son-epouse-camilla",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=reine%20camilla"
-  },
-  {
-   "geo": "CA",
-   "term": "spengler cup",
-   "traffic": "100+",
-   "news_title": "Liveticker US Collegiate Selects - Frölunda HC 5:4 | Finale, Spengler Cup 2026",
-   "news_url": "https://www.sport.de/eishockey/spengler-cup/ma12747420/us-collegiate-selects_froelunda-hc/liveticker/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=spengler%20cup"
-  },
-  {
-   "geo": "CA",
-   "term": "california weather",
+   "geo": "GB",
+   "term": "norwich city vs lincoln city",
    "traffic": "1000+",
-   "news_title": "Live updates: California storms’ flood threat to shift toward Los Angeles as blizzard conditions shut ski resorts",
-   "news_url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=california%20weather"
+   "news_title": "Norwich City v Lincoln City: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cqwyypxrw8r3t",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=norwich%20city%20vs%20lincoln%20city"
   },
   {
-   "geo": "CA",
-   "term": "le devoir",
-   "traffic": "100+",
-   "news_title": "Des Québécois laissent Muse entrer dans leur vie",
-   "news_url": "https://www.ledevoir.com/actualites/societe/1035380/quebecois-laissent-muse-entrer-vie",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=le%20devoir"
-  },
-  {
-   "geo": "CA",
-   "term": "you can see everything",
-   "traffic": "100+",
-   "news_title": "'You Can See Everything' review: A cruel display of virtuosity and a document of our time",
-   "news_url": "https://www.lemonde.fr/en/culture/article/2026/12/29/you-can-see-everything-review-a-cruel-display-of-virtuosity-and-a-document-of-our-time_6815833_30.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=you%20can%20see%20everything"
-  },
-  {
-   "geo": "CA",
-   "term": "rose bowl parade 2027",
-   "traffic": "200+",
-   "news_title": "Rose Parade postponed, but game remains on as scheduled",
-   "news_url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=rose%20bowl%20parade%202027"
-  },
-  {
-   "geo": "AU",
-   "term": "new york time",
-   "traffic": "100+",
-   "news_title": "Fifty Headlines, One Target: Does The New York Times Have an Elon Musk Problem?",
-   "news_url": "https://vocal.media/journal/fifty-headlines-one-target-does-the-new-york-times-have-an-elon-musk-problem",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=new%20york%20time"
-  },
-  {
-   "geo": "AU",
-   "term": "prince",
+   "geo": "GB",
+   "term": "derby county vs blackburn rovers",
    "traffic": "1000+",
-   "news_title": "Will, Kate send clear message to Harry, Meg",
-   "news_url": "https://www.news.com.au/entertainment/celebrity-life/royals/will-and-kate-send-clear-message-to-harry-and-meghan-in-video/news-story/39018ee85cf586296e41ade6357ea7cd",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=prince"
+   "news_title": "Derby County v Blackburn Rovers: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/ckzddlgvqv6rt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=derby%20county%20vs%20blackburn%20rovers"
   },
   {
-   "geo": "AU",
-   "term": "theft",
-   "traffic": "200+",
-   "news_title": "Why thieves are ignoring luxury cars to steal a specific Toyota across Melbourne",
-   "news_url": "https://www.theage.com.au/national/victoria/why-thieves-are-ignoring-luxury-cars-to-steal-a-specific-toyota-across-melbourne-20261231-p61o1c.html",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=theft"
-  },
-  {
-   "geo": "AU",
-   "term": "time countdown",
+   "geo": "GB",
+   "term": "swansea vs charlton",
    "traffic": "500+",
-   "news_title": "25 Years Later, The Lord of the Rings Officially Brings Back 5 Iconic Characters for a New Crossover",
-   "news_url": "https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=time%20countdown"
+   "news_title": "Swansea City v Charlton Athletic: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cm4gg348r84lt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=swansea%20vs%20charlton"
   },
   {
-   "geo": "AU",
-   "term": "live countdown",
-   "traffic": "5000+",
-   "news_title": "NYPD outlines Times Square New Year's Eve security plans amid heightened concern over Cuba strikes",
-   "news_url": "https://abc7ny.com/post/nypd-outline-times-square-new-years-eve-security-plans-amid-heightened-concern-cuba-strikes/20207818/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=live%20countdown"
-  },
-  {
-   "geo": "AU",
-   "term": "countdown to midnight",
-   "traffic": "200+",
-   "news_title": "Video: New Year's Eve marks the start of a dry and cool stretch of weather",
-   "news_url": "https://www.wmur.com/article/wmur-weather-forecast-evening-12302026/74820540",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=countdown%20to%20midnight"
-  },
-  {
-   "geo": "AU",
-   "term": "live new year countdown",
-   "traffic": "200+",
-   "news_title": "CNN Rings in 2027 from Across the Asia Pacific, Delivers a Global New Year’s Eve Celebration with Live Coverage",
-   "news_url": "https://www.cnn.com/pressroom/cnn-international/2026/12/23/cnn-rings-in-2027-from-across-the-asia-pacific-delivers-a-global-new-years-eve-celebration-with-live-coverage",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=live%20new%20year%20countdown"
-  },
-  {
-   "geo": "AU",
-   "term": "7 news",
-   "traffic": "200+",
-   "news_title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-   "news_url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=7%20news"
-  },
-  {
-   "geo": "AU",
-   "term": "7news",
-   "traffic": "100+",
-   "news_title": "Pint-sized driveway thieves caught on camera",
-   "news_url": "https://thewest.com.au/news/crime/bad-santa-and-little-helpers-spark-crime-alert-in-perths-southern-suburbs-c-23355576",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=7news"
-  },
-  {
-   "geo": "AU",
-   "term": "sbs",
-   "traffic": "100+",
-   "news_title": "DAY6’s Young K, A2O LITE, And BEBE To Perform At 2026 SBS Drama Awards",
-   "news_url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=sbs"
-  },
-  {
-   "geo": "DE",
-   "term": "hotel",
+   "geo": "GB",
+   "term": "watford vs qpr",
    "traffic": "500+",
-   "news_title": "The Best Hotels Our Editors Visited in 2026",
-   "news_url": "https://www.saveur.com/travel/best-hotels-2026/",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=hotel"
+   "news_title": "Watford v Queens Park Rangers: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cklyynx8wq95t",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=watford%20vs%20qpr"
   },
   {
-   "geo": "DE",
-   "term": "kaschmir",
-   "traffic": "200+",
-   "news_title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-   "news_url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=kaschmir"
-  },
-  {
-   "geo": "DE",
-   "term": "unternehmer",
+   "geo": "GB",
+   "term": "west brom vs stoke city",
    "traffic": "500+",
-   "news_title": "„Koalition hat einmal mehr nicht geliefert“ – Wirtschaft rechnet mit Bundesregierung ab",
-   "news_url": "https://www.welt.de/wirtschaft/article6b34a326a11b8fcd3184e71f/deutsche-konjunktur-koalition-hat-einmal-mehr-nicht-geliefert-wirtschaft-rechnet-mit-bundesregierung-ab.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=unternehmer"
+   "news_title": "West Bromwich Albion v Stoke City: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cr744exzw78gt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=west%20brom%20vs%20stoke%20city"
   },
   {
-   "geo": "DE",
-   "term": "krefeld",
+   "geo": "GB",
+   "term": "southampton vs cardiff city",
    "traffic": "200+",
-   "news_title": "Diese WZ-Artikel aus Krefeld wurden 2026 am meisten gelesen",
-   "news_url": "https://www.wz.de/nrw/krefeld/krefeld-diese-artikel-wurden-2026-am-meisten-gelesen_aid-160792211",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=krefeld"
+   "news_title": "Southampton v Cardiff City: Championship stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/ckx224d3yd35t",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=southampton%20vs%20cardiff%20city"
   },
   {
-   "geo": "DE",
-   "term": "feuerwerk sydney",
+   "geo": "GB",
+   "term": "wycombe vs leicester city",
    "traffic": "200+",
-   "news_title": "Watch New Year's Eve celebrations live as world rings in 2027",
-   "news_url": "https://www.bbc.com/news/live/cw4gny1m62y3t",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=feuerwerk%20sydney"
+   "news_title": "Wycombe Wanderers v Leicester City: League One stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cjr446dwkkkzt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=wycombe%20vs%20leicester%20city"
   },
   {
-   "geo": "DE",
-   "term": "fc bayern münchen marcus rashford",
-   "traffic": "1000+",
-   "news_title": "Rashford-Deal wird für Bayern immer komplizierter",
-   "news_url": "https://www.sport.de/news/ne17577207/fc-bayern--rashford-deal-wird-fuer-bayern-komplizierter---winter-transfer-vom-tisch/",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=fc%20bayern%20m%C3%BCnchen%20marcus%20rashford"
+   "geo": "GB",
+   "term": "port vale vs fleetwood",
+   "traffic": "200+",
+   "news_title": "Port Vale v Fleetwood Town: League Two stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cm933qn916zet",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=port%20vale%20vs%20fleetwood"
   },
   {
-   "geo": "DE",
-   "term": "nordkorea",
-   "traffic": "1000+",
-   "news_title": "Nordkorea: Krypto-Diebstähle 2026 auf Rekordniveau geschätzt",
-   "news_url": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=nordkorea"
-  },
-  {
-   "geo": "DE",
-   "term": "garmisch partenkirchen",
-   "traffic": "1000+",
-   "news_title": "Vierschanzentournee: Skispringen der Frauen in Garmisch-Partenkirchen - die Quali im Re-Live",
-   "news_url": "https://www.sportschau.de/video/skispringen-der-frauen-in-garmisch-partenkirchen-die-quali-im-re-live,video-quali-damen-100.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=garmisch%20partenkirchen"
-  },
-  {
-   "geo": "DE",
-   "term": "eagles",
+   "geo": "CA",
+   "term": "winter storm",
    "traffic": "2000+",
-   "news_title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
-   "news_url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=eagles"
+   "news_title": "300+ cm: Extreme snow, flash flooding hitting California",
+   "news_url": "https://www.theweathernetwork.com/en/news/weather/severe/300-cm-extreme-snow-flash-flooding-hitting-los-angeles-san-diego-california",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=winter%20storm"
+  },
+  {
+   "geo": "CA",
+   "term": "agression",
+   "traffic": "500+",
+   "news_title": "Montréal | Un homme de 59 ans se trouve dans un état critique après une agression",
+   "news_url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/montreal/un-homme-de-59-ans-se-trouve-dans-un-etat-critique-apres-une-agression.php",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=agression"
+  },
+  {
+   "geo": "CA",
+   "term": "coronation street coronation street",
+   "traffic": "100+",
+   "news_title": "Coronation Street lines up emotional 2027 scenes for Kit and Sally",
+   "news_url": "https://www.digitalspy.com/soaps/coronation-street/a74752960/coronation-street-spoilers-kit-sally-2027-scenes/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=coronation%20street%20coronation%20street"
+  },
+  {
+   "geo": "CA",
+   "term": "stellantis",
+   "traffic": "100+",
+   "news_title": "Stellantis reassures Kaulig Racing of commitment to NASCAR",
+   "news_url": "https://www.jayski.com/2027/01/01/stellantis-reassures-kaulig-racing-of-commitment-to-nascar/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=stellantis"
+  },
+  {
+   "geo": "CA",
+   "term": "howard lutnick",
+   "traffic": "100+",
+   "news_title": "Howard Lutnick now says TikTok ‘inadvertently’ tried to send cash to his agency after scrutiny into Trump’s DC projects",
+   "news_url": "https://www.independent.co.uk/news/world/americas/us-politics/lutnick-tiktok-settlement-trump-construction-projects-b3110828.html",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=howard%20lutnick"
+  },
+  {
+   "geo": "CA",
+   "term": "carole pope",
+   "traffic": "500+",
+   "news_title": "Frank McKenna promoted to highest level of Order of Canada",
+   "news_url": "https://www.cbc.ca/news/canada/new-brunswick/frank-mckenna-order-of-canada-9.7478492",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=carole%20pope"
+  },
+  {
+   "geo": "CA",
+   "term": "john goodman",
+   "traffic": "200+",
+   "news_title": "John Goodman, 74, Lost 200 Pounds on an Ancient Diet Tied to 23% Lower Dementia Risk",
+   "news_url": "https://www.mensjournal.com/news/john-goodman-74-lost-200-pounds-on-an-ancient-diet-tied-to-23-lower-dementia-risk",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=john%20goodman"
+  },
+  {
+   "geo": "CA",
+   "term": "playstation plus games",
+   "traffic": "500+",
+   "news_title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+   "news_url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=playstation%20plus%20games"
+  },
+  {
+   "geo": "CA",
+   "term": "elizabeth holmes",
+   "traffic": "200+",
+   "news_title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+   "news_url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=elizabeth%20holmes"
+  },
+  {
+   "geo": "CA",
+   "term": "the twin netflix",
+   "traffic": "100+",
+   "news_title": "The Twin review – double Jamie Dornan makes for irresistible fun",
+   "news_url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=the%20twin%20netflix"
+  },
+  {
+   "geo": "AU",
+   "term": "british royal family 2027 challenges",
+   "traffic": "200+",
+   "news_title": "The Royal Family Face a Big Danger in 2027, Per Royal Author",
+   "news_url": "https://www.marieclaire.com/celebrity/royals/royal-family-biggest-danger-2027-princess-kate-prince-william-king-charles/",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=british%20royal%20family%202027%20challenges"
+  },
+  {
+   "geo": "AU",
+   "term": "robinio vaz",
+   "traffic": "200+",
+   "news_title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+   "news_url": "https://www.espn.com.au/football/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=robinio%20vaz"
+  },
+  {
+   "geo": "AU",
+   "term": "jerome kym",
+   "traffic": "200+",
+   "news_title": "Tennis live updates: Reigning champs take early lead in deja-vu match up",
+   "news_url": "https://www.nine.com.au/sport/tennis/united-cup-live-results-croatia-kazakhstan-poland-switzerland-brisbane-international-20270101-p61pn0.html",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=jerome%20kym"
+  },
+  {
+   "geo": "AU",
+   "term": "ashley judd",
+   "traffic": "200+",
+   "news_title": "Ashley Judd Marks 20 Years of Sobriety: ‘Recovery from the Family Disease of Alcoholism’",
+   "news_url": "https://people.com/ashley-judd-celebrates-20-years-recovery-from-family-disease-alcoholism-12432049",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=ashley%20judd"
+  },
+  {
+   "geo": "AU",
+   "term": "bevon jacobs",
+   "traffic": "200+",
+   "news_title": "PSL 12: Quetta Gladiators Retain Bevon Jacobs, Who Scored Two-Thirds of Last Season’s Runs in Boundaries",
+   "news_url": "https://www.urdupoint.com/en/sports/quetta-gladiators-retain-bevon-jacobs-psl-12-2324499.html",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bevon%20jacobs"
+  },
+  {
+   "geo": "AU",
+   "term": "millwall vs wolves",
+   "traffic": "500+",
+   "news_title": "Championship: Servais' double puts Millwall 2-0 up against Wolves",
+   "news_url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=millwall%20vs%20wolves"
+  },
+  {
+   "geo": "AU",
+   "term": "fireworks perth tonight",
+   "traffic": "200+",
+   "news_title": "Perth New Year’s Eve 2027: Fireworks draw thousands to CBD as revellers celebrate",
+   "news_url": "https://thewest.com.au/news/perth/perth-new-years-eve-2027-fireworks-draw-thousands-to-cbd-as-revellers-celebrate-c-23356357",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=fireworks%20perth%20tonight"
+  },
+  {
+   "geo": "AU",
+   "term": "bbl table",
+   "traffic": "100+",
+   "news_title": "Stokes' all-round show takes Adelaide Strikers to the top",
+   "news_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/match-report",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bbl%20table"
+  },
+  {
+   "geo": "AU",
+   "term": "hobart hurricanes vs brisbane heat standings",
+   "traffic": "10000+",
+   "news_title": "Hurricanes lose another star to injury as rough BBL|16 continues",
+   "news_url": "https://www.cricket.com.au/news/4629985/hurricanes-lose-another-star-to-injury-as-rough-bbl16-continues-big-bash-nikhil-chaudhary-hobart-gabba-brisbane-heat-match-news-latest",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=hobart%20hurricanes%20vs%20brisbane%20heat%20standings"
+  },
+  {
+   "geo": "AU",
+   "term": "tim robinson cricket",
+   "traffic": "100+",
+   "news_title": "Watch: Tim Robinson flies through the air to pull off an incredible one-handed diving catch in BBL",
+   "news_url": "https://m.dailyhunt.in/news/india/english/cricket+addictor+english-epaper-cricaden/watch+tim+robinson+flies+through+the+air+to+pull+off+an+incredible+onehanded+diving+catch+in+bbl-newsid-n738321021",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=tim%20robinson%20cricket"
   },
   {
    "geo": "DE",
-   "term": "benedict hollerbach",
+   "term": "marisa burger",
+   "traffic": "1000+",
+   "news_title": "Nach \"Rosenheim-Cops\"-Aus: Marisa Burger freut sich über Baby",
+   "news_url": "https://www.prisma.de/news/stars/Nach-Rosenheim-Cops-Aus-Marisa-Burger-freut-sich-ueber-Baby,58534316",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=marisa%20burger"
+  },
+  {
+   "geo": "DE",
+   "term": "darts wm finale",
    "traffic": "2000+",
-   "news_title": "Bittere Parallele: Hollerbach fehlt Mainz bis Saisonende",
-   "news_url": "https://www.kicker.de/bittere-parallele-hollerbach-fehlt-mainz-bis-saisonende-1285199/artikel",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=benedict%20hollerbach"
+   "news_title": "Der Spielplan der Darts-WM 2027",
+   "news_url": "https://www.kicker.de/der-spielplan-der-darts-wm-2027-1276609/artikel",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=darts%20wm%20finale"
+  },
+  {
+   "geo": "DE",
+   "term": "samsung galaxy s27",
+   "traffic": "200+",
+   "news_title": "Vergesst das Samsung Galaxy S27: Für wen sich der Umstieg auf das S26 jetzt lohnt",
+   "news_url": "https://www.netzwelt.de/schnaeppchen/262623-vergesst-samsung-galaxy-s27-wen-umstieg-s26-lohnt.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=samsung%20galaxy%20s27"
+  },
+  {
+   "geo": "DE",
+   "term": "xrp kurs dollar",
+   "traffic": "200+",
+   "news_title": "Alarmzeichen bei XRP? Wale und ETF-Anleger ziehen sich gleichzeitig zurück – Jetzt hängt der Kurs an den Privatanlegern",
+   "news_url": "https://www.finanzen.net/nachricht/devisen/krypto-fokus-xrp-unter-druck-wale-ziehen-sich-zurueck-etfs-auf-rekordtief-haelt-diese-wichtige-kursmarke-00-16127847",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=xrp%20kurs%20dollar"
+  },
+  {
+   "geo": "DE",
+   "term": "dessau-roßlau",
+   "traffic": "200+",
+   "news_title": "Kind von Rakete verletzt, Kellerbrand in Dessau - Das war die Silvesternacht in Dessau-Roßlau",
+   "news_url": "https://www.mz.de/lokal/dessau-rosslau/kind-von-rakete-verletzt-kellerbrand-in-dessau-das-war-die-silvesternacht-in-dessau-rosslau-4382488",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=dessau-ro%C3%9Flau"
+  },
+  {
+   "geo": "DE",
+   "term": "schalke 04",
+   "traffic": "1000+",
+   "news_title": "Geheimtipp: Sturm-Riese zu Schalke 04?",
+   "news_url": "https://www.fussballtransfers.com/a428573366787089949-geheimtipp-sturm-riese-zu-schalke-04",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=schalke%2004"
+  },
+  {
+   "geo": "DE",
+   "term": "würzburg",
+   "traffic": "500+",
+   "news_title": "Unterfranken: Polizei zieht Bilanz",
+   "news_url": "https://www.radiogong.com/unterfranken-polizei-zieht-bilanz-414770/",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=w%C3%BCrzburg"
+  },
+  {
+   "geo": "DE",
+   "term": "luca roth",
+   "traffic": "500+",
+   "news_title": "Tournee-Auftakt in Oberstdorf: Luca Roth - \"Nicht richtig in Tritt gekommen\"",
+   "news_url": "https://www.sportschau.de/wintersport/skispringen/luca-roth-nicht-richtig-in-tritt-gekommen,int-vst-oberstdorf-roth-100.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=luca%20roth"
+  },
+  {
+   "geo": "DE",
+   "term": "helmstedt",
+   "traffic": "200+",
+   "news_title": "Silvester im Kreis Helmstedt: So lief der Jahreswechsel",
+   "news_url": "https://www.braunschweiger-zeitung.de/niedersachsen/helmstedt/article414069566/.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=helmstedt"
+  },
+  {
+   "geo": "DE",
+   "term": "польша",
+   "traffic": "200+",
+   "news_title": "МИД Польши направил России ноту протеста из-за упавшего дрона",
+   "news_url": "https://www.svoboda.org/a/mid-poljshi-napravil-rossii-notu-protesta-iz-za-upavshego-drona/33931705.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=%D0%BF%D0%BE%D0%BB%D1%8C%D1%88%D0%B0"
   }
  ],
  "competitors": [
   {
-   "domain": "mykidztoys.com",
-   "url": "https://mykidztoys.com",
+   "domain": "tabasquishy.com",
+   "url": "https://tabasquishy.com",
    "source": "siz qo'shgan",
-   "first_tracked": "2026-12-16",
+   "first_tracked": "2026-12-25",
    "products_count": 500,
    "currency": "USD",
    "new_today": [
     {
-     "title": "Fuggler Squishy Cube",
-     "handle": "fuggler-squishy-cube",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-30",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fuggler-squishy-cube"
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
+     "price": 19.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+    },
+    {
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+    },
+    {
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+    },
+    {
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
+     "price": 39.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+    },
+    {
+     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
+     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/a-little-joy-3-piece-taba-squishy-gift-box"
+    },
+    {
+     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
+     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
+     "price": 34.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-happy-box-5-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
+     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
+     "price": 59.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-soft-power-box-8-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "Pink Paradise – Taba Squishy Gift Box",
+     "handle": "pink-paradise-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/pink-paradise-taba-squishy-gift-box"
+    },
+    {
+     "title": "Sweet Treats – Taba Squishy Gift Box",
+     "handle": "sweet-treats-taba-squishy-gift-box",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/sweet-treats-taba-squishy-gift-box"
+    },
+    {
+     "title": "Cute Companions – Taba Squishy Gift Box",
+     "handle": "cute-companions-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/cute-companions-taba-squishy-gift-box"
+    },
+    {
+     "title": "Mochi & Friends – Taba Squishy Gift Box",
+     "handle": "mochi-friends-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mochi-friends-taba-squishy-gift-box"
     }
    ],
    "price_changes": [],
    "recent_30d": [
     {
-     "title": "Fuggler Squishy Cube",
-     "handle": "fuggler-squishy-cube",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-30",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fuggler-squishy-cube"
-    },
-    {
-     "title": "Crunchy Rose Teddy Bear Squish",
-     "handle": "crunchy-rose-teddy-bear-squish",
-     "price": 14.99,
-     "compare_at": null,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_70e6969a-15d3-4613-b3d1-9acbaa71cc68.jpg?v=1798572082",
-     "type": null,
-     "link": "https://mykidztoys.com/products/crunchy-rose-teddy-bear-squish"
-    },
-    {
-     "title": "Smooch Frog Valentine",
-     "handle": "smooch-frog-valentine",
+     "title": "Football Taba Squishy",
+     "handle": "football-taba-squishy",
      "price": 12.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D0ADAF7-38BF-4D3A-B828-6614482FA134.png?v=1798500035",
-     "type": null,
-     "link": "https://mykidztoys.com/products/smooch-frog-valentine"
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/football-taba-squishy"
     },
     {
-     "title": "Diva Dashund Valentine Muzzle",
-     "handle": "diva-dashund-valentine-muzzle",
-     "price": 16.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/15926.avif?v=1798499415",
-     "type": null,
-     "link": "https://mykidztoys.com/products/diva-dashund-valentine-muzzle"
+     "title": "Tennis Ball Taba Squishy",
+     "handle": "tennis-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
     },
     {
-     "title": "Golden Valentine Teddy",
-     "handle": "golden-valentine-teddy",
-     "price": 20.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
-     "type": null,
-     "link": "https://mykidztoys.com/products/golden-valentine-teddy"
+     "title": "Baseball Taba Squishy",
+     "handle": "baseball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
     },
     {
-     "title": "Valentine Teddy with Stitched Heart",
-     "handle": "valentine-teddy-with-stitched-heart",
+     "title": "Volleyball Taba Squishy",
+     "handle": "volleyball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+    },
+    {
+     "title": "Basketball Taba Squishy",
+     "handle": "basketball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+    },
+    {
+     "title": "Soccer Ball Taba Squishy",
+     "handle": "soccer-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+    },
+    {
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
      "price": 19.99,
-     "compare_at": null,
+     "compare_at": 0.0,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D04DE7D-E906-4937-BB4A-3351FF5AB49B.png?v=1798498954",
-     "type": null,
-     "link": "https://mykidztoys.com/products/valentine-teddy-with-stitched-heart"
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
     },
     {
-     "title": "Gummy Candy Kit- Hearts, Roses, And Cupids",
-     "handle": "gummy-candy-kit-hearts-roses-and-cupids",
-     "price": 14.99,
-     "compare_at": null,
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_f6991422-ed6f-4b61-b7ad-f649413ed1db.jpg?v=1798498003",
-     "type": null,
-     "link": "https://mykidztoys.com/products/gummy-candy-kit-hearts-roses-and-cupids"
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
     },
     {
-     "title": "Fluffmellies Slow rise 6 pack bread",
-     "handle": "fluffmellies-slow-rise-6-pack-bread",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-12-27",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_95c5f10d-692b-49d0-b7b5-bf2f54a2eb44.jpg?v=1798395771",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fluffmellies-slow-rise-6-pack-bread"
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
     },
     {
-     "title": "Fluffmellies mini bread mystery box",
-     "handle": "fluffmellies-mini-bread-mystery-box",
-     "price": 7.99,
-     "compare_at": null,
-     "created": "2026-12-27",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_c9060bf1-7911-490f-9ed3-c8c418c724b7.jpg?v=1798395688",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fluffmellies-mini-bread-mystery-box"
-    },
-    {
-     "title": "Crazy Arons Glam and Jam (large)",
-     "handle": "crazy-arons-glam-and-jam-large",
-     "price": 25.99,
-     "compare_at": null,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6e115dd3-9603-4e95-a009-c829a5cd5ac6.jpg?v=1798047235",
-     "type": null,
-     "link": "https://mykidztoys.com/products/crazy-arons-glam-and-jam-large"
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
+     "price": 39.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
     }
    ],
    "products": [
     {
-     "title": "Fuggler Squishy Cube",
-     "handle": "fuggler-squishy-cube",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-30",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fuggler-squishy-cube"
-    },
-    {
-     "title": "Crunchy Rose Teddy Bear Squish",
-     "handle": "crunchy-rose-teddy-bear-squish",
-     "price": 14.99,
-     "compare_at": null,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_70e6969a-15d3-4613-b3d1-9acbaa71cc68.jpg?v=1798572082",
-     "type": null,
-     "link": "https://mykidztoys.com/products/crunchy-rose-teddy-bear-squish"
-    },
-    {
-     "title": "Smooch Frog Valentine",
-     "handle": "smooch-frog-valentine",
+     "title": "Football Taba Squishy",
+     "handle": "football-taba-squishy",
      "price": 12.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D0ADAF7-38BF-4D3A-B828-6614482FA134.png?v=1798500035",
-     "type": null,
-     "link": "https://mykidztoys.com/products/smooch-frog-valentine"
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/football-taba-squishy"
     },
     {
-     "title": "Diva Dashund Valentine Muzzle",
-     "handle": "diva-dashund-valentine-muzzle",
-     "price": 16.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/15926.avif?v=1798499415",
-     "type": null,
-     "link": "https://mykidztoys.com/products/diva-dashund-valentine-muzzle"
+     "title": "Tennis Ball Taba Squishy",
+     "handle": "tennis-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
     },
     {
-     "title": "Golden Valentine Teddy",
-     "handle": "golden-valentine-teddy",
-     "price": 20.99,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
-     "type": null,
-     "link": "https://mykidztoys.com/products/golden-valentine-teddy"
+     "title": "Baseball Taba Squishy",
+     "handle": "baseball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
     },
     {
-     "title": "Valentine Teddy with Stitched Heart",
-     "handle": "valentine-teddy-with-stitched-heart",
+     "title": "Volleyball Taba Squishy",
+     "handle": "volleyball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+    },
+    {
+     "title": "Basketball Taba Squishy",
+     "handle": "basketball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+    },
+    {
+     "title": "Soccer Ball Taba Squishy",
+     "handle": "soccer-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+    },
+    {
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
      "price": 19.99,
-     "compare_at": null,
+     "compare_at": 0.0,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D04DE7D-E906-4937-BB4A-3351FF5AB49B.png?v=1798498954",
-     "type": null,
-     "link": "https://mykidztoys.com/products/valentine-teddy-with-stitched-heart"
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
     },
     {
-     "title": "Gummy Candy Kit- Hearts, Roses, And Cupids",
-     "handle": "gummy-candy-kit-hearts-roses-and-cupids",
-     "price": 14.99,
-     "compare_at": null,
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
      "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_f6991422-ed6f-4b61-b7ad-f649413ed1db.jpg?v=1798498003",
-     "type": null,
-     "link": "https://mykidztoys.com/products/gummy-candy-kit-hearts-roses-and-cupids"
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
     },
     {
-     "title": "Fluffmellies Slow rise 6 pack bread",
-     "handle": "fluffmellies-slow-rise-6-pack-bread",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-12-27",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_95c5f10d-692b-49d0-b7b5-bf2f54a2eb44.jpg?v=1798395771",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fluffmellies-slow-rise-6-pack-bread"
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
     },
     {
-     "title": "Fluffmellies mini bread mystery box",
-     "handle": "fluffmellies-mini-bread-mystery-box",
-     "price": 7.99,
-     "compare_at": null,
-     "created": "2026-12-27",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_c9060bf1-7911-490f-9ed3-c8c418c724b7.jpg?v=1798395688",
-     "type": null,
-     "link": "https://mykidztoys.com/products/fluffmellies-mini-bread-mystery-box"
-    },
-    {
-     "title": "Crazy Arons Glam and Jam (large)",
-     "handle": "crazy-arons-glam-and-jam-large",
-     "price": 25.99,
-     "compare_at": null,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6e115dd3-9603-4e95-a009-c829a5cd5ac6.jpg?v=1798047235",
-     "type": null,
-     "link": "https://mykidztoys.com/products/crazy-arons-glam-and-jam-large"
-    },
-    {
-     "title": "Crazy Arons Better butter (Large)",
-     "handle": "crazy-arons-better-butter-large",
-     "price": 25.99,
-     "compare_at": null,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_d024f4ac-d4cd-48f4-897b-6f39ba1204a9.jpg?v=1798046837",
-     "type": null,
-     "link": "https://mykidztoys.com/products/crazy-arons-better-butter-large"
-    },
-    {
-     "title": "Kidoozie Drop n Roll",
-     "handle": "kidoozie-drop-n-roll",
-     "price": 28.99,
-     "compare_at": null,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6a6322f8-c40c-4fab-b640-5e679be69b1c.jpg?v=1798046053",
-     "type": null,
-     "link": "https://mykidztoys.com/products/kidoozie-drop-n-roll"
-    },
-    {
-     "title": "Paper roll squishy toy",
-     "handle": "paper-roll-squishy-toy",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_ef1c7e5d-7369-4de8-908c-58f21f72e96e.jpg?v=1797976078",
-     "type": null,
-     "link": "https://mykidztoys.com/products/paper-roll-squishy-toy"
-    },
-    {
-     "title": "Four Leaf Clover Squishy",
-     "handle": "four-leaf-clover-squishy",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_2c6df39d-ccf5-41a7-99c0-707c36bbd836.jpg?v=1797975945",
-     "type": null,
-     "link": "https://mykidztoys.com/products/four-leaf-clover-squishy"
-    },
-    {
-     "title": "Butter Squishers",
-     "handle": "butter-squishers",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_ba29eca2-1e5e-45b8-b5c1-b53a83b5d943.jpg?v=1797975845",
-     "type": null,
-     "link": "https://mykidztoys.com/products/butter-squishers"
-    },
-    {
-     "title": "Reindeer Needoh",
-     "handle": "reindeer-needoh",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/reindeer-needoh"
-    },
-    {
-     "title": "Mideer 3D Filmscope",
-     "handle": "mideer-3d-filmscope",
-     "price": 23.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/855a92548fa07f2ee0e2a2532ae3d002901b2dea3b4af77bea1e3bcc5bcb3e0a.webp?v=1797968141",
-     "type": null,
-     "link": "https://mykidztoys.com/products/mideer-3d-filmscope"
-    },
-    {
-     "title": "Artist Puzzle: Christmas Gift Exchange Party 120 p",
-     "handle": "artist-puzzle-christmas-gift-exchange-party-120-p",
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
      "price": 39.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_46524402-1d34-44c9-9387-2facd32bacdf.jpg?v=1797967959",
-     "type": null,
-     "link": "https://mykidztoys.com/products/artist-puzzle-christmas-gift-exchange-party-120-p"
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
     },
     {
-     "title": "Christmas Rotating Muisc 3D puzzle",
-     "handle": "christmas-rotating-muisc-3d-puzzle",
-     "price": 53.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_31a3eeff-fb70-4fff-949d-7481495206f4.jpg?v=1797967809",
-     "type": null,
-     "link": "https://mykidztoys.com/products/christmas-rotating-muisc-3d-puzzle"
+     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
+     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/a-little-joy-3-piece-taba-squishy-gift-box"
     },
     {
-     "title": "Mideer Colorful Christmas Wreath Craft",
-     "handle": "mideer-colorful-christmas-wreath-craft",
+     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
+     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
+     "price": 34.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-happy-box-5-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
+     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
+     "price": 59.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-soft-power-box-8-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "Pink Paradise – Taba Squishy Gift Box",
+     "handle": "pink-paradise-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/pink-paradise-taba-squishy-gift-box"
+    },
+    {
+     "title": "Sweet Treats – Taba Squishy Gift Box",
+     "handle": "sweet-treats-taba-squishy-gift-box",
      "price": 29.99,
-     "compare_at": null,
-     "created": "2026-12-22",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_ac5e0b20-6fbd-4b2a-868a-e5864f35879e.jpg?v=1797961967",
-     "type": null,
-     "link": "https://mykidztoys.com/products/mideer-colorful-christmas-wreath-craft"
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/sweet-treats-taba-squishy-gift-box"
     },
     {
-     "title": "Mini gummy bears",
-     "handle": "mini-gummy-bears",
-     "price": 6.99,
-     "compare_at": 1.0,
-     "created": "2026-12-21",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/mini-gummy-bears"
+     "title": "Cute Companions – Taba Squishy Gift Box",
+     "handle": "cute-companions-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/cute-companions-taba-squishy-gift-box"
     },
     {
-     "title": "Balloon Animal Craft Kit",
-     "handle": "balloon-animal-craft-kit",
+     "title": "Mochi & Friends – Taba Squishy Gift Box",
+     "handle": "mochi-friends-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mochi-friends-taba-squishy-gift-box"
+    },
+    {
+     "title": "Crunchy Pineapple Bun Taba Squishy",
+     "handle": "crunchy-pineapple-bun-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/02a9c6f8e48bfce53dc5ffd7f1a05ba4.png?v=1798014726",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-pineapple-bun-taba-squishy"
+    },
+    {
+     "title": "Crunchy Soap Bar Taba Squishy",
+     "handle": "crunchy-soap-bar-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6f7e2f566b4963ccf7066225cfe103e2.png?v=1798014723",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-soap-bar-taba-squishy"
+    },
+    {
+     "title": "Crunchy Peanut Taba Squishy",
+     "handle": "crunchy-peanut-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/af55b700a1b963d934e9eed2c7017185.png?v=1798014720",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-peanut-taba-squishy"
+    },
+    {
+     "title": "Crunchy Swiss Cheese Taba Squishy",
+     "handle": "crunchy-swiss-cheese-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e85b3f326e9596ce391eda4945e1eef7.png?v=1798014718",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-swiss-cheese-taba-squishy"
+    },
+    {
+     "title": "Crunchy Caramel Pudding Taba Squishy",
+     "handle": "crunchy-caramel-pudding-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5e85a22f2a191e845a28d92df752c013.png?v=1798014714",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-caramel-pudding-taba-squishy"
+    },
+    {
+     "title": "Crunchy Sweet Corn Taba Squishy",
+     "handle": "crunchy-sweet-corn-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/11748a2373c4e56621baaa0ed61e5ee2.png?v=1798014711",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-sweet-corn-taba-squishy"
+    },
+    {
+     "title": "Crunchy Potato Taba Squishy",
+     "handle": "crunchy-potato-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/ae1746960000e555d881f3a4aeca5921.png?v=1798014709",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-potato-taba-squishy"
+    },
+    {
+     "title": "Crunchy Butter Stick Taba Squishy",
+     "handle": "crunchy-butter-stick-taba-squishy",
      "price": 13.99,
-     "compare_at": null,
-     "created": "2026-12-21",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/462001f28e569ab875d2a665b845153881728cd42aea131f75a97ccd01f6d73d.webp?v=1797882194",
-     "type": null,
-     "link": "https://mykidztoys.com/products/balloon-animal-craft-kit"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a55c3fb5e0b69e8ae3fac7f9314eeb45.png?v=1798014705",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-butter-stick-taba-squishy"
     },
     {
-     "title": "Love Dog Mini Plush",
-     "handle": "love-dog-mini-plush",
-     "price": 29.99,
-     "compare_at": null,
-     "created": "2026-12-21",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/3fbf7a5afa2a348629c80dd382817f8438a8056bcbfa48b7c60cf6eff8de1583.webp?v=1797882093",
-     "type": null,
-     "link": "https://mykidztoys.com/products/love-dog-mini-plush"
-    },
-    {
-     "title": "penguin needoh",
-     "handle": "penguin-needoh",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-20",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_4aadaeb5-3649-4cde-bb23-1b5e23f66a6c.jpg?v=1797779083",
-     "type": null,
-     "link": "https://mykidztoys.com/products/penguin-needoh"
-    },
-    {
-     "title": "Doctor Squish Squishy Maker Station",
-     "handle": "doctor-squish-squishy-maker-station",
-     "price": 65.99,
-     "compare_at": null,
-     "created": "2026-12-20",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/IMG_5626.avif?v=1797774622",
-     "type": null,
-     "link": "https://mykidztoys.com/products/doctor-squish-squishy-maker-station"
-    },
-    {
-     "title": "Katie customer 14 items",
-     "handle": "katie-customer-14-items",
-     "price": 108.51,
-     "compare_at": null,
-     "created": "2026-12-18",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/katie-customer-14-items"
-    },
-    {
-     "title": "Super Duper Sugar Squisher Moody Minis",
-     "handle": "super-duper-sugar-squisher-moody-minis",
+     "title": "Wax Cracking Fried Egg & Noodles Taba Squishy",
+     "handle": "wax-cracking-fried-egg-noodles-taba-squishy",
      "price": 9.99,
-     "compare_at": null,
-     "created": "2026-12-18",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/SUG-PLMOOD2_19__11560.webp?v=1797625295",
-     "type": null,
-     "link": "https://mykidztoys.com/products/super-duper-sugar-squisher-moody-minis"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/370d9b8a14e49c695e4d37781e0cdcc8.png?v=1798014703",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-fried-egg-noodles-taba-squishy"
     },
     {
-     "title": "Pguin",
-     "handle": "pguin",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/pguin"
-    },
-    {
-     "title": "FKPUP",
-     "handle": "fkpup",
+     "title": "Wax Cracking Rainbow Marshmallow Taba Squishy",
+     "handle": "wax-cracking-rainbow-marshmallow-taba-squishy",
      "price": 11.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/fkpup"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7e107ebd880e153ab562d45af38f23e9.png?v=1798014700",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-rainbow-marshmallow-taba-squishy"
     },
     {
-     "title": "Slow rise Kitten dumpling 1212",
-     "handle": "slow-rise-kitten-dumpling",
-     "price": 10.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/slow-rise-kitten-dumpling"
-    },
-    {
-     "title": "Cnane",
-     "handle": "cnane",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/cnane"
-    },
-    {
-     "title": "Fkup",
-     "handle": "fkup",
-     "price": 11.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/fkup"
-    },
-    {
-     "title": "Kmtn",
-     "handle": "kmtn",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/kmtn"
-    },
-    {
-     "title": "Clorc",
-     "handle": "clorc",
-     "price": 11.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/clorc"
-    },
-    {
-     "title": "4949 Candy Cane Jumbo",
-     "handle": "4949-candy-cane-jumbo",
-     "price": 19.99,
-     "compare_at": null,
-     "created": "2026-12-16",
-     "image": null,
-     "type": null,
-     "link": "https://mykidztoys.com/products/4949-candy-cane-jumbo"
-    },
-    {
-     "title": "Sweetish Jellies: Bouncy Berries 4.2oz (8-pack)",
-     "handle": "sweetish-jellies-bouncy-berries-4-2oz-8-pack",
+     "title": "Wax Cracking Mini Baguette Taba Squishy",
+     "handle": "wax-cracking-mini-baguette-taba-squishy",
      "price": 9.99,
-     "compare_at": null,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/fc2f50781746a7fccec6a43a904026db7e11e31785e9b87abb00d513a4132ea1.webp?v=1797377036",
-     "type": null,
-     "link": "https://mykidztoys.com/products/sweetish-jellies-bouncy-berries-4-2oz-8-pack"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a22cfa3e7eb309e0cf5e5d8fdf7031d6.png?v=1798014696",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-mini-baguette-taba-squishy"
     },
     {
-     "title": "Sweetish Jellies: Drippy Drops 4.2oz (8-pack)",
-     "handle": "sweetish-jellies-drippy-drops-4-2oz-8-pack",
+     "title": "Wax Cracking Red Bean Milk Sticks Taba Squishy",
+     "handle": "wax-cracking-red-bean-milk-sticks-taba-squishy",
      "price": 9.99,
-     "compare_at": null,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/7237932bf5ac5cda39ff51923f6e0de1b3dd0b60dcc26712288a0f893e5f08a0.webp?v=1797376956",
-     "type": null,
-     "link": "https://mykidztoys.com/products/sweetish-jellies-drippy-drops-4-2oz-8-pack"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7aa403bdcb4ef175af6f6eebc028aaa1.png?v=1798014693",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-red-bean-milk-sticks-taba-squishy"
     },
     {
-     "title": "Sweetish Signature Holiday Mix 1/2lb Bag (12-pack)",
-     "handle": "sweetish-signature-holiday-mix-1-2lb-bag-12-pack",
-     "price": 14.99,
-     "compare_at": null,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/57fe53d336afc98284b93b5e0b8b4393477330b27a1e61dc616f65944a72b1b6.webp?v=1797376463",
-     "type": null,
-     "link": "https://mykidztoys.com/products/sweetish-signature-holiday-mix-1-2lb-bag-12-pack"
+     "title": "Wax Cracking Chocolate Truffles Taba Squishy",
+     "handle": "wax-cracking-chocolate-truffles-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/df0812e88780c0ae51e2754f677c6060.png?v=1798014690",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-truffles-taba-squishy"
     },
     {
-     "title": "Cherry Cute Lip Balm",
-     "handle": "cherry-cute-lip-balm",
+     "title": "Wax Cracking Pastel Cat Paw Taba Squishy",
+     "handle": "wax-cracking-pastel-cat-paw-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a81652618eb5a1e63f940b347c803e42.png?v=1798014687",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-pastel-cat-paw-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Cheese Wedge Taba Squishy",
+     "handle": "wax-cracking-cheese-wedge-taba-squishy",
      "price": 7.99,
-     "compare_at": null,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_a00fe1ef-7f39-4d7e-9a67-5aaac3eefb15.jpg?v=1797356287",
-     "type": null,
-     "link": "https://mykidztoys.com/products/cherry-cute-lip-balm"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7435d3b39305bcc948a8cfe0735bf602.png?v=1798014684",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-cheese-wedge-taba-squishy"
     },
     {
-     "title": "Ice Cream Bag Charm",
-     "handle": "ice-cream-bag-charm",
+     "title": "Wax Cracking Brown Sugar Boba Taba Squishy",
+     "handle": "wax-cracking-brown-sugar-boba-taba-squishy",
      "price": 16.99,
-     "compare_at": null,
-     "created": "2026-12-15",
-     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_8a880847-02ef-4df0-8d94-c5156d377a72.jpg?v=1797356132",
-     "type": null,
-     "link": "https://mykidztoys.com/products/ice-cream-bag-charm"
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/dd3fa7ad8efc05e0ea9ff05795f788f9.jpg?v=1798014680",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-brown-sugar-boba-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Chocolate Bar Taba Squishy",
+     "handle": "wax-cracking-chocolate-bar-taba-squishy",
+     "price": 7.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/315971771b8dbb75c2c6fdb20f247bbe.png?v=1798014678",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-bar-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Molten Sweet Potato Taba Squishy",
+     "handle": "wax-cracking-molten-sweet-potato-taba-squishy",
+     "price": 16.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6a9385f4052b5343590a17719390a749.jpg?v=1798014673",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-molten-sweet-potato-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Double Yolk Egg Taba Squishy",
+     "handle": "wax-cracking-double-yolk-egg-taba-squishy",
+     "price": 16.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6d72931f159f3054f2ea259b2f065aeb.png?v=1798014671",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-double-yolk-egg-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking White & Dark Chocolate Truffles Taba Squishy",
+     "handle": "wax-cracking-white-dark-chocolate-truffles-taba-squishy",
+     "price": 14.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c5818a025238e10defdf305b23ec096b.png?v=1798014667",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-white-dark-chocolate-truffles-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Golden Mango Taba Squishy",
+     "handle": "wax-cracking-golden-mango-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8fc1f21cdb50796413cf521fcf76f7ea.jpg?v=1798014662",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-golden-mango-taba-squishy"
+    },
+    {
+     "title": "TABASQUISHY® Cozy Knit Taba Squishy Series 2 Full Case / Single Blind Box",
+     "handle": "tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box",
+     "price": 21.99,
+     "compare_at": 0.0,
+     "created": "2026-12-14",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6391ace427ade714b70fb966024ae804_59eb621f-49d3-482a-a36a-75d9cc4e89a4.jpg?v=1797243114",
+     "type": "Cozy Knit Premium",
+     "link": "https://tabasquishy.com/products/tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box"
+    },
+    {
+     "title": "RETURNING CUSTOMER GIFT",
+     "handle": "returning-customer-gift",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/TABA2PLUSGIFT.png?v=1797836738",
+     "type": "GIFT",
+     "link": "https://tabasquishy.com/products/returning-customer-gift"
     }
    ],
-   "price_min": 0.5,
-   "price_max": 199.99,
-   "price_avg": 23.9
+   "price_min": 0.99,
+   "price_max": 155.99,
+   "price_avg": 18.43
   },
   {
    "domain": "duocaseco.com",
@@ -1971,6 +2071,523 @@
    "price_avg": 83.19
   },
   {
+   "domain": "mykidztoys.com",
+   "url": "https://mykidztoys.com",
+   "source": "siz qo'shgan",
+   "first_tracked": "2026-12-16",
+   "products_count": 500,
+   "currency": "USD",
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "Fuggler Squishy Cube",
+     "handle": "fuggler-squishy-cube",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-30",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fuggler-squishy-cube"
+    },
+    {
+     "title": "Crunchy Rose Teddy Bear Squish",
+     "handle": "crunchy-rose-teddy-bear-squish",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_70e6969a-15d3-4613-b3d1-9acbaa71cc68.jpg?v=1798572082",
+     "type": null,
+     "link": "https://mykidztoys.com/products/crunchy-rose-teddy-bear-squish"
+    },
+    {
+     "title": "Smooch Frog Valentine",
+     "handle": "smooch-frog-valentine",
+     "price": 12.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D0ADAF7-38BF-4D3A-B828-6614482FA134.png?v=1798500035",
+     "type": null,
+     "link": "https://mykidztoys.com/products/smooch-frog-valentine"
+    },
+    {
+     "title": "Diva Dashund Valentine Muzzle",
+     "handle": "diva-dashund-valentine-muzzle",
+     "price": 16.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/15926.avif?v=1798499415",
+     "type": null,
+     "link": "https://mykidztoys.com/products/diva-dashund-valentine-muzzle"
+    },
+    {
+     "title": "Golden Valentine Teddy",
+     "handle": "golden-valentine-teddy",
+     "price": 20.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
+     "type": null,
+     "link": "https://mykidztoys.com/products/golden-valentine-teddy"
+    },
+    {
+     "title": "Valentine Teddy with Stitched Heart",
+     "handle": "valentine-teddy-with-stitched-heart",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D04DE7D-E906-4937-BB4A-3351FF5AB49B.png?v=1798498954",
+     "type": null,
+     "link": "https://mykidztoys.com/products/valentine-teddy-with-stitched-heart"
+    },
+    {
+     "title": "Gummy Candy Kit- Hearts, Roses, And Cupids",
+     "handle": "gummy-candy-kit-hearts-roses-and-cupids",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_f6991422-ed6f-4b61-b7ad-f649413ed1db.jpg?v=1798498003",
+     "type": null,
+     "link": "https://mykidztoys.com/products/gummy-candy-kit-hearts-roses-and-cupids"
+    },
+    {
+     "title": "Fluffmellies Slow rise 6 pack bread",
+     "handle": "fluffmellies-slow-rise-6-pack-bread",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_95c5f10d-692b-49d0-b7b5-bf2f54a2eb44.jpg?v=1798395771",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fluffmellies-slow-rise-6-pack-bread"
+    },
+    {
+     "title": "Fluffmellies mini bread mystery box",
+     "handle": "fluffmellies-mini-bread-mystery-box",
+     "price": 7.99,
+     "compare_at": null,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_c9060bf1-7911-490f-9ed3-c8c418c724b7.jpg?v=1798395688",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fluffmellies-mini-bread-mystery-box"
+    },
+    {
+     "title": "Crazy Arons Glam and Jam (large)",
+     "handle": "crazy-arons-glam-and-jam-large",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6e115dd3-9603-4e95-a009-c829a5cd5ac6.jpg?v=1798047235",
+     "type": null,
+     "link": "https://mykidztoys.com/products/crazy-arons-glam-and-jam-large"
+    }
+   ],
+   "products": [
+    {
+     "title": "Fuggler Squishy Cube",
+     "handle": "fuggler-squishy-cube",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-30",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/Fuggler-Surprise-Squishy-Cube-Mystery-Box-Collectible-Squeeze-Toy-1-Random-Piece_865c5ff2-b8be-4ee6-b4ac-089b765c515a.4c2522edf0b440c5f05788b018e48cc4.avif?v=1798664176",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fuggler-squishy-cube"
+    },
+    {
+     "title": "Crunchy Rose Teddy Bear Squish",
+     "handle": "crunchy-rose-teddy-bear-squish",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_70e6969a-15d3-4613-b3d1-9acbaa71cc68.jpg?v=1798572082",
+     "type": null,
+     "link": "https://mykidztoys.com/products/crunchy-rose-teddy-bear-squish"
+    },
+    {
+     "title": "Smooch Frog Valentine",
+     "handle": "smooch-frog-valentine",
+     "price": 12.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D0ADAF7-38BF-4D3A-B828-6614482FA134.png?v=1798500035",
+     "type": null,
+     "link": "https://mykidztoys.com/products/smooch-frog-valentine"
+    },
+    {
+     "title": "Diva Dashund Valentine Muzzle",
+     "handle": "diva-dashund-valentine-muzzle",
+     "price": 16.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/15926.avif?v=1798499415",
+     "type": null,
+     "link": "https://mykidztoys.com/products/diva-dashund-valentine-muzzle"
+    },
+    {
+     "title": "Golden Valentine Teddy",
+     "handle": "golden-valentine-teddy",
+     "price": 20.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/F5E1CE6A-B9CA-49E9-96A0-433019F921A3.png?v=1798499342",
+     "type": null,
+     "link": "https://mykidztoys.com/products/golden-valentine-teddy"
+    },
+    {
+     "title": "Valentine Teddy with Stitched Heart",
+     "handle": "valentine-teddy-with-stitched-heart",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/8D04DE7D-E906-4937-BB4A-3351FF5AB49B.png?v=1798498954",
+     "type": null,
+     "link": "https://mykidztoys.com/products/valentine-teddy-with-stitched-heart"
+    },
+    {
+     "title": "Gummy Candy Kit- Hearts, Roses, And Cupids",
+     "handle": "gummy-candy-kit-hearts-roses-and-cupids",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_f6991422-ed6f-4b61-b7ad-f649413ed1db.jpg?v=1798498003",
+     "type": null,
+     "link": "https://mykidztoys.com/products/gummy-candy-kit-hearts-roses-and-cupids"
+    },
+    {
+     "title": "Fluffmellies Slow rise 6 pack bread",
+     "handle": "fluffmellies-slow-rise-6-pack-bread",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_95c5f10d-692b-49d0-b7b5-bf2f54a2eb44.jpg?v=1798395771",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fluffmellies-slow-rise-6-pack-bread"
+    },
+    {
+     "title": "Fluffmellies mini bread mystery box",
+     "handle": "fluffmellies-mini-bread-mystery-box",
+     "price": 7.99,
+     "compare_at": null,
+     "created": "2026-12-27",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_c9060bf1-7911-490f-9ed3-c8c418c724b7.jpg?v=1798395688",
+     "type": null,
+     "link": "https://mykidztoys.com/products/fluffmellies-mini-bread-mystery-box"
+    },
+    {
+     "title": "Crazy Arons Glam and Jam (large)",
+     "handle": "crazy-arons-glam-and-jam-large",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6e115dd3-9603-4e95-a009-c829a5cd5ac6.jpg?v=1798047235",
+     "type": null,
+     "link": "https://mykidztoys.com/products/crazy-arons-glam-and-jam-large"
+    },
+    {
+     "title": "Crazy Arons Better butter (Large)",
+     "handle": "crazy-arons-better-butter-large",
+     "price": 25.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_d024f4ac-d4cd-48f4-897b-6f39ba1204a9.jpg?v=1798046837",
+     "type": null,
+     "link": "https://mykidztoys.com/products/crazy-arons-better-butter-large"
+    },
+    {
+     "title": "Kidoozie Drop n Roll",
+     "handle": "kidoozie-drop-n-roll",
+     "price": 28.99,
+     "compare_at": null,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_6a6322f8-c40c-4fab-b640-5e679be69b1c.jpg?v=1798046053",
+     "type": null,
+     "link": "https://mykidztoys.com/products/kidoozie-drop-n-roll"
+    },
+    {
+     "title": "Paper roll squishy toy",
+     "handle": "paper-roll-squishy-toy",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_ef1c7e5d-7369-4de8-908c-58f21f72e96e.jpg?v=1797976078",
+     "type": null,
+     "link": "https://mykidztoys.com/products/paper-roll-squishy-toy"
+    },
+    {
+     "title": "Four Leaf Clover Squishy",
+     "handle": "four-leaf-clover-squishy",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_2c6df39d-ccf5-41a7-99c0-707c36bbd836.jpg?v=1797975945",
+     "type": null,
+     "link": "https://mykidztoys.com/products/four-leaf-clover-squishy"
+    },
+    {
+     "title": "Butter Squishers",
+     "handle": "butter-squishers",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_ba29eca2-1e5e-45b8-b5c1-b53a83b5d943.jpg?v=1797975845",
+     "type": null,
+     "link": "https://mykidztoys.com/products/butter-squishers"
+    },
+    {
+     "title": "Reindeer Needoh",
+     "handle": "reindeer-needoh",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/reindeer-needoh"
+    },
+    {
+     "title": "Mideer 3D Filmscope",
+     "handle": "mideer-3d-filmscope",
+     "price": 23.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/855a92548fa07f2ee0e2a2532ae3d002901b2dea3b4af77bea1e3bcc5bcb3e0a.webp?v=1797968141",
+     "type": null,
+     "link": "https://mykidztoys.com/products/mideer-3d-filmscope"
+    },
+    {
+     "title": "Artist Puzzle: Christmas Gift Exchange Party 120 p",
+     "handle": "artist-puzzle-christmas-gift-exchange-party-120-p",
+     "price": 39.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_46524402-1d34-44c9-9387-2facd32bacdf.jpg?v=1797967959",
+     "type": null,
+     "link": "https://mykidztoys.com/products/artist-puzzle-christmas-gift-exchange-party-120-p"
+    },
+    {
+     "title": "Christmas Rotating Muisc 3D puzzle",
+     "handle": "christmas-rotating-muisc-3d-puzzle",
+     "price": 53.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_31a3eeff-fb70-4fff-949d-7481495206f4.jpg?v=1797967809",
+     "type": null,
+     "link": "https://mykidztoys.com/products/christmas-rotating-muisc-3d-puzzle"
+    },
+    {
+     "title": "Mideer Colorful Christmas Wreath Craft",
+     "handle": "mideer-colorful-christmas-wreath-craft",
+     "price": 29.99,
+     "compare_at": null,
+     "created": "2026-12-22",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/OIP_ac5e0b20-6fbd-4b2a-868a-e5864f35879e.jpg?v=1797961967",
+     "type": null,
+     "link": "https://mykidztoys.com/products/mideer-colorful-christmas-wreath-craft"
+    },
+    {
+     "title": "Mini gummy bears",
+     "handle": "mini-gummy-bears",
+     "price": 6.99,
+     "compare_at": 1.0,
+     "created": "2026-12-21",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/mini-gummy-bears"
+    },
+    {
+     "title": "Balloon Animal Craft Kit",
+     "handle": "balloon-animal-craft-kit",
+     "price": 13.99,
+     "compare_at": null,
+     "created": "2026-12-21",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/462001f28e569ab875d2a665b845153881728cd42aea131f75a97ccd01f6d73d.webp?v=1797882194",
+     "type": null,
+     "link": "https://mykidztoys.com/products/balloon-animal-craft-kit"
+    },
+    {
+     "title": "Love Dog Mini Plush",
+     "handle": "love-dog-mini-plush",
+     "price": 29.99,
+     "compare_at": null,
+     "created": "2026-12-21",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/3fbf7a5afa2a348629c80dd382817f8438a8056bcbfa48b7c60cf6eff8de1583.webp?v=1797882093",
+     "type": null,
+     "link": "https://mykidztoys.com/products/love-dog-mini-plush"
+    },
+    {
+     "title": "penguin needoh",
+     "handle": "penguin-needoh",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-20",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_4aadaeb5-3649-4cde-bb23-1b5e23f66a6c.jpg?v=1797779083",
+     "type": null,
+     "link": "https://mykidztoys.com/products/penguin-needoh"
+    },
+    {
+     "title": "Doctor Squish Squishy Maker Station",
+     "handle": "doctor-squish-squishy-maker-station",
+     "price": 65.99,
+     "compare_at": null,
+     "created": "2026-12-20",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/IMG_5626.avif?v=1797774622",
+     "type": null,
+     "link": "https://mykidztoys.com/products/doctor-squish-squishy-maker-station"
+    },
+    {
+     "title": "Katie customer 14 items",
+     "handle": "katie-customer-14-items",
+     "price": 108.51,
+     "compare_at": null,
+     "created": "2026-12-18",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/katie-customer-14-items"
+    },
+    {
+     "title": "Super Duper Sugar Squisher Moody Minis",
+     "handle": "super-duper-sugar-squisher-moody-minis",
+     "price": 9.99,
+     "compare_at": null,
+     "created": "2026-12-18",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/SUG-PLMOOD2_19__11560.webp?v=1797625295",
+     "type": null,
+     "link": "https://mykidztoys.com/products/super-duper-sugar-squisher-moody-minis"
+    },
+    {
+     "title": "Pguin",
+     "handle": "pguin",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/pguin"
+    },
+    {
+     "title": "FKPUP",
+     "handle": "fkpup",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/fkpup"
+    },
+    {
+     "title": "Slow rise Kitten dumpling 1212",
+     "handle": "slow-rise-kitten-dumpling",
+     "price": 10.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/slow-rise-kitten-dumpling"
+    },
+    {
+     "title": "Cnane",
+     "handle": "cnane",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/cnane"
+    },
+    {
+     "title": "Fkup",
+     "handle": "fkup",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/fkup"
+    },
+    {
+     "title": "Kmtn",
+     "handle": "kmtn",
+     "price": 15.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/kmtn"
+    },
+    {
+     "title": "Clorc",
+     "handle": "clorc",
+     "price": 11.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/clorc"
+    },
+    {
+     "title": "4949 Candy Cane Jumbo",
+     "handle": "4949-candy-cane-jumbo",
+     "price": 19.99,
+     "compare_at": null,
+     "created": "2026-12-16",
+     "image": null,
+     "type": null,
+     "link": "https://mykidztoys.com/products/4949-candy-cane-jumbo"
+    },
+    {
+     "title": "Sweetish Jellies: Bouncy Berries 4.2oz (8-pack)",
+     "handle": "sweetish-jellies-bouncy-berries-4-2oz-8-pack",
+     "price": 9.99,
+     "compare_at": null,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/fc2f50781746a7fccec6a43a904026db7e11e31785e9b87abb00d513a4132ea1.webp?v=1797377036",
+     "type": null,
+     "link": "https://mykidztoys.com/products/sweetish-jellies-bouncy-berries-4-2oz-8-pack"
+    },
+    {
+     "title": "Sweetish Jellies: Drippy Drops 4.2oz (8-pack)",
+     "handle": "sweetish-jellies-drippy-drops-4-2oz-8-pack",
+     "price": 9.99,
+     "compare_at": null,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/7237932bf5ac5cda39ff51923f6e0de1b3dd0b60dcc26712288a0f893e5f08a0.webp?v=1797376956",
+     "type": null,
+     "link": "https://mykidztoys.com/products/sweetish-jellies-drippy-drops-4-2oz-8-pack"
+    },
+    {
+     "title": "Sweetish Signature Holiday Mix 1/2lb Bag (12-pack)",
+     "handle": "sweetish-signature-holiday-mix-1-2lb-bag-12-pack",
+     "price": 14.99,
+     "compare_at": null,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/57fe53d336afc98284b93b5e0b8b4393477330b27a1e61dc616f65944a72b1b6.webp?v=1797376463",
+     "type": null,
+     "link": "https://mykidztoys.com/products/sweetish-signature-holiday-mix-1-2lb-bag-12-pack"
+    },
+    {
+     "title": "Cherry Cute Lip Balm",
+     "handle": "cherry-cute-lip-balm",
+     "price": 7.99,
+     "compare_at": null,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_a00fe1ef-7f39-4d7e-9a67-5aaac3eefb15.jpg?v=1797356287",
+     "type": null,
+     "link": "https://mykidztoys.com/products/cherry-cute-lip-balm"
+    },
+    {
+     "title": "Ice Cream Bag Charm",
+     "handle": "ice-cream-bag-charm",
+     "price": 16.99,
+     "compare_at": null,
+     "created": "2026-12-15",
+     "image": "https://cdn.shopify.com/s/files/1/0645/9165/9223/files/th_8a880847-02ef-4df0-8d94-c5156d377a72.jpg?v=1797356132",
+     "type": null,
+     "link": "https://mykidztoys.com/products/ice-cream-bag-charm"
+    }
+   ],
+   "price_min": 0.5,
+   "price_max": 199.99,
+   "price_avg": 23.9
+  },
+  {
    "domain": "highpeakco.com",
    "url": "https://highpeakco.com",
    "source": "siz qo'shgan",
@@ -2488,523 +3105,6 @@
    "price_avg": 157.44
   },
   {
-   "domain": "tabasquishy.com",
-   "url": "https://tabasquishy.com",
-   "source": "siz qo'shgan",
-   "first_tracked": "2026-12-25",
-   "products_count": 500,
-   "currency": "USD",
-   "new_today": [],
-   "price_changes": [],
-   "recent_30d": [
-    {
-     "title": "Football Taba Squishy",
-     "handle": "football-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/football-taba-squishy"
-    },
-    {
-     "title": "Tennis Ball Taba Squishy",
-     "handle": "tennis-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
-    },
-    {
-     "title": "Baseball Taba Squishy",
-     "handle": "baseball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
-    },
-    {
-     "title": "Volleyball Taba Squishy",
-     "handle": "volleyball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
-    },
-    {
-     "title": "Basketball Taba Squishy",
-     "handle": "basketball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
-    },
-    {
-     "title": "Soccer Ball Taba Squishy",
-     "handle": "soccer-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
-    },
-    {
-     "title": "Crunchy Pineapple Bun Taba Squishy",
-     "handle": "crunchy-pineapple-bun-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/02a9c6f8e48bfce53dc5ffd7f1a05ba4.png?v=1798014726",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-pineapple-bun-taba-squishy"
-    },
-    {
-     "title": "Crunchy Soap Bar Taba Squishy",
-     "handle": "crunchy-soap-bar-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6f7e2f566b4963ccf7066225cfe103e2.png?v=1798014723",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-soap-bar-taba-squishy"
-    },
-    {
-     "title": "Crunchy Peanut Taba Squishy",
-     "handle": "crunchy-peanut-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/af55b700a1b963d934e9eed2c7017185.png?v=1798014720",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-peanut-taba-squishy"
-    },
-    {
-     "title": "Crunchy Swiss Cheese Taba Squishy",
-     "handle": "crunchy-swiss-cheese-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e85b3f326e9596ce391eda4945e1eef7.png?v=1798014718",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-swiss-cheese-taba-squishy"
-    }
-   ],
-   "products": [
-    {
-     "title": "Football Taba Squishy",
-     "handle": "football-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/football-taba-squishy"
-    },
-    {
-     "title": "Tennis Ball Taba Squishy",
-     "handle": "tennis-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
-    },
-    {
-     "title": "Baseball Taba Squishy",
-     "handle": "baseball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
-    },
-    {
-     "title": "Volleyball Taba Squishy",
-     "handle": "volleyball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
-    },
-    {
-     "title": "Basketball Taba Squishy",
-     "handle": "basketball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
-    },
-    {
-     "title": "Soccer Ball Taba Squishy",
-     "handle": "soccer-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
-    },
-    {
-     "title": "Crunchy Pineapple Bun Taba Squishy",
-     "handle": "crunchy-pineapple-bun-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/02a9c6f8e48bfce53dc5ffd7f1a05ba4.png?v=1798014726",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-pineapple-bun-taba-squishy"
-    },
-    {
-     "title": "Crunchy Soap Bar Taba Squishy",
-     "handle": "crunchy-soap-bar-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6f7e2f566b4963ccf7066225cfe103e2.png?v=1798014723",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-soap-bar-taba-squishy"
-    },
-    {
-     "title": "Crunchy Peanut Taba Squishy",
-     "handle": "crunchy-peanut-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/af55b700a1b963d934e9eed2c7017185.png?v=1798014720",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-peanut-taba-squishy"
-    },
-    {
-     "title": "Crunchy Swiss Cheese Taba Squishy",
-     "handle": "crunchy-swiss-cheese-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e85b3f326e9596ce391eda4945e1eef7.png?v=1798014718",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-swiss-cheese-taba-squishy"
-    },
-    {
-     "title": "Crunchy Caramel Pudding Taba Squishy",
-     "handle": "crunchy-caramel-pudding-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5e85a22f2a191e845a28d92df752c013.png?v=1798014714",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-caramel-pudding-taba-squishy"
-    },
-    {
-     "title": "Crunchy Sweet Corn Taba Squishy",
-     "handle": "crunchy-sweet-corn-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/11748a2373c4e56621baaa0ed61e5ee2.png?v=1798014711",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-sweet-corn-taba-squishy"
-    },
-    {
-     "title": "Crunchy Potato Taba Squishy",
-     "handle": "crunchy-potato-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/ae1746960000e555d881f3a4aeca5921.png?v=1798014709",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-potato-taba-squishy"
-    },
-    {
-     "title": "Crunchy Butter Stick Taba Squishy",
-     "handle": "crunchy-butter-stick-taba-squishy",
-     "price": 13.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a55c3fb5e0b69e8ae3fac7f9314eeb45.png?v=1798014705",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-butter-stick-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Fried Egg & Noodles Taba Squishy",
-     "handle": "wax-cracking-fried-egg-noodles-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/370d9b8a14e49c695e4d37781e0cdcc8.png?v=1798014703",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-fried-egg-noodles-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Rainbow Marshmallow Taba Squishy",
-     "handle": "wax-cracking-rainbow-marshmallow-taba-squishy",
-     "price": 11.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7e107ebd880e153ab562d45af38f23e9.png?v=1798014700",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-rainbow-marshmallow-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Mini Baguette Taba Squishy",
-     "handle": "wax-cracking-mini-baguette-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a22cfa3e7eb309e0cf5e5d8fdf7031d6.png?v=1798014696",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-mini-baguette-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Red Bean Milk Sticks Taba Squishy",
-     "handle": "wax-cracking-red-bean-milk-sticks-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7aa403bdcb4ef175af6f6eebc028aaa1.png?v=1798014693",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-red-bean-milk-sticks-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Chocolate Truffles Taba Squishy",
-     "handle": "wax-cracking-chocolate-truffles-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/df0812e88780c0ae51e2754f677c6060.png?v=1798014690",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-truffles-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Pastel Cat Paw Taba Squishy",
-     "handle": "wax-cracking-pastel-cat-paw-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a81652618eb5a1e63f940b347c803e42.png?v=1798014687",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-pastel-cat-paw-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Cheese Wedge Taba Squishy",
-     "handle": "wax-cracking-cheese-wedge-taba-squishy",
-     "price": 7.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7435d3b39305bcc948a8cfe0735bf602.png?v=1798014684",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-cheese-wedge-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Brown Sugar Boba Taba Squishy",
-     "handle": "wax-cracking-brown-sugar-boba-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/dd3fa7ad8efc05e0ea9ff05795f788f9.jpg?v=1798014680",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-brown-sugar-boba-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Chocolate Bar Taba Squishy",
-     "handle": "wax-cracking-chocolate-bar-taba-squishy",
-     "price": 7.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/315971771b8dbb75c2c6fdb20f247bbe.png?v=1798014678",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-bar-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Molten Sweet Potato Taba Squishy",
-     "handle": "wax-cracking-molten-sweet-potato-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6a9385f4052b5343590a17719390a749.jpg?v=1798014673",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-molten-sweet-potato-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Double Yolk Egg Taba Squishy",
-     "handle": "wax-cracking-double-yolk-egg-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6d72931f159f3054f2ea259b2f065aeb.png?v=1798014671",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-double-yolk-egg-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking White & Dark Chocolate Truffles Taba Squishy",
-     "handle": "wax-cracking-white-dark-chocolate-truffles-taba-squishy",
-     "price": 14.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c5818a025238e10defdf305b23ec096b.png?v=1798014667",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-white-dark-chocolate-truffles-taba-squishy"
-    },
-    {
-     "title": "Wax Cracking Golden Mango Taba Squishy",
-     "handle": "wax-cracking-golden-mango-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8fc1f21cdb50796413cf521fcf76f7ea.jpg?v=1798014662",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-golden-mango-taba-squishy"
-    },
-    {
-     "title": "TABASQUISHY® Cozy Knit Taba Squishy Series 2 Full Case / Single Blind Box",
-     "handle": "tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box",
-     "price": 21.99,
-     "compare_at": 0.0,
-     "created": "2026-12-14",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6391ace427ade714b70fb966024ae804_59eb621f-49d3-482a-a36a-75d9cc4e89a4.jpg?v=1797243114",
-     "type": "Cozy Knit Premium",
-     "link": "https://tabasquishy.com/products/tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box"
-    },
-    {
-     "title": "RETURNING CUSTOMER GIFT",
-     "handle": "returning-customer-gift",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-07",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/TABA2PLUSGIFT.png?v=1797836738",
-     "type": "GIFT",
-     "link": "https://tabasquishy.com/products/returning-customer-gift"
-    },
-    {
-     "title": "Penguin with Pink Hat Taba Squishy",
-     "handle": "penguin-with-pink-hat-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/b3e1744177a4ae177a1bf5c5b86d321d.jpg?v=1796368773",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/penguin-with-pink-hat-taba-squishy-1"
-    },
-    {
-     "title": "Gingerman Cookie Taba Squishy",
-     "handle": "gingerman-cookie-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5e6a3e26268894404f0149525620235d.jpg?v=1796368696",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/gingerman-cookie-taba-squishy-1"
-    },
-    {
-     "title": "Penguin with Blue Hat Taba Squishy",
-     "handle": "penguin-with-blue-hat-taba-squishy",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8adc2a03cefcd1f4b60ec8b8c944f009.jpg?v=1796368689",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/penguin-with-blue-hat-taba-squishy"
-    },
-    {
-     "title": "Peanut Xmas Elk Taba Squishy",
-     "handle": "peanut-xmas-elk-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/9291a2fae28869862bc62303490716d8.jpg?v=1796368684",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/peanut-xmas-elk-taba-squishy-1"
-    },
-    {
-     "title": "Christmas Elk Taba Squishy",
-     "handle": "christmas-elk-taba-squishy-2",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4a4608e42e1371618ceac9b3f66f0289.jpg?v=1796368680",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/christmas-elk-taba-squishy-2"
-    },
-    {
-     "title": "Santa Claus Taba Squishy",
-     "handle": "santa-claus-taba-squishy-1",
-     "price": 17.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/bc38cacdf3c70def9661427c0b51b5a8.jpg?v=1796368680",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/santa-claus-taba-squishy-1"
-    },
-    {
-     "title": "Xmas Paw Taba Squishy",
-     "handle": "xmas-paw-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/9956e75e5989ca217bae3c02ec2e0d57.jpg?v=1796368670",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/xmas-paw-taba-squishy-1"
-    },
-    {
-     "title": "Knitted Cute Christmas Tree Taba Squishy",
-     "handle": "knitted-cute-christmas-tree-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/10980c7df779a44a682c0d66cc55d061.jpg?v=1796368736",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/knitted-cute-christmas-tree-taba-squishy-1"
-    },
-    {
-     "title": "Cute Glove Taba Squishy",
-     "handle": "cute-glove-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c2fdef6543144d3c06a5782f11c52bf9.jpg?v=1796368662",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/cute-glove-taba-squishy-1"
-    },
-    {
-     "title": "Knitted Chef Bear Taba Squishy",
-     "handle": "knitted-chef-bear-taba-squishy-1",
-     "price": 13.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/41ec6228a2ea0d5405bfe8a24673b479.jpg?v=1796368658",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/knitted-chef-bear-taba-squishy-1"
-    },
-    {
-     "title": "Smiling Snowman Taba Squishy",
-     "handle": "smiling-snowman-taba-squishy-1",
-     "price": 15.99,
-     "compare_at": 0.0,
-     "created": "2026-12-03",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/634bf48af4d775315c995b706bb20601.jpg?v=1796368660",
-     "type": "Christmas",
-     "link": "https://tabasquishy.com/products/smiling-snowman-taba-squishy-1"
-    }
-   ],
-   "price_min": 0.99,
-   "price_max": 155.99,
-   "price_avg": 18.02
-  },
-  {
    "domain": "triptopp.com",
    "url": "https://triptopp.com",
    "source": "siz qo'shgan",
@@ -3083,16 +3183,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/penguin-kids-bluetooth-sleep-headband_42953202-c2cb-41ae-ae40-fbb7b55a8334.jpg?v=1798116720",
      "type": "Kids Headphones",
      "link": "https://triptopp.com/products/kids-bluetooth-sleep-headphones-headband-dozypals"
-    },
-    {
-     "title": "SanDisk Extreme PRO microSD Card with Adapter, 32GB to 512GB",
-     "handle": "sandisk-extreme-pro-microsd-card-with-adapter",
-     "price": 49.49,
-     "compare_at": 219.49,
-     "created": "2026-12-01",
-     "image": "https://cdn.shopify.com/s/files/1/0678/6518/2397/files/microsd-memory-card-128gb-a2-v30-high-speed.webp?v=1796080995",
-     "type": "Memory Cards",
-     "link": "https://triptopp.com/products/sandisk-extreme-pro-microsd-card-with-adapter"
     }
    ],
    "products": [
@@ -5663,7 +5753,7 @@
    "ads_library: HTTP Error 403: Forbidden"
   ],
   "skipped": [
-   "Apify oylik sarf $5.12 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
+   "Apify oylik sarf $5.13 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
   ],
   "google_trends_count": 50,
   "competitors_count": 13,

@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1243,7 +1243,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -2098,7 +2098,7 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -5230,7 +5230,7 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -9773,7 +9773,7 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -9791,7 +9791,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -11546,7 +11546,7 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -16055,7 +16055,7 @@
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -16673,7 +16673,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -16781,7 +16781,7 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "AUD",
    "products": {
     "15637256995094": {
@@ -17375,9 +17375,108 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "USD",
    "products": {
+    "8809263136812": {
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
+     "price": 19.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box"
+    },
+    "8809263038508": {
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box"
+    },
+    "8809262907436": {
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box"
+    },
+    "8809262776364": {
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
+     "price": 39.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box"
+    },
+    "8809262645292": {
+     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
+     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
+     "type": "Gift Box"
+    },
+    "8809262514220": {
+     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
+     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
+     "price": 34.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
+     "type": "Gift Box"
+    },
+    "8809262415916": {
+     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
+     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
+     "price": 59.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
+     "type": "Gift Box"
+    },
+    "8809262350380": {
+     "title": "Pink Paradise – Taba Squishy Gift Box",
+     "handle": "pink-paradise-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
+     "type": "Gift Box"
+    },
+    "8809262284844": {
+     "title": "Sweet Treats – Taba Squishy Gift Box",
+     "handle": "sweet-treats-taba-squishy-gift-box",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
+     "type": "Gift Box"
+    },
+    "8809262252076": {
+     "title": "Cute Companions – Taba Squishy Gift Box",
+     "handle": "cute-companions-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
+     "type": "Gift Box"
+    },
+    "8809262219308": {
+     "title": "Mochi & Friends – Taba Squishy Gift Box",
+     "handle": "mochi-friends-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
+     "type": "Gift Box"
+    },
     "8811102142508": {
      "title": "Football Taba Squishy",
      "handle": "football-taba-squishy",
@@ -21778,105 +21877,6 @@
      "created": "2025-06-11",
      "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a8dee623e62cbfd2dc32051e20cbf267.jpg?v=1778640496",
      "type": "Food"
-    },
-    "7909422989356": {
-     "title": "Strawberry Taba Squishy",
-     "handle": "strawberry-taba-squishy",
-     "price": 17.99,
-     "compare_at": null,
-     "created": "2025-06-11",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/792fd8282b4ee4a4e6727a2d3029fdf2.jpg?v=1778640497",
-     "type": "Food"
-    },
-    "7883619434540": {
-     "title": "Blingbling Fuchsia Octopus Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-fuchsia-octopus-squeeze-toys",
-     "price": 17.99,
-     "compare_at": null,
-     "created": "2025-05-11",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/398dd10b7226d913cf069f6498a0cd9b.png?v=1775615707",
-     "type": "Blingbling"
-    },
-    "7873899888684": {
-     "title": "Simple Blue Linen Drawstring Wrapping Gift Bag",
-     "handle": "simple-blue-linen-drawstring-wrapping-gift-bag",
-     "price": 3.99,
-     "compare_at": 0.0,
-     "created": "2025-04-30",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/408e2e6718ea6a1442c819678eb3922a.png?v=1775615716",
-     "type": "Bag"
-    },
-    "7873899855916": {
-     "title": "Simple Pink Linen Drawstring Wrapping Gift Bag",
-     "handle": "simple-pink-linen-drawstring-wrapping-gift-bag",
-     "price": 3.99,
-     "compare_at": 0.0,
-     "created": "2025-04-30",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/bf6b41eb549ffea713b27654e0afbffc.png?v=1775615713",
-     "type": "Bag"
-    },
-    "7862655483948": {
-     "title": "Blingbling Blind Bag Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-blind-bag-squeeze-toys",
-     "price": 10.99,
-     "compare_at": 0.0,
-     "created": "2025-04-16",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5d57fb6b5e05a363db8d0993bdc123e1.jpg?v=1778640666",
-     "type": "Blingbling"
-    },
-    "7859812433964": {
-     "title": "TABASQUISHY® GIFT CARD – THE PERFECT STRESS RELIEF SURPRISE",
-     "handle": "tabasquishy™-gift-card-the-perfect-stress-relief-surprise",
-     "price": 10.0,
-     "compare_at": null,
-     "created": "2025-04-12",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/TABASQUISHY_GIFT_CARD.png?v=1778640617",
-     "type": "Gift Cards"
-    },
-    "7859626147884": {
-     "title": "Sleeping Capybara Taba Squishy",
-     "handle": "taba-squishy-sleeping-capybara-squeeze-toys",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2025-04-12",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/2fbde3525623f2f91c75d620bdd96870.jpg?v=1778640620",
-     "type": "Animals"
-    },
-    "7855636840492": {
-     "title": "Parent-child White Bear Set Taba Squishy",
-     "handle": "taba-squishy-parent-child-white-bear-set-squeeze-toys",
-     "price": 16.99,
-     "compare_at": null,
-     "created": "2025-04-09",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3f67fabb450e90596d324a3dddc27dfe.jpg?v=1775615775",
-     "type": "Animals"
-    },
-    "7850307059756": {
-     "title": "Flocked Yellow Chick Set Taba Squishy",
-     "handle": "taba-squishy-yellow-chick-set-squeeze-toys",
-     "price": 22.99,
-     "compare_at": null,
-     "created": "2025-04-01",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/50ceff19f9f4aa5604f6fd19ed3955b6.jpg?v=1787116866",
-     "type": "Toy"
-    },
-    "7843666264108": {
-     "title": "Blingbling Blue Paw Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-blue-paw-squeeze-toys",
-     "price": 15.99,
-     "compare_at": null,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5a9579c1ae9c986acfe402b8c50f57fd.jpg?v=1778640616",
-     "type": "Blingbling"
-    },
-    "7843666427948": {
-     "title": "Blingbling Blue Turtle Taba Squishy",
-     "handle": "taba-squishy-blingbling-transparent-blue-turtle-squeeze-toys",
-     "price": 10.99,
-     "compare_at": 0.0,
-     "created": "2025-03-21",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/719053d1e0cc765a10f99007f3979a92.jpg?v=1778640614",
-     "type": "Blingbling"
     }
    },
    "first_tracked": "2026-12-25"
@@ -21884,7 +21884,7 @@
   "vivaessencepet.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "currency": "USD",
    "products": {
     "15665117397234": {
