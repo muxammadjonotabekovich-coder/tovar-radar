@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Maqsad 2027</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--bg1:#120b2e;--bg2:#1d1250;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.12);--t:#fff;--t2:rgba(255,255,255,.65);
+--g:#2ee59d;--y:#ffc94a;--r:#ff5c7a;--a:#8b5cff;--a2:#38bdf8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--t);
+background:radial-gradient(1200px 600px at 10% -10%,#3b1d8f 0,transparent 60%),radial-gradient(900px 500px at 110% 10%,#0e5a8a 0,transparent 55%),linear-gradient(160deg,var(--bg1),var(--bg2));
+min-height:100vh;padding-bottom:86px;overflow-x:hidden}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px;backdrop-filter:blur(12px);
+animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+h2{font-size:17px;margin:4px 2px 10px;font-weight:700}
+.muted{color:var(--t2);font-size:13px}
+.hero{display:flex;gap:14px;align-items:center}
+.ring{position:relative;flex:none}
+.ring svg{transform:rotate(-90deg);display:block}
+.ring .bgc{stroke:rgba(255,255,255,.1)}
+.ring .fg{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1);stroke-linecap:round}
+.ring .lbl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;font-weight:800}
+.lvl{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(90deg,var(--a),var(--a2));padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700}
+.xpbar{height:8px;background:rgba(255,255,255,.1);border-radius:9px;overflow:hidden;margin-top:8px}
+.xpbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--y),#ff8a3d);border-radius:9px;transition:width 1.2s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 12px #ffb84a}
+.flame{display:inline-block;animation:fl 1.2s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:scale(1) rotate(-4deg)}50%{transform:scale(1.18) rotate(4deg)}}
+.focus{background:linear-gradient(135deg,rgba(139,92,255,.35),rgba(56,189,248,.25));border-color:rgba(255,255,255,.2)}
+.focus b{font-size:16px}
+.namoz{display:flex;gap:8px}
+.nb{flex:1;padding:10px 0;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--t);font-size:12px;text-align:center;transition:.25s}
+.nb.on{background:linear-gradient(135deg,#19c37d,#0ea5e9);border-color:transparent;transform:translateY(-2px);box-shadow:0 6px 18px rgba(46,229,157,.35)}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.ico{font-size:22px;width:34px;text-align:center}
+.grow{flex:1;min-width:0}
+.chk{width:46px;height:46px;border-radius:14px;border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:22px;transition:.25s;background:transparent;color:#fff}
+.chk.on{background:linear-gradient(135deg,#19c37d,#2ee59d);border-color:transparent;animation:pop .45s}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+.num{display:flex;align-items:center;gap:6px}
+.num input{width:92px;padding:10px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:#fff;font-size:15px;text-align:center}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;font-size:12px}
+.btn{padding:11px 16px;border-radius:14px;border:0;background:linear-gradient(90deg,var(--a),var(--a2));color:#fff;font-weight:700;font-size:14px}
+.goal{display:flex;gap:12px;align-items:center}
+.goal .grow b{display:block;font-size:14px;line-height:1.25}
+.st{font-size:11px;padding:2px 8px;border-radius:99px;font-weight:700;display:inline-block;margin-top:4px}
+.st.green{background:rgba(46,229,157,.18);color:var(--g)}.st.yellow{background:rgba(255,201,74,.18);color:var(--y)}.st.red{background:rgba(255,92,122,.18);color:var(--r)}
+.steps{margin-top:10px;display:none}
+.goal-card.open .steps{display:block}
+.stp{display:flex;gap:10px;align-items:center;padding:8px 4px;font-size:14px}
+.stp span.b{width:24px;height:24px;border-radius:8px;border:2px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.stp.on span.b{background:var(--g);border-color:var(--g);color:#083}
+.stp.on{color:var(--t2);text-decoration:line-through}
+.tabs{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(18,11,46,.85);backdrop-filter:blur(14px);border-top:1px solid var(--line);z-index:5}
+.tabs button{flex:1;max-width:140px;background:none;border:0;color:var(--t2);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px}
+.tabs button span{font-size:22px;transition:transform .25s}
+.tabs button.on{color:#fff}.tabs button.on span{transform:translateY(-3px) scale(1.15)}
+.page{display:none}.page.on{display:block}
+.bars{display:flex;align-items:flex-end;gap:3px;height:120px}
+.bars i{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,var(--a2),var(--a));height:0;transition:height .9s cubic-bezier(.2,.8,.2,1)}
+.heat{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.heat i{aspect-ratio:1;border-radius:6px;background:rgba(255,255,255,.07)}
+.big{font-size:28px;font-weight:800}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:rgba(255,255,255,.05);border-radius:16px;padding:12px;border:1px solid var(--line)}
+textarea{width:100%;min-height:200px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:#fff;padding:12px;font-size:14px;font-family:inherit}
+.seg{display:inline-flex;background:rgba(255,255,255,.08);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;color:var(--t2);padding:6px 12px;border-radius:9px;font-size:13px}
+.seg button.on{background:rgba(255,255,255,.18);color:#fff}
+#cf{position:fixed;inset:0;pointer-events:none;z-index:9}
+.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%) translateY(-80px);background:rgba(0,0,0,.75);padding:10px 16px;border-radius:99px;font-weight:700;z-index:10;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.err{padding:40px 20px;text-align:center}
+</style>
+</head>
+<body>
+<canvas id="cf"></canvas>
+<div class="toast" id="toast"></div>
+<div class="wrap" id="app"><div class="err muted">Yuklanmoqda...</div></div>
+<div class="tabs">
+  <button class="on" data-p="bugun"><span>☀️</span>Bugun</button>
+  <button data-p="maqsad"><span>🎯</span>Maqsadlar</button>
+  <button data-p="natija"><span>📈</span>Natijalar</button>
+  <button data-p="tafakkur"><span>🧠</span>Tafakkur</button>
+</div>
+<script>
+const tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand();try{tg.setHeaderColor('#120b2e');tg.setBackgroundColor('#120b2e')}catch(e){}}
+const $=s=>document.querySelector(s);
+const Q=new URLSearchParams(location.search);
+const fmt=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const hap=t=>{try{t==='ok'?tg.HapticFeedback.notificationOccurred('success'):tg.HapticFeedback.impactOccurred(t||'light')}catch(e){}};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
+// ---------- saqlash: Telegram CloudStorage (bo'lmasa localStorage) ----------
+const useCS=!!(tg&&tg.CloudStorage&&tg.isVersionAtLeast&&tg.isVersionAtLeast('6.9'));
+const CS={
+ keys:()=>new Promise(r=>{if(!useCS)return r(Object.keys(localStorage).filter(k=>k.startsWith('mq_')).map(k=>k.slice(3)));tg.CloudStorage.getKeys((e,k)=>r(e?[]:k))}),
+ get:ks=>new Promise(async r=>{if(!useCS){const o={};ks.forEach(k=>o[k]=localStorage.getItem('mq_'+k)||'');return r(o)}
+   const out={};for(let i=0;i<ks.length;i+=50){const part=ks.slice(i,i+50);await new Promise(rr=>tg.CloudStorage.getItems(part,(e,v)=>{if(!e&&v)Object.assign(out,v);rr()}))}r(out)}),
+ set:(k,v)=>new Promise(r=>{if(!useCS){localStorage.setItem('mq_'+k,v);return r(true)}tg.CloudStorage.setItem(k,v,(e,ok)=>r(!e))}),
+ del:k=>new Promise(r=>{if(!useCS){localStorage.removeItem('mq_'+k);return r(true)}tg.CloudStorage.removeItem(k,()=>r(true))})
+};
+// ---------- holat ----------
+let C=null,D={},STEPS={},NOTES={},SET={},S=null,page=Q.get('tab')||'bugun',day='t',openGoal=null,lastLvl=null;
+const NAMOZ=['bomdod','peshin','asr','shom','xufton'],NN=['Bomdod','Peshin','Asr','Shom','Xufton'];
+const iso=d=>d.toISOString().slice(0,10);
+const todayD=()=>{const d=new Date(Date.now()+5*3600e3);return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()))};
+const addDays=(d,n)=>new Date(d.getTime()+n*864e5);
+const pyWd=d=>(d.getUTCDay()+6)%7;
+function weekKey(d){const y=d.getUTCFullYear(),n=Math.floor((d-Date.UTC(y,0,1))/864e5/7)+1;return y+'-H'+String(n).padStart(2,'0')}
+async function decryptGoals(k){const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-k.length%4)%4)),c=>c.charCodeAt(0));
+ const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const b64=(await (await fetch('g.enc?v='+Date.now())).text()).trim();
+ const buf=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12));return JSON.parse(new TextDecoder().decode(pt))}
+async function boot(){
+ if(!tg||!tg.initData)throw new Error('Ilovani Telegram bot ichidagi "Maqsadlar" tugmasidan oching');
+ let k=Q.get('k');if(k)await CS.set('k',k);else k=(await CS.get(['k'])).k;
+ if(!k)throw new Error('Ilovani bot ichidagi "Maqsadlar" tugmasidan oching');
+ C=await decryptGoals(k).catch(()=>{throw new Error('Kalit mos kelmadi. Botdagi tugmadan qayta oching.')});
+ const keys=(await CS.keys()).filter(x=>x!=='k');const v=await CS.get(keys);
+ for(const [key,val] of Object.entries(v)){if(!val)continue;try{
+  if(key.startsWith('d_'))D[key.slice(2)]=JSON.parse(val);else if(key==='steps')STEPS=JSON.parse(val);
+  else if(key.startsWith('w_'))NOTES[key.slice(2)]=val;else if(key==='set')SET=JSON.parse(val)}catch(e){}}
+}
+// ---------- hisob ----------
+const dv=d=>D[typeof d==='string'?d:iso(d)]||{};
+const nc=v=>NAMOZ.filter(n=>v['n_'+n]>0).length;
+function streak(pred){let d=todayD(),n=0;if(!pred(d))d=addDays(d,-1);while(pred(d)&&n<4000){n++;d=addDays(d,-1)}return n}
+function dayScore(v){const checks=C.daily.filter(x=>x.kind==='check');const done=checks.filter(x=>v[x.key]>0).length;const kit=Math.min(1,(v.kitob||0)/10);
+ return Math.round(100*(nc(v)/5*0.4+done/Math.max(1,checks.length)*0.45+kit*0.15))}
+function compute(){
+ const y=C.year,t=todayD(),start=new Date(Date.UTC(y,0,1)),total=(new Date(Date.UTC(y+1,0,1))-start)/864e5;
+ const elapsed=Math.max(1,Math.min(total,Math.round((t-start)/864e5)+1)),frac=elapsed/total;
+ const yd=Object.entries(D).filter(([d])=>d.startsWith(y+'-'));
+ const sum=k=>yd.reduce((a,[,v])=>a+(+v[k]||0),0),cnt=k=>yd.filter(([,v])=>v[k]>0).length;
+ const rate=+SET.usd_rate||C.usd_rate||12200,goals=[];
+ for(const g0 of C.goals){const g={...g0};let cur=0,tgt=+g.target||1,exp=frac;
+  if(g.type==='namoz'){cur=yd.reduce((a,[,v])=>a+nc(v),0);tgt=Math.max(1,elapsed*5);exp=1;g.streak=streak(d=>nc(dv(d))===5)}
+  else if(g.type==='count'){cur=cnt(g.key);g.streak=streak(d=>dv(d)[g.key]>0)}
+  else if(g.type==='sum'){cur=sum(g.key)}
+  else if(g.type==='money'){g.som=sum('pul');cur=g.som/rate}
+  else if(g.type==='weight'){const w=yd.filter(([,v])=>v.vazn>0).sort().map(([d,v])=>[d,+v.vazn]);const sw=+SET.start_weight||(w[0]?w[0][1]:0);const last=w.length?w[w.length-1][1]:sw;cur=sw?Math.max(0,sw-last):0;Object.assign(g,{start:sw,last})}
+  else if(g.type==='steps'){const st=(STEPS[g.id]||[]).slice(0,g.steps.length);g.done=g.steps.map((_,i)=>!!st[i]);cur=g.done.filter(Boolean).length;tgt=g.steps.length}
+  else if(g.type==='weekly'){cur=Object.keys(NOTES).filter(w=>w.startsWith(y+'-')).length;exp=Math.max(1,Math.floor(elapsed/7))/52}
+  const pct=Math.max(0,Math.min(1,cur/tgt)),ratio=exp>0?pct/exp:1;
+  let status=ratio>=0.95||pct>=1?'green':ratio>=0.6?'yellow':'red';if((g.type==='steps'||g.type==='weight')&&elapsed<45&&status==='red')status='yellow';
+  if(g.type!=='namoz'&&elapsed<=3&&status==='red')status='yellow';
+  Object.assign(g,{cur,tgt,pct,exp:Math.min(1,exp),status});goals.push(g)}
+ const left=Math.max(1,total-elapsed+1),gm=Object.fromEntries(goals.map(g=>[g.id,g])),pace={};
+ if(gm.pul)pace.pul_day_som=Math.max(0,(gm.pul.tgt-gm.pul.cur)*rate/left);
+ const history=[];for(let i=29;i>=0;i--){const d=addDays(t,-i),v=dv(d);history.push({d:iso(d),namoz:nc(v),sport:v.sport||0,nafs:v.nafs||0,score:dayScore(v)})}
+ const xpOf=Object.fromEntries(C.daily.map(x=>[x.key,x.xp||10]));let xp=0;
+ for(const v of Object.values(D))for(const [k,val] of Object.entries(v))if(val>0)xp+=k.startsWith('n_')?8:(xpOf[k]||(k==='kitob_tugadi'?150:0));
+ xp+=100*Object.values(STEPS).reduce((a,s)=>a+s.filter(Boolean).length,0)+60*Object.keys(NOTES).length;
+ const f=C.focus[String(pyWd(t))],gmap=Object.fromEntries(C.goals.map(g=>[g.id,g]));
+ S={today:iso(t),week:weekKey(t),goals,elapsed,total,rate,pace,history,xp,focus:f?{icon:(gmap[f[0]]||{}).icon||'⭐',task:f[1]}:null}
+}
+async function saveDay(d){const v=D[d]||{};Object.keys(v).forEach(k=>{if(!(v[k]>0))delete v[k]});if(Object.keys(v).length)await CS.set('d_'+d,JSON.stringify(v));else{delete D[d];await CS.del('d_'+d)}}
+// ---------- chizish ----------
+function lvlOf(xp){const l=Math.floor(Math.sqrt(xp/60))+1;const a=60*(l-1)**2,b=60*l**2;return{l,p:(xp-a)/(b-a)}}
+function ring(p,size,w,color,label){const r=(size-w)/2,c=2*Math.PI*r;return `<div class="ring" style="width:${size}px;height:${size}px"><svg width="${size}" height="${size}">
+<defs><linearGradient id="gr${size}" x1="0" x2="1"><stop offset="0" stop-color="#8b5cff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<circle class="bgc" cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke-width="${w}"/>
+<circle class="fg" cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="${color||`url(#gr${size})`}" stroke-width="${w}" stroke-dasharray="${c}" stroke-dashoffset="${c}" data-off="${c*(1-Math.min(1,p))}"/></svg><div class="lbl">${label}</div></div>`}
+function animate(){requestAnimationFrame(()=>requestAnimationFrame(()=>{document.querySelectorAll('.fg').forEach(e=>e.style.strokeDashoffset=e.dataset.off);
+ document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w);document.querySelectorAll('[data-h]').forEach(e=>e.style.height=e.dataset.h);
+ document.querySelectorAll('[data-count]').forEach(e=>{const to=+e.dataset.count,suf=e.dataset.suf||'';let s=null;const f=t=>{s=s||t;const k=Math.min(1,(t-s)/900);e.textContent=fmt(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}))}
+const scol={green:'#2ee59d',yellow:'#ffc94a',red:'#ff5c7a'},stxt={green:'Reja bo\'yicha',yellow:'Biroz ortda',red:'Ortda'};
+const curDate=()=>day==='t'?S.today:iso(addDays(todayD(),-1));
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function render(){
+ compute();const st=S,lv=lvlOf(S.xp),v=dv(curDate()),h=S.history,todayScore=h[h.length-1].score;
+ if(lastLvl&&lv.l>lastLvl){boom(220);toast('🎉 Yangi daraja: '+lv.l)}lastLvl=lv.l;
+ const gm=Object.fromEntries(st.goals.map(g=>[g.id,g])),streakN=(gm.namoz||{}).streak||0,sstreak=(gm.sport||{}).streak||0;
+ let html=`<div class="card hero">${ring(todayScore/100,104,11,null,`<span style="font-size:26px">${todayScore}%</span><span class="muted" style="font-size:11px">bugun</span>`)}
+ <div class="grow"><div class="muted">${C.year} · ${st.elapsed}-kun</div><div style="font-size:20px;font-weight:800;margin:2px 0 6px">Oldinga, Muhammadjon!</div>
+ <span class="lvl">⭐ ${lv.l}-daraja · ${fmt(S.xp)} XP</span><div class="xpbar"><i data-w="${Math.round(lv.p*100)}%"></i></div>
+ <div class="muted" style="margin-top:6px"><span class="flame">🔥</span> Namoz: ${streakN} kun · 💪 Sport: ${sstreak} kun</div></div></div>`;
+ html+=`<div class="page ${page==='bugun'?'on':''}">`;
+ if(S.focus)html+=`<div class="card focus"><div class="muted">🎯 Kun fokusi</div><b>${S.focus.icon} ${esc(S.focus.task)}</b></div>`;
+ html+=`<div style="display:flex;justify-content:space-between;align-items:center"><h2>Belgilash</h2><div class="seg"><button class="${day==='t'?'on':''}" onclick="setDay('t')">Bugun</button><button class="${day==='y'?'on':''}" onclick="setDay('y')">Kecha</button></div></div>`;
+ html+=`<div class="card"><div class="muted" style="margin-bottom:8px">🕌 5 vaqt namoz</div><div class="namoz">${NAMOZ.map((n,i)=>`<button class="nb ${v['n_'+n]?'on':''}" onclick="tog('n_${n}')">${v['n_'+n]?'✓ ':''}${NN[i]}</button>`).join('')}</div></div><div class="card">`;
+ for(const it of C.daily){const val=v[it.key]||0;
+  if(it.kind==='check')html+=`<div class="row"><div class="ico">${it.icon}</div><div class="grow"><b>${esc(it.title)}</b><div class="muted">+${it.xp} XP</div></div><button class="chk ${val?'on':''}" onclick="tog('${it.key}')">${val?'✓':''}</button></div>`;
+  else{const money=it.kind==='money';html+=`<div class="row" style="flex-wrap:wrap"><div class="ico">${it.icon}</div><div class="grow"><b>${esc(it.title)}</b><div class="muted">${money&&S.pace.pul_day_som?'Kunlik reja: '+fmt(S.pace.pul_day_som)+' so\'m':(it.goal?'Maqsad: '+it.goal+'+':'+'+it.xp+' XP')}</div></div>
+  <div class="num"><input inputmode="decimal" value="${val?(money?fmt(val):val):''}" placeholder="0" onchange="setNum('${it.key}',this.value)"></div>
+  ${money?`<div class="chips" style="width:100%;padding-left:46px">${[100000,500000,1000000,5000000].map(a=>`<button class="chip" onclick="addNum('${it.key}',${a})">+${a>=1e6?a/1e6+' mln':a/1e3+' ming'}</button>`).join('')}</div>`:''}
+  ${it.key==='kitob'?`<div class="chips" style="width:100%;padding-left:46px">${[5,10,20].map(a=>`<button class="chip" onclick="addNum('kitob',${a})">+${a} bet</button>`).join('')}<button class="chip" onclick="addNum('kitob_tugadi',1)">📕 Kitob tugadi</button></div>`:''}</div>`}}
+ html+=`</div><div class="card"><h2 style="margin-top:0">Bugun qil</h2>${(C.plan_items||[]).map(x=>`<div class="stp">${esc(x)}</div>`).join('')}</div></div>`;
+ html+=`<div class="page ${page==='maqsad'?'on':''}"><h2>${C.year} maqsadlari</h2>`;
+ st.goals.forEach((g,i)=>{let sub;
+  if(g.type==='money')sub=`${fmt(g.cur)} / ${fmt(g.tgt)} $ · ${fmt(g.som)} so'm`;
+  else if(g.type==='steps')sub=`${g.cur} / ${g.tgt} qadam`;
+  else if(g.type==='namoz')sub=`${Math.round(g.pct*100)}% namoz o'qildi`;
+  else if(g.type==='weight')sub=g.start?`${g.start} → ${g.last} kg (−${g.cur.toFixed(1)} kg)`:'Vazningizni kiriting';
+  else if(g.type==='weekly')sub=`${g.cur} / ${g.tgt} hafta`;
+  else sub=`${fmt(g.cur)} / ${fmt(g.tgt)} ${g.unit||''}`;
+  const open=openGoal===g.id,exp=g.type==='steps'||g.type==='weight';
+  html+=`<div class="card goal-card ${open?'open':''}" style="animation-delay:${i*35}ms"><div class="goal" onclick="toggleGoal('${g.id}')">${ring(g.pct,58,7,scol[g.status],`<span style="font-size:13px">${Math.round(g.pct*100)}%</span>`)}
+  <div class="grow"><b>${g.icon} ${esc(g.title)}</b><div class="muted">${sub}</div><span class="st ${g.status}">${stxt[g.status]}</span></div><div class="muted">${exp?(open?'▲':'▼'):''}</div></div>`;
+  if(g.type==='steps')html+=`<div class="steps">${g.steps.map((s,j)=>`<div class="stp ${g.done[j]?'on':''}" onclick="step('${g.id}',${j})"><span class="b">${g.done[j]?'✓':''}</span>${esc(s)}</div>`).join('')}</div>`;
+  if(g.type==='weight')html+=`<div class="steps"><div class="row"><div class="grow muted">Boshlang'ich vazn</div><div class="num"><input inputmode="decimal" value="${SET.start_weight||''}" placeholder="kg" onchange="setSW(this.value)"></div></div>
+   <div class="row"><div class="grow muted">Bugungi vazn</div><div class="num"><input inputmode="decimal" value="${dv(S.today).vazn||''}" placeholder="kg" onchange="setW(this.value)"></div></div></div>`;
+  html+=`</div>`});
+ html+=`</div>`;
+ const money=gm.pul||{},avg=Math.round(h.reduce((a,b)=>a+b.score,0)/h.length);
+ html+=`<div class="page ${page==='natija'?'on':''}"><h2>Natijalar</h2><div class="grid2" style="margin-bottom:12px">
+ <div class="stat"><div class="muted">💰 Yig'ilgan</div><div class="big" data-count="${money.som||0}">0</div><div class="muted">so'm · ${fmt(money.cur||0)} $</div></div>
+ <div class="stat"><div class="muted">💪 Sport kunlari</div><div class="big" data-count="${(gm.sport||{}).cur||0}" data-suf=" / 90">0</div></div>
+ <div class="stat"><div class="muted">📊 30 kun o'rtacha</div><div class="big" data-count="${avg}" data-suf="%">0</div></div>
+ <div class="stat"><div class="muted">⭐ XP</div><div class="big" data-count="${S.xp}">0</div></div></div>
+ <div class="card"><div class="muted" style="margin-bottom:10px">Oxirgi 30 kun bahosi</div><div class="bars">${h.map(x=>`<i data-h="${Math.max(3,x.score)}%"></i>`).join('')}</div></div>
+ <div class="card"><div class="muted" style="margin-bottom:10px">🕌 Namoz (30 kun)</div><div class="heat">${h.map(x=>`<i style="background:rgba(46,229,157,${x.namoz?0.15+x.namoz*0.17:0.07})"></i>`).join('')}</div></div>
+ <div class="card"><div class="muted" style="margin-bottom:10px">💪 Sport va 🛡️ toza kunlar (30 kun)</div><div class="heat">${h.map(x=>`<i style="background:${x.sport&&x.nafs?'#2ee59d':x.sport||x.nafs?'rgba(56,189,248,.6)':'rgba(255,255,255,.07)'}"></i>`).join('')}</div></div>
+ ${C.note_2026?`<div class="card focus"><b>🏆 ${esc(C.note_2026)}</b><div class="muted">${C.year}-yilda bundan ham ko'p!</div></div>`:''}
+ <div class="card"><div class="row" style="border:0;padding:0"><div class="grow muted">Dollar kursi (so'm)</div><div class="num"><input inputmode="numeric" value="${fmt(st.rate)}" onchange="setRate(this.value)"></div></div></div></div>`;
+ html+=`<div class="page ${page==='tafakkur'?'on':''}"><h2>🧠 Haftalik tafakkur · ${+S.week.split('-H')[1]}-hafta</h2><div class="card"><div class="muted" style="line-height:1.6;margin-bottom:10px">
+ 1. Bu hafta kunlarim qanday o'tdi?<br>2. Nima yaxshi bo'ldi?<br>3. Qayerda xato qildim?<br>4. Qayerga qarab ketyapman?<br>5. Keyingi hafta nimani boshqacha qilaman?</div>
+ <textarea id="note" maxlength="4000" placeholder="Yozing...">${esc(NOTES[S.week]||'')}</textarea><div style="margin-top:10px;text-align:right"><button class="btn" onclick="saveNote()">Saqlash +60 XP</button></div></div>
+ ${Object.keys(NOTES).filter(w=>w!==S.week).sort().reverse().slice(0,20).map(w=>`<div class="card"><div class="muted">${+w.split('-H')[1]}-hafta</div><div style="white-space:pre-wrap;font-size:14px;margin-top:6px">${esc(NOTES[w])}</div></div>`).join('')}</div>`;
+ $('#app').innerHTML=html;animate();
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.p===page));
+}
+function after(before,msg){render();const now=S.history[S.history.length-1].score;if(day==='t'&&now>=100&&before<100){boom(260);toast('🏆 Mukammal kun!');hap('ok')}else if(msg)toast(msg)}
+async function change(k,val,msg){const d=curDate(),before=S.history[S.history.length-1].score;D[d]=D[d]||{};D[d][k]=val;after(before,msg);await saveDay(d)}
+function tog(k){const on=!(dv(curDate())[k]>0);hap(on?'medium':'light');if(on)boom(k.startsWith('n_')?40:70);change(k,on?1:0,on?'+XP ⭐':'')}
+const parseN=s=>parseFloat(String(s).replace(/\s/g,'').replace(',','.'))||0;
+function setNum(k,s){const n=parseN(s);if(n>0){boom(60);hap('medium')}change(k,n,n>0?'Saqlandi ✅':'')}
+function addNum(k,a){const n=(dv(curDate())[k]||0)+a;boom(k==='kitob_tugadi'?200:60);hap('medium');change(k,n,k==='kitob_tugadi'?'📕 Tabriklayman! Kitob tugadi':'+'+fmt(a))}
+async function step(g,i){const a=STEPS[g]||[];a[i]=!a[i];STEPS[g]=a;if(a[i]){boom(180);hap('ok')}render();if(a[i])toast('🎉 Qadam bajarildi!');await CS.set('steps',JSON.stringify(STEPS))}
+function toggleGoal(id){openGoal=openGoal===id?null:id;render()}
+async function setSW(s){SET.start_weight=parseN(s);render();toast('Saqlandi');await CS.set('set',JSON.stringify(SET))}
+async function setW(s){const d=S.today;D[d]=D[d]||{};D[d].vazn=parseN(s);render();toast('Vazn saqlandi');await saveDay(d)}
+async function setRate(s){const n=parseN(s);if(n<1000)return toast('Kurs noto\'g\'ri');SET.usd_rate=n;render();toast('Kurs saqlandi');await CS.set('set',JSON.stringify(SET))}
+async function saveNote(){const t=$('#note').value.slice(0,4000);if(t.trim()){NOTES[S.week]=t;boom(200);hap('ok');render();toast('🧠 Tafakkur saqlandi');await CS.set('w_'+S.week,t)}else{delete NOTES[S.week];render();await CS.del('w_'+S.week)}}
+function setDay(d){day=d;if(d==='y')toast('Kechagi kunni belgilayapsiz');render()}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{page=b.dataset.p;hap('light');render();scrollTo({top:0,behavior:'smooth'})});
+const cv=$('#cf'),cx=cv.getContext('2d');let P=[];function rs(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}rs();addEventListener('resize',rs);
+function boom(n){const Cc=['#8b5cff','#38bdf8','#2ee59d','#ffc94a','#ff5c7a','#fff'],dp=devicePixelRatio,was=P.length;for(let i=0;i<n;i++)P.push({x:cv.width/2,y:cv.height*0.45,vx:(Math.random()-.5)*26*dp,vy:(Math.random()*-22-6)*dp,s:(4+Math.random()*6)*dp,c:Cc[i%Cc.length],r:Math.random()*6,vr:(Math.random()-.5)*.4,l:90+Math.random()*40});if(!was)requestAnimationFrame(loop)}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.l-->0);for(const p of P){p.vy+=.8*devicePixelRatio;p.vx*=.98;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.globalAlpha=Math.min(1,p.l/30);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}if(P.length)requestAnimationFrame(loop);else cx.clearRect(0,0,cv.width,cv.height)}
+boot().then(()=>{compute();lastLvl=lvlOf(S.xp).l;render()}).catch(e=>{$('#app').innerHTML=`<div class="err"><div style="font-size:48px">🔒</div><p>${esc(e.message)}</p></div>`});
+</script>
+</body>
+</html>
