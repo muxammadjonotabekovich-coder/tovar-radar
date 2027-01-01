@@ -105,7 +105,7 @@ const CS={
  del:k=>new Promise(r=>{if(!useCS){localStorage.removeItem('mq_'+k);return r(true)}tg.CloudStorage.removeItem(k,()=>r(true))})
 };
 // ---------- holat ----------
-let C=null,D={},STEPS={},NOTES={},SET={},S=null,page=Q.get('tab')||'bugun',day='t',openGoal=null,lastLvl=null;
+let C=null,D={},STEPS={},NOTES={},SET={},MON={},S=null,page=Q.get('tab')||'bugun',day='t',openGoal=null,lastLvl=null;
 const NAMOZ=['bomdod','peshin','asr','shom','xufton'],NN=['Bomdod','Peshin','Asr','Shom','Xufton'];
 const iso=d=>d.toISOString().slice(0,10);
 const todayD=()=>{const d=new Date(Date.now()+5*3600e3);return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()))};
@@ -123,14 +123,13 @@ async function boot(){
  const keys=(await CS.keys()).filter(x=>x!=='k');const v=await CS.get(keys);
  for(const [key,val] of Object.entries(v)){if(!val)continue;try{
   if(key.startsWith('d_'))D[key.slice(2)]=JSON.parse(val);else if(key==='steps')STEPS=JSON.parse(val);
-  else if(key.startsWith('w_'))NOTES[key.slice(2)]=val;else if(key==='set')SET=JSON.parse(val)}catch(e){}}
+  else if(key.startsWith('w_'))NOTES[key.slice(2)]=val;else if(key==='set')SET=JSON.parse(val);else if(key.startsWith('m_'))MON[key.slice(2)]=+val||0}catch(e){}}
 }
 // ---------- hisob ----------
 const dv=d=>D[typeof d==='string'?d:iso(d)]||{};
 const nc=v=>NAMOZ.filter(n=>v['n_'+n]>0).length;
 function streak(pred){let d=todayD(),n=0;if(!pred(d))d=addDays(d,-1);while(pred(d)&&n<4000){n++;d=addDays(d,-1)}return n}
-function dayScore(v){const checks=C.daily.filter(x=>x.kind==='check');const done=checks.filter(x=>v[x.key]>0).length;const kit=Math.min(1,(v.kitob||0)/10);
- return Math.round(100*(nc(v)/5*0.4+done/Math.max(1,checks.length)*0.45+kit*0.15))}
+function dayScore(v){const checks=C.daily.filter(x=>x.kind==='check');const done=checks.filter(x=>v[x.key]>0).length;return Math.round(100*(nc(v)/5*0.4+done/Math.max(1,checks.length)*0.6))}
 function compute(){
  const y=C.year,t=todayD(),start=new Date(Date.UTC(y,0,1)),total=(new Date(Date.UTC(y+1,0,1))-start)/864e5;
  const elapsed=Math.max(1,Math.min(total,Math.round((t-start)/864e5)+1)),frac=elapsed/total;
@@ -141,20 +140,20 @@ function compute(){
   if(g.type==='namoz'){cur=yd.reduce((a,[,v])=>a+nc(v),0);tgt=Math.max(1,elapsed*5);exp=1;g.streak=streak(d=>nc(dv(d))===5)}
   else if(g.type==='count'){cur=cnt(g.key);g.streak=streak(d=>dv(d)[g.key]>0)}
   else if(g.type==='sum'){cur=sum(g.key)}
-  else if(g.type==='money'){g.som=sum('pul');cur=g.som/rate}
+  else if(g.type==='money'){g.som=Object.entries(MON).filter(([m])=>m.startsWith(y+'-')).reduce((a,[,v])=>a+v,0);cur=g.som/rate}
   else if(g.type==='weight'){const w=yd.filter(([,v])=>v.vazn>0).sort().map(([d,v])=>[d,+v.vazn]);const sw=+SET.start_weight||(w[0]?w[0][1]:0);const last=w.length?w[w.length-1][1]:sw;cur=sw?Math.max(0,sw-last):0;Object.assign(g,{start:sw,last})}
   else if(g.type==='steps'){const st=(STEPS[g.id]||[]).slice(0,g.steps.length);g.done=g.steps.map((_,i)=>!!st[i]);cur=g.done.filter(Boolean).length;tgt=g.steps.length}
   else if(g.type==='weekly'){cur=Object.keys(NOTES).filter(w=>w.startsWith(y+'-')).length;exp=Math.max(1,Math.floor(elapsed/7))/52}
   const pct=Math.max(0,Math.min(1,cur/tgt)),ratio=exp>0?pct/exp:1;
   let status=ratio>=0.95||pct>=1?'green':ratio>=0.6?'yellow':'red';if((g.type==='steps'||g.type==='weight')&&elapsed<45&&status==='red')status='yellow';
   if(g.type!=='namoz'&&elapsed<=3&&status==='red')status='yellow';
-  Object.assign(g,{cur,tgt,pct,exp:Math.min(1,exp),status});goals.push(g)}
+  Object.assign(g,{cur,tgt,pct,exp:Math.min(1,exp),status,left:Math.max(0,tgt-cur)});goals.push(g)}
  const left=Math.max(1,total-elapsed+1),gm=Object.fromEntries(goals.map(g=>[g.id,g])),pace={};
- if(gm.pul)pace.pul_day_som=Math.max(0,(gm.pul.tgt-gm.pul.cur)*rate/left);
+ const mon=t.getUTCMonth(),ym=iso(t).slice(0,7),monthsLeft=Math.max(1,12-mon-(MON[ym]?1:0));if(gm.pul)pace.pul_month_som=Math.max(0,(gm.pul.tgt-gm.pul.cur)*rate/monthsLeft);
  const history=[];for(let i=29;i>=0;i--){const d=addDays(t,-i),v=dv(d);history.push({d:iso(d),namoz:nc(v),sport:v.sport||0,nafs:v.nafs||0,score:dayScore(v)})}
  const xpOf=Object.fromEntries(C.daily.map(x=>[x.key,x.xp||10]));let xp=0;
  for(const v of Object.values(D))for(const [k,val] of Object.entries(v))if(val>0)xp+=k.startsWith('n_')?8:(xpOf[k]||(k==='kitob_tugadi'?150:0));
- xp+=100*Object.values(STEPS).reduce((a,s)=>a+s.filter(Boolean).length,0)+60*Object.keys(NOTES).length;
+ xp+=100*Object.keys(MON).length+100*Object.values(STEPS).reduce((a,s)=>a+s.filter(Boolean).length,0)+60*Object.keys(NOTES).length;
  const f=C.focus[String(pyWd(t))],gmap=Object.fromEntries(C.goals.map(g=>[g.id,g]));
  S={today:iso(t),week:weekKey(t),goals,elapsed,total,rate,pace,history,xp,focus:f?{icon:(gmap[f[0]]||{}).icon||'⭐',task:f[1]}:null}
 }
@@ -170,6 +169,8 @@ function animate(){requestAnimationFrame(()=>requestAnimationFrame(()=>{document
  document.querySelectorAll('[data-count]').forEach(e=>{const to=+e.dataset.count,suf=e.dataset.suf||'';let s=null;const f=t=>{s=s||t;const k=Math.min(1,(t-s)/900);e.textContent=fmt(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}))}
 const scol={green:'#2ee59d',yellow:'#ffc94a',red:'#ff5c7a'},stxt={green:'Reja bo\'yicha',yellow:'Biroz ortda',red:'Ortda'};
 const curDate=()=>day==='t'?S.today:iso(addDays(todayD(),-1));
+function leftTxt(g){if(!g)return'';if(g.type==='money')return fmt(g.left)+' $ qoldi';if(g.type==='steps')return g.left+' qadam qoldi';if(g.type==='weight')return g.start?g.left.toFixed(1)+' kg qoldi':'';if(g.type==='namoz')return '';return (g.left>=1000?fmt(g.left):Math.round(g.left*10)/10)+' '+(g.unit||'')+' qoldi'}
+const MONTHS=['Yanvar','Fevral','Mart','Aprel','May','Iyun','Iyul','Avgust','Sentabr','Oktabr','Noyabr','Dekabr'];
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function render(){
  compute();const st=S,lv=lvlOf(S.xp),v=dv(curDate()),h=S.history,todayScore=h[h.length-1].score;
@@ -184,12 +185,12 @@ function render(){
  html+=`<div style="display:flex;justify-content:space-between;align-items:center"><h2>Belgilash</h2><div class="seg"><button class="${day==='t'?'on':''}" onclick="setDay('t')">Bugun</button><button class="${day==='y'?'on':''}" onclick="setDay('y')">Kecha</button></div></div>`;
  html+=`<div class="card"><div class="muted" style="margin-bottom:8px">🕌 5 vaqt namoz</div><div class="namoz">${NAMOZ.map((n,i)=>`<button class="nb ${v['n_'+n]?'on':''}" onclick="tog('n_${n}')">${v['n_'+n]?'✓ ':''}${NN[i]}</button>`).join('')}</div></div><div class="card">`;
  for(const it of C.daily){const val=v[it.key]||0;
-  if(it.kind==='check')html+=`<div class="row"><div class="ico">${it.icon}</div><div class="grow"><b>${esc(it.title)}</b><div class="muted">+${it.xp} XP</div></div><button class="chk ${val?'on':''}" onclick="tog('${it.key}')">${val?'✓':''}</button></div>`;
+  if(it.kind==='check')html+=`<div class="row"><div class="ico">${it.icon}</div><div class="grow"><b>${esc(it.title)}</b><div class="muted">${it.goal&&gm[it.goal]?'⏳ <b style="color:#ffc94a">'+leftTxt(gm[it.goal])+'</b> · ':''}+${it.xp} XP</div></div><button class="chk ${val?'on':''}" onclick="tog('${it.key}')">${val?'✓':''}</button></div>`;
   else{const money=it.kind==='money';html+=`<div class="row" style="flex-wrap:wrap"><div class="ico">${it.icon}</div><div class="grow"><b>${esc(it.title)}</b><div class="muted">${money&&S.pace.pul_day_som?'Kunlik reja: '+fmt(S.pace.pul_day_som)+' so\'m':(it.goal?'Maqsad: '+it.goal+'+':'+'+it.xp+' XP')}</div></div>
   <div class="num"><input inputmode="decimal" value="${val?(money?fmt(val):val):''}" placeholder="0" onchange="setNum('${it.key}',this.value)"></div>
   ${money?`<div class="chips" style="width:100%;padding-left:46px">${[100000,500000,1000000,5000000].map(a=>`<button class="chip" onclick="addNum('${it.key}',${a})">+${a>=1e6?a/1e6+' mln':a/1e3+' ming'}</button>`).join('')}</div>`:''}
   ${it.key==='kitob'?`<div class="chips" style="width:100%;padding-left:46px">${[5,10,20].map(a=>`<button class="chip" onclick="addNum('kitob',${a})">+${a} bet</button>`).join('')}<button class="chip" onclick="addNum('kitob_tugadi',1)">📕 Kitob tugadi</button></div>`:''}</div>`}}
- html+=`</div><div class="card"><h2 style="margin-top:0">Bugun qil</h2>${(C.plan_items||[]).map(x=>`<div class="stp">${esc(x)}</div>`).join('')}</div></div>`;
+ html+=`</div>`;html+=monthCard(gm);html+=`<div class="card"><h2 style="margin-top:0">Bugun qil</h2>${(C.plan_items||[]).map(x=>`<div class="stp">${esc(x)}</div>`).join('')}</div></div>`;
  html+=`<div class="page ${page==='maqsad'?'on':''}"><h2>${C.year} maqsadlari</h2>`;
  st.goals.forEach((g,i)=>{let sub;
   if(g.type==='money')sub=`${fmt(g.cur)} / ${fmt(g.tgt)} $ · ${fmt(g.som)} so'm`;
@@ -198,10 +199,11 @@ function render(){
   else if(g.type==='weight')sub=g.start?`${g.start} → ${g.last} kg (−${g.cur.toFixed(1)} kg)`:'Vazningizni kiriting';
   else if(g.type==='weekly')sub=`${g.cur} / ${g.tgt} hafta`;
   else sub=`${fmt(g.cur)} / ${fmt(g.tgt)} ${g.unit||''}`;
-  const open=openGoal===g.id,exp=g.type==='steps'||g.type==='weight';
+  const open=openGoal===g.id,exp=g.type==='steps'||g.type==='weight'||!!g.add;
   html+=`<div class="card goal-card ${open?'open':''}" style="animation-delay:${i*35}ms"><div class="goal" onclick="toggleGoal('${g.id}')">${ring(g.pct,58,7,scol[g.status],`<span style="font-size:13px">${Math.round(g.pct*100)}%</span>`)}
-  <div class="grow"><b>${g.icon} ${esc(g.title)}</b><div class="muted">${sub}</div><span class="st ${g.status}">${stxt[g.status]}</span></div><div class="muted">${exp?(open?'▲':'▼'):''}</div></div>`;
+  <div class="grow"><b>${g.icon} ${esc(g.title)}</b><div class="muted">${sub}</div>${leftTxt(g)?`<div style="font-weight:800;color:#ffc94a;margin-top:3px">⏳ ${leftTxt(g)}</div>`:''}<span class="st ${g.status}">${stxt[g.status]}</span></div><div class="muted">${exp?(open?'▲':'▼'):''}</div></div>`;
   if(g.type==='steps')html+=`<div class="steps">${g.steps.map((s,j)=>`<div class="stp ${g.done[j]?'on':''}" onclick="step('${g.id}',${j})"><span class="b">${g.done[j]?'✓':''}</span>${esc(s)}</div>`).join('')}</div>`;
+  if(g.add)html+=`<div class="steps"><div class="row" style="border:0">${g.add[0]?`<button class="btn" onclick="addGoal('${g.key}',${g.add[0]})">${esc(g.add[1])}</button>`:`<div class="grow muted">${esc(g.add[1])}</div><div class="num"><input id="add_${g.id}" inputmode="decimal" placeholder="0"><button class="btn" onclick="addGoal('${g.key}',parseN(document.getElementById('add_${g.id}').value))">+</button></div>`}</div><div class="muted">Bugungacha: ${fmt(g.cur)} ${g.unit||''}</div></div>`;
   if(g.type==='weight')html+=`<div class="steps"><div class="row"><div class="grow muted">Boshlang'ich vazn</div><div class="num"><input inputmode="decimal" value="${SET.start_weight||''}" placeholder="kg" onchange="setSW(this.value)"></div></div>
    <div class="row"><div class="grow muted">Bugungi vazn</div><div class="num"><input inputmode="decimal" value="${dv(S.today).vazn||''}" placeholder="kg" onchange="setW(this.value)"></div></div></div>`;
   html+=`</div>`});
@@ -226,11 +228,19 @@ function render(){
 }
 function after(before,msg){render();const now=S.history[S.history.length-1].score;if(day==='t'&&now>=100&&before<100){boom(260);toast('🏆 Mukammal kun!');hap('ok')}else if(msg)toast(msg)}
 async function change(k,val,msg){const d=curDate(),before=S.history[S.history.length-1].score;D[d]=D[d]||{};D[d][k]=val;after(before,msg);await saveDay(d)}
-function tog(k){const on=!(dv(curDate())[k]>0);hap(on?'medium':'light');if(on)boom(k.startsWith('n_')?40:70);change(k,on?1:0,on?'+XP ⭐':'')}
+async function tog(k){const on=!(dv(curDate())[k]>0);hap(on?'medium':'light');if(on)boom(k.startsWith('n_')?40:70);await change(k,on?1:0,'');const it=C.daily.find(x=>x.key===k),g=it&&it.goal&&S.goals.find(x=>x.id===it.goal);if(on)toast(g?it.icon+' '+leftTxt(g)+'!':'+XP ⭐')}
 const parseN=s=>parseFloat(String(s).replace(/\s/g,'').replace(',','.'))||0;
 function setNum(k,s){const n=parseN(s);if(n>0){boom(60);hap('medium')}change(k,n,n>0?'Saqlandi ✅':'')}
 function addNum(k,a){const n=(dv(curDate())[k]||0)+a;boom(k==='kitob_tugadi'?200:60);hap('medium');change(k,n,k==='kitob_tugadi'?'📕 Tabriklayman! Kitob tugadi':'+'+fmt(a))}
 async function step(g,i){const a=STEPS[g]||[];a[i]=!a[i];STEPS[g]=a;if(a[i]){boom(180);hap('ok')}render();if(a[i])toast('🎉 Qadam bajarildi!');await CS.set('steps',JSON.stringify(STEPS))}
+function monthCard(gm){const t=todayD(),dd=t.getUTCDate(),ym=iso(t).slice(0,7),last=new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth()+1,0)).getUTCDate();
+ const win=dd>=20,pm=iso(new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth()-1,1))).slice(0,7),g=gm.pul||{};
+ const row=(m,lbl)=>`<div class="row"><div class="grow"><b>${lbl}</b><div class="muted">${MON[m]?'✅ kiritildi':'Hali kiritilmagan'}</div></div><div class="num"><input inputmode="numeric" value="${MON[m]?fmt(MON[m]):''}" placeholder="so'm" onchange="setMonth('${m}',this.value)"></div></div>`;
+ return `<div class="card ${win&&!MON[ym]?'focus':''}"><div class="muted">💰 Oylik jamg'arma · ${win?'<b style="color:#ffc94a">kiritish vaqti (20–'+Math.min(30,last)+')</b>':'har oy 20–30 sanada kiritasiz'}</div>
+ <div style="font-size:22px;font-weight:800;margin:6px 0">⏳ ${fmt(g.left||0)} $ qoldi</div><div class="muted">Yig'ildi: ${fmt(g.som||0)} so'm · Oyiga kerak: ${fmt(S.pace.pul_month_som||0)} so'm</div>
+ ${(dd<=10&&t.getUTCMonth()>0)?row(pm,MONTHS[(t.getUTCMonth()+11)%12]+' (o\'tgan oy)'):''}${row(ym,MONTHS[t.getUTCMonth()])}</div>`}
+async function setMonth(m,s){const n=parseN(s);if(n>0){MON[m]=n;boom(220);hap('ok');render();toast('💰 Saqlandi! +100 XP');await CS.set('m_'+m,String(n))}else{delete MON[m];render();await CS.del('m_'+m)}}
+async function addGoal(k,a){if(!(a>0))return toast('Son kiriting');const d=S.today;D[d]=D[d]||{};D[d][k]=(D[d][k]||0)+a;boom(160);hap('ok');render();const g=S.goals.find(x=>x.key===k);toast('🎉 '+(g?leftTxt(g):'Saqlandi'));await saveDay(d)}
 function toggleGoal(id){openGoal=openGoal===id?null:id;render()}
 async function setSW(s){SET.start_weight=parseN(s);render();toast('Saqlandi');await CS.set('set',JSON.stringify(SET))}
 async function setW(s){const d=S.today;D[d]=D[d]||{};D[d].vazn=parseN(s);render();toast('Vazn saqlandi');await saveDay(d)}
