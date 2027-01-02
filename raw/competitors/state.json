@@ -3,7 +3,7 @@
   "uprootclean.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -958,7 +958,7 @@
   "skiguards.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1243,7 +1243,7 @@
   "duocaseco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -1259,7 +1259,7 @@
     "15638552182858": {
      "title": "Foldable Bluetooth Keyboard for iPhone Duo",
      "handle": "foldable-bluetooth-keyboard-for-iphone-duo",
-     "price": 79.95,
+     "price": 89.95,
      "compare_at": null,
      "created": "2026-12-28",
      "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798482404",
@@ -2098,10 +2098,433 @@
   "forfullfun.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
+    "8365430931656": {
+     "title": "Wooden Hairdresser Play Set with Tool Belt",
+     "handle": "wooden-hairdresser-play-set-with-tool-belt",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31cf8de5db144d64b8b827ddd10d32904.webp?v=1798894123",
+     "type": "Pretend Play Toys"
+    },
+    "8365430767816": {
+     "title": "Wooden Play Food Crates: Kitchen, Bakery or Butcher",
+     "handle": "wooden-play-food-crates-kitchen-bakery-or-butcher",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S036c8586f1884283866d893ea63f9f8cO.webp?v=1798894118",
+     "type": "Pretend Play Toys"
+    },
+    "8365430177992": {
+     "title": "Wooden Cutting Food Set with Board, Knife and Bag",
+     "handle": "wooden-cutting-food-set-with-board-knife-and-bag",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S09b055ab55ac47b8a85b7fd6d591e3e3h_e5b06cdc-c84d-44ce-9495-5715e845b8a2.webp?v=1798894263",
+     "type": "Pretend Play Toys"
+    },
+    "8365431324872": {
+     "title": "Wooden Play Cooking Set with Pot, Pan and Food",
+     "handle": "wooden-play-cooking-set-with-pot-pan-and-food",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfbbeb4b624554921b747b9087b7d2046Z.webp?v=1798894140",
+     "type": "Pretend Play Toys"
+    },
+    "8365430210760": {
+     "title": "Wooden Cutting Play Set with Knife Block and Food",
+     "handle": "wooden-cutting-play-set-with-knife-block-and-food",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbb1b18aef4a9446eb34e30159fae2fded.webp?v=1798894106",
+     "type": "Pretend Play Toys"
+    },
+    "8365429358792": {
+     "title": "Wooden Birthday Cake Play Set with Candles, 24 Pieces",
+     "handle": "wooden-birthday-cake-play-set-with-candles-24-pieces",
+     "price": 43.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-336180236_s0.jpg?v=1798894085",
+     "type": "Pretend Play Toys"
+    },
+    "8365429326024": {
+     "title": "Ice Cream Counter Play Set with Scoop and Play Money",
+     "handle": "ice-cream-counter-play-set-with-scoop-and-play-money",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0804e785bb8c4114a420129eb7e73353G.webp?v=1798894086",
+     "type": "Pretend Play Toys"
+    },
+    "8365428539592": {
+     "title": "5 Piece Wooden Musical Instrument Set for Kids",
+     "handle": "5-piece-wooden-musical-instrument-set-for-kids",
+     "price": 30.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S83e3ad9973664c539a68fe8f9317c671q.webp?v=1798894066",
+     "type": "Busy Toys"
+    },
+    "8365428375752": {
+     "title": "Musical Walking Duck Toy with 2 Ducklings",
+     "handle": "musical-walking-duck-toy-with-2-ducklings",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0101bd045c2f41328f975111aa2db6e8u.webp?v=1798894062",
+     "type": "Busy Toys"
+    },
+    "8365431029960": {
+     "title": "Wooden Tea Set for Kids with Tray and Treats",
+     "handle": "wooden-tea-set-for-kids-with-tray-and-treats",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-518975412_star.jpg?v=1798894124",
+     "type": "Pretend Play Toys"
+    },
+    "8365430145224": {
+     "title": "Wooden Play Dinnerware Set for 4 with Racks",
+     "handle": "wooden-play-dinnerware-set-for-4-with-racks",
+     "price": 56.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8a8075367e0e4a7f9f9f546d79098966U.webp?v=1798894105",
+     "type": "Pretend Play Toys"
+    },
+    "8365429293256": {
+     "title": "Wooden 3 Tier Afternoon Tea Tower Play Set",
+     "handle": "wooden-3-tier-afternoon-tea-tower-play-set",
+     "price": 55.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8f6575e1945d4a6bbd0d086ea65a62e8m.webp?v=1798894085",
+     "type": "Pretend Play Toys"
+    },
+    "8365427753160": {
+     "title": "10 in 1 Busy Cube for Toddlers",
+     "handle": "10-in-1-busy-cube-for-toddlers",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S190939e59a9d48fcbee2a3a777f5e658Z.webp?v=1798894045",
+     "type": "Busy Toys"
+    },
+    "8365427687624": {
+     "title": "Toddler Busy Toy with Buttons, Sliders and Pop-Ups",
+     "handle": "toddler-busy-toy-with-buttons-sliders-and-pop-ups",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S005a9a2ab02844bf8c2e673ba2ab5a58N.webp?v=1798894044",
+     "type": "Busy Toys"
+    },
+    "8365427622088": {
+     "title": "Pretend Power Strip Busy Toy with 6 Shape Plugs",
+     "handle": "pretend-power-strip-busy-toy-with-6-shape-plugs",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f8208933a3642628778b36466c39a6e3.webp?v=1798894044",
+     "type": "Busy Toys"
+    },
+    "8365429948616": {
+     "title": "Wooden Cookie Baking Play Set with Tray and Mitt",
+     "handle": "wooden-cookie-baking-play-set-with-tray-and-mitt",
+     "price": 37.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf773009b230249968b70cef277b3361f9.webp?v=1798894100",
+     "type": "Pretend Play Toys"
+    },
+    "8365429129416": {
+     "title": "Wooden Food Puzzle Board: BBQ or Ice Cream Shop",
+     "handle": "wooden-food-puzzle-board-bbq-or-ice-cream-shop",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf09cf05b02ee488fbec2fcb6b2344205L.webp?v=1798894081",
+     "type": "Pretend Play Toys"
+    },
+    "8365428506824": {
+     "title": "Wooden Tabletop BBQ Grill Play Set with Skewers",
+     "handle": "wooden-tabletop-bbq-grill-play-set-with-skewers",
+     "price": 58.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se106048aef064e52bfd9429c4db8870cu.webp?v=1798894065",
+     "type": "Pretend Play Toys"
+    },
+    "8365427556552": {
+     "title": "Mini Wooden Pegboard Shape Building Puzzle",
+     "handle": "mini-wooden-pegboard-shape-building-puzzle",
+     "price": 24.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scdb801ab90e9414b8502475aa8b3f63bg.webp?v=1798894042",
+     "type": "Learning Toys"
+    },
+    "8365426868424": {
+     "title": "60 Piece Transparent Geometric Solids with Storage Jar",
+     "handle": "60-piece-transparent-geometric-solids-with-storage-jar",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf0f770fe888c445a8cc45b64b5cff2bc1.webp?v=1798894020",
+     "type": "Learning Toys"
+    },
+    "8365430309064": {
+     "title": "Feed the Hungry Bear Food Card Game",
+     "handle": "feed-the-hungry-bear-food-card-game",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb43e92723a3b4cb8b0268c44b924e031o.webp?v=1798894106",
+     "type": "Kids Games"
+    },
+    "8365428572360": {
+     "title": "Brush the Teeth Game: Kids Tooth Brushing Play Set",
+     "handle": "brush-the-teeth-game-kids-tooth-brushing-play-set",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S537839462f984f6ebc7c7630d80f4baa1.webp?v=1798894066",
+     "type": "Kids Games"
+    },
+    "8365426966728": {
+     "title": "Wooden Lollipop Pattern Game with 20 Cards",
+     "handle": "wooden-lollipop-pattern-game-with-20-cards",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8f9ab2368fe6406cb9f31d6ef26b7360o.webp?v=1798894022",
+     "type": "Learning Toys"
+    },
+    "8365427065032": {
+     "title": "Wooden Color Sorting Cylinder with Sticks and Bag",
+     "handle": "wooden-color-sorting-cylinder-with-sticks-and-bag",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3a50395b247b4286ad08d2f3e595a5465.webp?v=1798894025",
+     "type": "Learning Toys"
+    },
+    "8365425721544": {
+     "title": "Farm Animals Felt Sewing Kit for Kids",
+     "handle": "farm-animals-felt-sewing-kit-for-kids",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7c10712b483a4450b4bde638abbc429a4.webp?v=1798893987",
+     "type": "Kids Craft Kits"
+    },
+    "8365425361096": {
+     "title": "Large Felt Story Board: Ocean, Farm or Solar System",
+     "handle": "large-felt-story-board-ocean-farm-or-solar-system",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S033accd472564886a2c8e1592ee520644.webp?v=1798893971",
+     "type": "Felt Boards"
+    },
+    "8365426901192": {
+     "title": "Montessori-Style Wooden Drop Box with Drawer",
+     "handle": "montessori-style-wooden-drop-box-with-drawer",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-120479409_s0_2f02350f-5e29-402a-8753-6dfb6d01a09c.jpg?v=1798894262",
+     "type": "Learning Toys"
+    },
+    "8365426835656": {
+     "title": "Magnetic Wooden Train Set: Animals, Ocean, Fruit or Numbers",
+     "handle": "magnetic-wooden-train-set-animals-ocean-fruit-or-numbers",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-950293965_s2.jpg?v=1798894020",
+     "type": "Learning Toys"
+    },
+    "8365425885384": {
+     "title": "Feelings Face Board: Felt Emotions Game for Kids",
+     "handle": "feelings-face-board-felt-emotions-game-for-kids",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1f3dfe3c4ce6497796c1d875273829ce4.webp?v=1798893989",
+     "type": "Felt Boards"
+    },
+    "8365425754312": {
+     "title": "Feed the Monster Alphabet Game with Felt Puppet",
+     "handle": "feed-the-monster-alphabet-game-with-felt-puppet",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scb2308a61b71454095e0b26b8e014598F.webp?v=1798893987",
+     "type": "Felt Boards"
+    },
+    "8365425393864": {
+     "title": "Busy Board Backpack for Kids, Dinosaur or Princess",
+     "handle": "busy-board-backpack-for-kids-dinosaur-or-princess",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sd6a33ae74bb0425997fdddeaebfdc9b34.webp?v=1798893971",
+     "type": "Busy Books"
+    },
+    "8365424771272": {
+     "title": "Busy Board Travel Bag for Kids, 19 Activities",
+     "handle": "busy-board-travel-bag-for-kids-19-activities",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0c1530dae1024e75a6f5190096769af5P.webp?v=1798893954",
+     "type": "Busy Books"
+    },
+    "8365426376904": {
+     "title": "2 in 1 Magnetic Counting Maze and Drawing Board",
+     "handle": "2-in-1-magnetic-counting-maze-and-drawing-board",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S145288ea13ae447bb393b752a9e1090fK.webp?v=1798894003",
+     "type": "Learning Toys"
+    },
+    "8365426311368": {
+     "title": "3 in 1 Alphabet Spelling and Magnetic Counting Board",
+     "handle": "3-in-1-alphabet-spelling-and-magnetic-counting-board",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31dbfa568a1445f9a422f59544808c86j.webp?v=1798894003",
+     "type": "Learning Toys"
+    },
+    "8365425852616": {
+     "title": "Travel Felt Board for Kids with Carry Pouch",
+     "handle": "travel-felt-board-for-kids-with-carry-pouch",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sdb6d48f6f3f7446986badb45983be8cea.webp?v=1798893988",
+     "type": "Felt Boards"
+    },
+    "8365425787080": {
+     "title": "Christmas Felt Board for Kids: Snowman or Gingerbread House",
+     "handle": "christmas-felt-board-for-kids-snowman-or-gingerbread-house",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb42c2dd30d1a4f86855d0f1aaa826789b.webp?v=1798893988",
+     "type": "Felt Boards"
+    },
+    "8365424869576": {
+     "title": "Soft Cloth Activity Book with Plush Toy, 8 Pages",
+     "handle": "soft-cloth-activity-book-with-plush-toy-8-pages",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f46f03aed854fb497635fef47ab1cdaN.webp?v=1798894272",
+     "type": "Busy Books"
+    },
+    "8365424804040": {
+     "title": "Dollhouse Felt Quiet Book with Doll, Clothes and Kitchen",
+     "handle": "dollhouse-felt-quiet-book-with-doll-clothes-and-kitchen",
+     "price": 33.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0e9d8502ebcb4d9883a21561c80ffa04J.webp?v=1798893953",
+     "type": "Busy Books"
+    },
+    "8365426442440": {
+     "title": "Dinosaur Magnetic Bead Maze with 20 Pattern Cards",
+     "handle": "dinosaur-magnetic-bead-maze-with-20-pattern-cards",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1859e880bddd41eba58e487da6de7a0dZ.webp?v=1798894006",
+     "type": "Learning Toys"
+    },
+    "8365426344136": {
+     "title": "Wooden LED Light Switch Busy Board for Kids",
+     "handle": "wooden-led-light-switch-busy-board-for-kids",
+     "price": 42.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3b6dead646aa41439a0c281f0ffb3cc4a.webp?v=1798894004",
+     "type": "Busy Toys"
+    },
+    "8365425459400": {
+     "title": "43 Inch Zoo or Solar System Felt Board Set",
+     "handle": "43-inch-zoo-or-solar-system-felt-board-set",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sed89c37fc093465c9eeaf452436f8371R.webp?v=1798893972",
+     "type": "Felt Boards"
+    },
+    "8365425328328": {
+     "title": "My Daily Calendar Felt Board: Days, Weather and Feelings",
+     "handle": "my-daily-calendar-felt-board-days-weather-and-feelings",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/See738ad92cf94977890b787131603a86K.webp?v=1798893971",
+     "type": "Felt Boards"
+    },
+    "8365424902344": {
+     "title": "Farm Tractor Felt Busy Book with Finger Puppets",
+     "handle": "farm-tractor-felt-busy-book-with-finger-puppets",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sec273a9f5d8d43828ff2abab54de5001Z.webp?v=1798893954",
+     "type": "Busy Books"
+    },
+    "8365424836808": {
+     "title": "Felt Busy Book for Kids: Rabbit, Cow or Travel Train",
+     "handle": "felt-busy-book-for-kids-rabbit-cow-or-travel-train",
+     "price": 39.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S754917a3e1224dfeb29cddb981c9553dA.webp?v=1798893954",
+     "type": "Busy Books"
+    },
+    "8365426278600": {
+     "title": "Felt Animal Sewing Kit for Kids, 6 Themes",
+     "handle": "felt-animal-sewing-kit-for-kids-6-themes",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S00413cc9126f408a9210986b456e4265s.webp?v=1798894003",
+     "type": "Kids Craft Kits"
+    },
+    "8365425492168": {
+     "title": "Zoo or Farm Felt Board for Wall and Floor Play",
+     "handle": "zoo-or-farm-felt-board-for-wall-and-floor-play",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S63636b032f564e0097e7a51ecba9cd68s.webp?v=1798893973",
+     "type": "Felt Boards"
+    },
+    "8365424214216": {
+     "title": "Peekaboo Puppy Felt Busy Book for Kids",
+     "handle": "peekaboo-puppy-felt-busy-book-for-kids",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2961164b2b3b4bf29881266c94eedddcw.webp?v=1798893932",
+     "type": "Busy Books"
+    },
     "8364605866184": {
      "title": "Electric Baby Nail Trimmer with 6 Heads and Light",
      "handle": "electric-baby-nail-trimmer-with-6-heads-and-light",
@@ -5230,7 +5653,7 @@
   "mykidztoys.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "first_tracked": "2026-12-16",
    "currency": "USD",
    "products": {
@@ -9773,7 +10196,7 @@
   "lumekoshop.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "EUR",
    "first_tracked": "2026-12-18",
    "products": {
@@ -9791,7 +10214,7 @@
   "triptopp.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "AUD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -11546,7 +11969,7 @@
   "highpeakco.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "USD",
    "first_tracked": "2026-12-18",
    "products": {
@@ -16055,11 +16478,11 @@
   "koalacloth.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "AUD",
    "products": {
     "15637256995094": {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -16673,7 +17096,7 @@
   "levidecare.com": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "USD",
    "products": {
     "15536816292161": {
@@ -16781,11 +17204,11 @@
   "koalacloth.com.au": {
    "source": "reklamadan topildi",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "AUD",
    "products": {
     "15637256995094": {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -17375,7 +17798,7 @@
   "tabasquishy.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "USD",
    "products": {
     "8809263136812": {
@@ -21884,7 +22307,7 @@
   "vivaessencepet.com": {
    "source": "siz qo'shgan",
    "is_shopify": true,
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "currency": "USD",
    "products": {
     "15665117397234": {

@@ -1,1040 +1,1130 @@
 {
- "date": "2027-01-01",
- "collected_at": "2027-01-01T19:32:52.347575+05:00",
+ "date": "2027-01-02",
+ "collected_at": "2027-01-02T18:03:46.361641+05:00",
  "apify": {
-  "used_usd": 5.13,
+  "used_usd": 5.14,
   "limit_usd": 5
  },
  "google_trends": [
   {
    "geo": "US",
-   "term": "college football today",
+   "term": "maryland scratch off million win",
+   "traffic": "100+",
+   "news_title": "Man Who Works 2 Jobs Wins $1 Million Lottery Prize After Buying Scratch-Off While Waiting for Laundry",
+   "news_url": "https://people.com/maryland-man-wins-1-million-scratch-off-prize-while-waiting-for-laundry-12431994",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=maryland%20scratch%20off%20million%20win"
+  },
+  {
+   "geo": "US",
+   "term": "sky news",
+   "traffic": "100+",
+   "news_title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
+   "news_url": "https://news.sky.com/story/iran-latest-explosions-reported-in-two-cities-including-tehran-13625558",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=sky%20news"
+  },
+  {
+   "geo": "US",
+   "term": "pentagon no-bid contract spacex",
+   "traffic": "2000+",
+   "news_title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+   "news_url": "https://finance.yahoo.com/technology/ai/articles/pentagon-gave-spacex-no-bid-230739688.html",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=pentagon%20no-bid%20contract%20spacex"
+  },
+  {
+   "geo": "US",
+   "term": "growth stock",
+   "traffic": "100+",
+   "news_title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+   "news_url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-2027-185002259.html",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=growth%20stock"
+  },
+  {
+   "geo": "US",
+   "term": "harlan coben",
+   "traffic": "100+",
+   "news_title": "Harlan Coben's Best Crime Thriller Series Isn't Even on Netflix",
+   "news_url": "https://collider.com/best-harlan-coben-series-shelter-prime-video/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=harlan%20coben"
+  },
+  {
+   "geo": "US",
+   "term": "sling",
+   "traffic": "2000+",
+   "news_title": "College Football Playoff Picture 2026-27 Latest Bracket After Fiesta Bowl Quarterfinal",
+   "news_url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=sling"
+  },
+  {
+   "geo": "US",
+   "term": "turkish airlines",
+   "traffic": "100+",
+   "news_title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
+   "news_url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=turkish%20airlines"
+  },
+  {
+   "geo": "US",
+   "term": "rihanna",
+   "traffic": "100+",
+   "news_title": "Rihanna Stars in Lady Dior's Campaign With Her Daughter Rocki",
+   "news_url": "https://hypebae.com/2026/12/rihanna-lady-dior-bags-campaign-daughter-rocki-jonathan-anderson-sam-rock-information",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=rihanna"
+  },
+  {
+   "geo": "US",
+   "term": "rayo vallecano - atlético madrid",
+   "traffic": "2000+",
+   "news_title": "How to watch Atletico Madrid vs. Rayo Vallecano in the U.S.: TV channel and streaming options for January 2",
+   "news_url": "https://www.nytimes.com/athletic/7903239/2027/01/02/atletico-madrid-vs-rayo-vallecano-stream-how-to-watch-la-liga-jan-2/",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=rayo%20vallecano%20-%20atl%C3%A9tico%20madrid"
+  },
+  {
+   "geo": "US",
+   "term": "rayo vs atlético",
+   "traffic": "2000+",
+   "news_title": "LaLiga Week 18 Picks: Espanyol Vs Barca, Rayo Vs Atletico",
+   "news_url": "https://rg.org/news/soccer/rayo-vs-atletico-espanyol-vs-barcelona-laliga-matchweek-18-best-bets",
+   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=rayo%20vs%20atl%C3%A9tico"
+  },
+  {
+   "geo": "GB",
+   "term": "david moyes",
+   "traffic": "500+",
+   "news_title": "David Moyes: Manager 'knows Everton DNA' - but does he know how to stop their slump?",
+   "news_url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=david%20moyes"
+  },
+  {
+   "geo": "GB",
+   "term": "tnt",
+   "traffic": "200+",
+   "news_title": "AEW Dynamite: New Year's Smash Results | Jan. 1, 2027 Recap",
+   "news_url": "https://www.allelitewrestling.com/news/aew-dynamite-new-years-smash-results-january-1-2027",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=tnt"
+  },
+  {
+   "geo": "GB",
+   "term": "brighton manager",
+   "traffic": "100+",
+   "news_title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
+   "news_url": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=brighton%20manager"
+  },
+  {
+   "geo": "GB",
+   "term": "elina svitolina",
+   "traffic": "100+",
+   "news_title": "Elina Svitolina’s disastrous interview was heard around the world. She wants to explain it all - The Athletic",
+   "news_url": "https://www.nytimes.com/athletic/7870892/2027/01/02/elina-svitolina-interview-monfils-sabalenka-tennis/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=elina%20svitolina"
+  },
+  {
+   "geo": "GB",
+   "term": "cesc fàbregas",
+   "traffic": "500+",
+   "news_title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "news_url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=cesc%20f%C3%A0bregas"
+  },
+  {
+   "geo": "GB",
+   "term": "ai finding software vulnerabilities",
+   "traffic": "100+",
+   "news_title": "‘Cybersecurity apocalypse’ looms as AI uncovers hidden bugs",
+   "news_url": "https://www.telegraph.co.uk/business/2027/01/02/hacking-risks-surge-as-ai-uncovers-hidden-vulnerabilities/",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=ai%20finding%20software%20vulnerabilities"
+  },
+  {
+   "geo": "GB",
+   "term": "david ornstein",
+   "traffic": "100+",
+   "news_title": "Roberto Fernandez: Everton to open talks with Espanyol striker over move in January",
+   "news_url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=david%20ornstein"
+  },
+  {
+   "geo": "GB",
+   "term": "arsenal news",
+   "traffic": "500+",
+   "news_title": "Arsenal vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/c9drrxdv3j4zt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=arsenal%20news"
+  },
+  {
+   "geo": "GB",
+   "term": "the starry night",
+   "traffic": "200+",
+   "news_title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
+   "news_url": "https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=the%20starry%20night"
+  },
+  {
+   "geo": "GB",
+   "term": "liverpool vs coventry",
+   "traffic": "200+",
+   "news_title": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.co.uk/sport/football/live/cm0eegnjp1jyt",
+   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=liverpool%20vs%20coventry"
+  },
+  {
+   "geo": "CA",
+   "term": "spacex",
+   "traffic": "100+",
+   "news_title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+   "news_url": "https://finance.yahoo.com/technology/ai/articles/pentagon-gave-spacex-no-bid-230739688.html",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=spacex"
+  },
+  {
+   "geo": "CA",
+   "term": "rayo vs atlético",
+   "traffic": "500+",
+   "news_title": "Preview: Rayo Vallecano vs Atletico Madrid - prediction, team news, lineups",
+   "news_url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=rayo%20vs%20atl%C3%A9tico"
+  },
+  {
+   "geo": "CA",
+   "term": "submarine",
+   "traffic": "200+",
+   "news_title": "Trident Refit Facility-Bangor Achieves First Plasma Blasting Use In Submarine Maintenance",
+   "news_url": "https://oceannews.com/news/science-technology/trident-refit-facility-bangor-achieves-first-plasma-blasting-use-in-submarine-maintenance/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=submarine"
+  },
+  {
+   "geo": "CA",
+   "term": "le journal de montréal",
+   "traffic": "200+",
+   "news_title": "Où aller en 2027: 14 destinations qui ont tout pour plaire aux Québécois",
+   "news_url": "https://www.journaldemontreal.com/2027/01/02/ou-aller-en-2027-14-destinations-qui-ont-tout-pour-plaire-aux-quebecois",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=le%20journal%20de%20montr%C3%A9al"
+  },
+  {
+   "geo": "CA",
+   "term": "martin st-louis",
+   "traffic": "200+",
+   "news_title": "«On n'était pas sur les talons» -Martin St-Louis",
+   "news_url": "https://www.985fm.ca/audio/824717/on-n-etait-pas-sur-les-talons-martin-st-louis",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=martin%20st-louis"
+  },
+  {
+   "geo": "CA",
+   "term": "bbc news",
+   "traffic": "200+",
+   "news_title": "Overnight closures on key commuter route for works",
+   "news_url": "https://www.bbc.co.uk/news/articles/c6pww7p1rg17o",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=bbc%20news"
+  },
+  {
+   "geo": "CA",
+   "term": "brighton vs man utd",
+   "traffic": "5000+",
+   "news_title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+   "news_url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=brighton%20vs%20man%20utd"
+  },
+  {
+   "geo": "CA",
+   "term": "intelligence artificielle",
+   "traffic": "500+",
+   "news_title": null,
+   "news_url": null,
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=intelligence%20artificielle"
+  },
+  {
+   "geo": "CA",
+   "term": "fort lauderdale jetblue plane crash",
    "traffic": "10000+",
-   "news_title": "CFP quarters' big spreads, stylistic showdowns and more. Here's how they play out",
-   "news_url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=college%20football%20today"
+   "news_title": "Flight Makes Emergency Landing in Florida",
+   "news_url": "https://vocm.com/2027/01/02/colombian-flight-makes-emergency-landing-in-florida/",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=fort%20lauderdale%20jetblue%20plane%20crash"
   },
   {
-   "geo": "US",
-   "term": "wrexham vs bolton",
-   "traffic": "200+",
-   "news_title": "Ben Whiteman: Always available midfielder loving life at Wrexham",
-   "news_url": "https://www.bbc.com/sport/football/articles/cqgmm8ljjz2xo",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=wrexham%20vs%20bolton"
-  },
-  {
-   "geo": "US",
-   "term": "browns jaguars trade travis hunter",
-   "traffic": "200+",
-   "news_title": "Browns still won the Travis Hunter trade despite his Pro Bowl breakthrough",
-   "news_url": "https://dawgpounddaily.com/browns-still-won-the-travis-hunter-trade-despite-his-pro-bowl-breakthrough-01mb6dmf63tk",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=browns%20jaguars%20trade%20travis%20hunter"
-  },
-  {
-   "geo": "US",
-   "term": "skyblivion march 20 2027 release",
-   "traffic": "200+",
-   "news_title": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
-   "news_url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=skyblivion%20march%2020%202027%20release"
-  },
-  {
-   "geo": "US",
-   "term": "new years parade",
-   "traffic": "200+",
-   "news_title": "Teletubbies and road closures: London's New Year's Day Parade",
-   "news_url": "https://www.bbc.com/news/articles/cm1wwn985wp1o",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=new%20years%20parade"
-  },
-  {
-   "geo": "US",
-   "term": "uga game",
-   "traffic": "100+",
-   "news_title": "Roundtable: Analyzing, grading Glenn Schumann’s inaugural FSU coaching staff",
-   "news_url": "https://www.tomahawknation.com/florida-state-football/142730/roundtable-analyzing-grading-glen-schumann-inaugural-coaching-staff-nagle-guerrieri-sims-weinke-wiggins-stewart",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=uga%20game"
-  },
-  {
-   "geo": "US",
-   "term": "theme park closes after years",
-   "traffic": "100+",
-   "news_title": "Surge Adventure Park in Virginia Beach closes permanently",
-   "news_url": "https://www.wavy.com/news/local-news/surge-adventure-park-in-virginia-beach-closes-permanently/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=theme%20park%20closes%20after%20years"
-  },
-  {
-   "geo": "US",
-   "term": "ncaa games today",
-   "traffic": "100+",
-   "news_title": "Which SEC teams could make the NCAA tournament?",
-   "news_url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=ncaa%20games%20today"
-  },
-  {
-   "geo": "US",
-   "term": "john connolly",
+   "geo": "CA",
+   "term": "otf jam",
    "traffic": "2000+",
-   "news_title": "John Connolly, ‘Whitey’ Bulger’s FBI handler, has died at age 86",
-   "news_url": "https://www.bostonglobe.com/2026/12/31/metro/john-connolly-whitey-bulgers-fbi-handler-died/",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=john%20connolly"
+   "news_title": "What Happened To OTF Jam? Ceddy Nash Reveals Details Of His Death To DJ Akademiks",
+   "news_url": "https://sports.ndtv.com/us/us-streamers/what-happened-to-otf-jam-ceddy-nash-reveals-details-of-his-death-to-dj-akademiks-12541717",
+   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=otf%20jam"
   },
   {
-   "geo": "US",
-   "term": "celebrity",
+   "geo": "AU",
+   "term": "rayo vs atlético",
    "traffic": "200+",
-   "news_title": "24 Celebrity Couples Who Got Married on New Year’s Eve",
-   "news_url": "https://people.com/celebrities-married-on-new-years-eve-12434618",
-   "link": "https://trends.google.com/trends/explore?geo=US&date=now%207-d&q=celebrity"
+   "news_title": "Preview: Rayo Vallecano vs Atletico Madrid - prediction, team news, lineups",
+   "news_url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=rayo%20vs%20atl%C3%A9tico"
   },
   {
-   "geo": "GB",
-   "term": "middlesbrough vs preston",
-   "traffic": "1000+",
-   "news_title": "Middlesbrough v Preston North End: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cm4gg762v334t",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=middlesbrough%20vs%20preston"
-  },
-  {
-   "geo": "GB",
-   "term": "wrexham vs bolton",
-   "traffic": "1000+",
-   "news_title": "Wrexham v Bolton Wanderers: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cq8jj8w13wk8t",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=wrexham%20vs%20bolton"
-  },
-  {
-   "geo": "GB",
-   "term": "norwich city vs lincoln city",
-   "traffic": "1000+",
-   "news_title": "Norwich City v Lincoln City: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cqwyypxrw8r3t",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=norwich%20city%20vs%20lincoln%20city"
-  },
-  {
-   "geo": "GB",
-   "term": "derby county vs blackburn rovers",
-   "traffic": "1000+",
-   "news_title": "Derby County v Blackburn Rovers: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/ckzddlgvqv6rt",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=derby%20county%20vs%20blackburn%20rovers"
-  },
-  {
-   "geo": "GB",
-   "term": "swansea vs charlton",
-   "traffic": "500+",
-   "news_title": "Swansea City v Charlton Athletic: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cm4gg348r84lt",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=swansea%20vs%20charlton"
-  },
-  {
-   "geo": "GB",
-   "term": "watford vs qpr",
-   "traffic": "500+",
-   "news_title": "Watford v Queens Park Rangers: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cklyynx8wq95t",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=watford%20vs%20qpr"
-  },
-  {
-   "geo": "GB",
-   "term": "west brom vs stoke city",
-   "traffic": "500+",
-   "news_title": "West Bromwich Albion v Stoke City: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cr744exzw78gt",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=west%20brom%20vs%20stoke%20city"
-  },
-  {
-   "geo": "GB",
-   "term": "southampton vs cardiff city",
-   "traffic": "200+",
-   "news_title": "Southampton v Cardiff City: Championship stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/ckx224d3yd35t",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=southampton%20vs%20cardiff%20city"
-  },
-  {
-   "geo": "GB",
-   "term": "wycombe vs leicester city",
-   "traffic": "200+",
-   "news_title": "Wycombe Wanderers v Leicester City: League One stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cjr446dwkkkzt",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=wycombe%20vs%20leicester%20city"
-  },
-  {
-   "geo": "GB",
-   "term": "port vale vs fleetwood",
-   "traffic": "200+",
-   "news_title": "Port Vale v Fleetwood Town: League Two stats & head-to-head",
-   "news_url": "https://www.bbc.co.uk/sport/football/live/cm933qn916zet",
-   "link": "https://trends.google.com/trends/explore?geo=GB&date=now%207-d&q=port%20vale%20vs%20fleetwood"
-  },
-  {
-   "geo": "CA",
-   "term": "winter storm",
-   "traffic": "2000+",
-   "news_title": "300+ cm: Extreme snow, flash flooding hitting California",
-   "news_url": "https://www.theweathernetwork.com/en/news/weather/severe/300-cm-extreme-snow-flash-flooding-hitting-los-angeles-san-diego-california",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=winter%20storm"
-  },
-  {
-   "geo": "CA",
-   "term": "agression",
-   "traffic": "500+",
-   "news_title": "Montréal | Un homme de 59 ans se trouve dans un état critique après une agression",
-   "news_url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/montreal/un-homme-de-59-ans-se-trouve-dans-un-etat-critique-apres-une-agression.php",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=agression"
-  },
-  {
-   "geo": "CA",
-   "term": "coronation street coronation street",
+   "geo": "AU",
+   "term": "cagliari vs genoa",
    "traffic": "100+",
-   "news_title": "Coronation Street lines up emotional 2027 scenes for Kit and Sally",
-   "news_url": "https://www.digitalspy.com/soaps/coronation-street/a74752960/coronation-street-spoilers-kit-sally-2027-scenes/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=coronation%20street%20coronation%20street"
+   "news_title": "Watch Cagliari vs Genoa live today: TV channel and streaming details",
+   "news_url": "https://www.goal.com/en-au/news/watch-cagliari-vs-genoa-live-today-tv-channel-and-streaming-details/blt1fed0d8c034c6703",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=cagliari%20vs%20genoa"
   },
   {
-   "geo": "CA",
-   "term": "stellantis",
+   "geo": "AU",
+   "term": "tanveer sangha",
    "traffic": "100+",
-   "news_title": "Stellantis reassures Kaulig Racing of commitment to NASCAR",
-   "news_url": "https://www.jayski.com/2027/01/01/stellantis-reassures-kaulig-racing-of-commitment-to-nascar/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=stellantis"
-  },
-  {
-   "geo": "CA",
-   "term": "howard lutnick",
-   "traffic": "100+",
-   "news_title": "Howard Lutnick now says TikTok ‘inadvertently’ tried to send cash to his agency after scrutiny into Trump’s DC projects",
-   "news_url": "https://www.independent.co.uk/news/world/americas/us-politics/lutnick-tiktok-settlement-trump-construction-projects-b3110828.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=howard%20lutnick"
-  },
-  {
-   "geo": "CA",
-   "term": "carole pope",
-   "traffic": "500+",
-   "news_title": "Frank McKenna promoted to highest level of Order of Canada",
-   "news_url": "https://www.cbc.ca/news/canada/new-brunswick/frank-mckenna-order-of-canada-9.7478492",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=carole%20pope"
-  },
-  {
-   "geo": "CA",
-   "term": "john goodman",
-   "traffic": "200+",
-   "news_title": "John Goodman, 74, Lost 200 Pounds on an Ancient Diet Tied to 23% Lower Dementia Risk",
-   "news_url": "https://www.mensjournal.com/news/john-goodman-74-lost-200-pounds-on-an-ancient-diet-tied-to-23-lower-dementia-risk",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=john%20goodman"
-  },
-  {
-   "geo": "CA",
-   "term": "playstation plus games",
-   "traffic": "500+",
-   "news_title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
-   "news_url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=playstation%20plus%20games"
-  },
-  {
-   "geo": "CA",
-   "term": "elizabeth holmes",
-   "traffic": "200+",
-   "news_title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
-   "news_url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=elizabeth%20holmes"
-  },
-  {
-   "geo": "CA",
-   "term": "the twin netflix",
-   "traffic": "100+",
-   "news_title": "The Twin review – double Jamie Dornan makes for irresistible fun",
-   "news_url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
-   "link": "https://trends.google.com/trends/explore?geo=CA&date=now%207-d&q=the%20twin%20netflix"
+   "news_title": "Thunder pull off breathtaking catch in massive BBL win over Scorchers",
+   "news_url": "https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=tanveer%20sangha"
   },
   {
    "geo": "AU",
-   "term": "british royal family 2027 challenges",
-   "traffic": "200+",
-   "news_title": "The Royal Family Face a Big Danger in 2027, Per Royal Author",
-   "news_url": "https://www.marieclaire.com/celebrity/royals/royal-family-biggest-danger-2027-princess-kate-prince-william-king-charles/",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=british%20royal%20family%202027%20challenges"
-  },
-  {
-   "geo": "AU",
-   "term": "robinio vaz",
-   "traffic": "200+",
-   "news_title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-   "news_url": "https://www.espn.com.au/football/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=robinio%20vaz"
-  },
-  {
-   "geo": "AU",
-   "term": "jerome kym",
-   "traffic": "200+",
-   "news_title": "Tennis live updates: Reigning champs take early lead in deja-vu match up",
-   "news_url": "https://www.nine.com.au/sport/tennis/united-cup-live-results-croatia-kazakhstan-poland-switzerland-brisbane-international-20270101-p61pn0.html",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=jerome%20kym"
-  },
-  {
-   "geo": "AU",
-   "term": "ashley judd",
-   "traffic": "200+",
-   "news_title": "Ashley Judd Marks 20 Years of Sobriety: ‘Recovery from the Family Disease of Alcoholism’",
-   "news_url": "https://people.com/ashley-judd-celebrates-20-years-recovery-from-family-disease-alcoholism-12432049",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=ashley%20judd"
-  },
-  {
-   "geo": "AU",
-   "term": "bevon jacobs",
-   "traffic": "200+",
-   "news_title": "PSL 12: Quetta Gladiators Retain Bevon Jacobs, Who Scored Two-Thirds of Last Season’s Runs in Boundaries",
-   "news_url": "https://www.urdupoint.com/en/sports/quetta-gladiators-retain-bevon-jacobs-psl-12-2324499.html",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bevon%20jacobs"
-  },
-  {
-   "geo": "AU",
-   "term": "millwall vs wolves",
-   "traffic": "500+",
-   "news_title": "Championship: Servais' double puts Millwall 2-0 up against Wolves",
-   "news_url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=millwall%20vs%20wolves"
-  },
-  {
-   "geo": "AU",
-   "term": "fireworks perth tonight",
-   "traffic": "200+",
-   "news_title": "Perth New Year’s Eve 2027: Fireworks draw thousands to CBD as revellers celebrate",
-   "news_url": "https://thewest.com.au/news/perth/perth-new-years-eve-2027-fireworks-draw-thousands-to-cbd-as-revellers-celebrate-c-23356357",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=fireworks%20perth%20tonight"
-  },
-  {
-   "geo": "AU",
-   "term": "bbl table",
-   "traffic": "100+",
-   "news_title": "Stokes' all-round show takes Adelaide Strikers to the top",
-   "news_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/match-report",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bbl%20table"
-  },
-  {
-   "geo": "AU",
-   "term": "hobart hurricanes vs brisbane heat standings",
+   "term": "brighton vs man utd",
    "traffic": "10000+",
-   "news_title": "Hurricanes lose another star to injury as rough BBL|16 continues",
-   "news_url": "https://www.cricket.com.au/news/4629985/hurricanes-lose-another-star-to-injury-as-rough-bbl16-continues-big-bash-nikhil-chaudhary-hobart-gabba-brisbane-heat-match-news-latest",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=hobart%20hurricanes%20vs%20brisbane%20heat%20standings"
+   "news_title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+   "news_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=brighton%20vs%20man%20utd"
   },
   {
    "geo": "AU",
-   "term": "tim robinson cricket",
+   "term": "rafa benitez",
+   "traffic": "1000+",
+   "news_title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+   "news_url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=rafa%20benitez"
+  },
+  {
+   "geo": "AU",
+   "term": "sydney thunder vs perth scorchers standings",
+   "traffic": "20000+",
+   "news_title": "Thunder go top of table after scorching Scorchers again",
+   "news_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-perth-scorchers-21st-match-1545518/match-report",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=sydney%20thunder%20vs%20perth%20scorchers%20standings"
+  },
+  {
+   "geo": "AU",
+   "term": "shevchenko tennis",
+   "traffic": "1000+",
+   "news_title": "Croatia v Kazakhstan: Pavic & Vekic v Shevchenko & Kulambayeva | Match Highlights",
+   "news_url": "https://www.9now.com.au/united-cup-tennis/season-2027/clip-cmycu6tf0003n0hqlen601tlh",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=shevchenko%20tennis"
+  },
+  {
+   "geo": "AU",
+   "term": "bbl ladder",
+   "traffic": "1000+",
+   "news_title": "Chaudhary injury adds to Hobart Hurricanes' woes",
+   "news_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-hobart-hurricanes-20th-match-1545517/match-report",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=bbl%20ladder"
+  },
+  {
+   "geo": "AU",
+   "term": "lotto results today",
    "traffic": "100+",
-   "news_title": "Watch: Tim Robinson flies through the air to pull off an incredible one-handed diving catch in BBL",
-   "news_url": "https://m.dailyhunt.in/news/india/english/cricket+addictor+english-epaper-cricaden/watch+tim+robinson+flies+through+the+air+to+pull+off+an+incredible+onehanded+diving+catch+in+bbl-newsid-n738321021",
-   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=tim%20robinson%20cricket"
+   "news_title": "PCSO Lotto Results: P500-M Ultra Lotto jackpot remains unclaimed in first 2027 draw",
+   "news_url": "https://www.gmanetwork.com/news/topstories/nation/1014338/pcso-lotto-results-p500-m-ultra-lotto-jackpot-remains-unclaimed-in-first-2027-draw/story/",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=lotto%20results%20today"
   },
   {
-   "geo": "DE",
-   "term": "marisa burger",
+   "geo": "AU",
+   "term": "ben shelton",
    "traffic": "1000+",
-   "news_title": "Nach \"Rosenheim-Cops\"-Aus: Marisa Burger freut sich über Baby",
-   "news_url": "https://www.prisma.de/news/stars/Nach-Rosenheim-Cops-Aus-Marisa-Burger-freut-sich-ueber-Baby,58534316",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=marisa%20burger"
+   "news_title": "United Cup 2027 Perth Media Day 2 | United Cup | Tennis",
+   "news_url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2",
+   "link": "https://trends.google.com/trends/explore?geo=AU&date=now%207-d&q=ben%20shelton"
   },
   {
    "geo": "DE",
-   "term": "darts wm finale",
-   "traffic": "2000+",
-   "news_title": "Der Spielplan der Darts-WM 2027",
-   "news_url": "https://www.kicker.de/der-spielplan-der-darts-wm-2027-1276609/artikel",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=darts%20wm%20finale"
-  },
-  {
-   "geo": "DE",
-   "term": "samsung galaxy s27",
+   "term": "jonas stockinger",
    "traffic": "200+",
-   "news_title": "Vergesst das Samsung Galaxy S27: Für wen sich der Umstieg auf das S26 jetzt lohnt",
-   "news_url": "https://www.netzwelt.de/schnaeppchen/262623-vergesst-samsung-galaxy-s27-wen-umstieg-s26-lohnt.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=samsung%20galaxy%20s27"
+   "news_title": "Slovenia World Cup Alpine Skiing",
+   "news_url": "https://www.couriernews.com/sports/slovenia-world-cup-alpine-skiing/image_ae0d173b-ce5b-5747-a36a-e1ed4e461888.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=jonas%20stockinger"
   },
   {
    "geo": "DE",
-   "term": "xrp kurs dollar",
+   "term": "anton grammel",
+   "traffic": "500+",
+   "news_title": "Ski Alpin - Riesenslalom in Kranjska Gora heute live im Ticker: Deutsches Trio hat Podest im Visier - Liveticker",
+   "news_url": "https://www.eurosport.de/ski-alpin/kranjska-gora/2027/riesenslalom-der-maenner_mtc22049605/live-commentary.shtml",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=anton%20grammel"
+  },
+  {
+   "geo": "DE",
+   "term": "marcus rashford",
+   "traffic": "500+",
+   "news_title": "Is Pochettino SAVING MAN UNITED?! Rashford Runs the Show!",
+   "news_url": "https://onefootball.com/de/video/is-pochettino-saving-man-united-rashford-runs-the-show-3OE80MDwJ0rscJjYDuEMoV8Kc99",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=marcus%20rashford"
+  },
+  {
+   "geo": "DE",
+   "term": "diego orecchioni",
    "traffic": "200+",
-   "news_title": "Alarmzeichen bei XRP? Wale und ETF-Anleger ziehen sich gleichzeitig zurück – Jetzt hängt der Kurs an den Privatanlegern",
-   "news_url": "https://www.finanzen.net/nachricht/devisen/krypto-fokus-xrp-unter-druck-wale-ziehen-sich-zurueck-etfs-auf-rekordtief-haelt-diese-wichtige-kursmarke-00-16127847",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=xrp%20kurs%20dollar"
+   "news_title": "Gigante, Meillard è il più veloce a Kranjska Gora: Della Vite e Borsotti unici azzurri in corsa",
+   "news_url": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/02-01-2027/igante-kranjska-gora-meillard-al-comando-della-vite-e-borsotti-qualificati.shtml",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=diego%20orecchioni"
   },
   {
    "geo": "DE",
-   "term": "dessau-roßlau",
+   "term": "miniserie netflix thriller",
    "traffic": "200+",
-   "news_title": "Kind von Rakete verletzt, Kellerbrand in Dessau - Das war die Silvesternacht in Dessau-Roßlau",
-   "news_url": "https://www.mz.de/lokal/dessau-rosslau/kind-von-rakete-verletzt-kellerbrand-in-dessau-das-war-die-silvesternacht-in-dessau-rosslau-4382488",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=dessau-ro%C3%9Flau"
+   "news_title": "Die 7-teilige Miniserie, die auf Netflix ein unerwarteter Hit war: Der Thriller beginnt und endet an einem Nachmittag",
+   "news_url": "https://www.moviepilot.de/news/bodkin-netflix-thriller-serie-1160833",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=miniserie%20netflix%20thriller"
   },
   {
    "geo": "DE",
-   "term": "schalke 04",
+   "term": "رايو فاليكانو ضد أتلتيكو مدريد",
+   "traffic": "200+",
+   "news_title": "Julián Alvarez سجّل 4 أهداف في 4 مباريات بالدوري أمام Rayo Vallecano",
+   "news_url": "https://m.dongqiudi.com/ar/news/575314",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=%D8%B1%D8%A7%D9%8A%D9%88%20%D9%81%D8%A7%D9%84%D9%8A%D9%83%D8%A7%D9%86%D9%88%20%D8%B6%D8%AF%20%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88%20%D9%85%D8%AF%D8%B1%D9%8A%D8%AF"
+  },
+  {
+   "geo": "DE",
+   "term": "borussia mönchengladbach news",
+   "traffic": "200+",
+   "news_title": "Tiago Pereira Cardoso per Leihe zum FC Wil",
+   "news_url": "https://www.borussia.de/news/v-oe-am-2-1-2027-ist-freigegeben-tiago-pereira-cardoso-per-leihe-zum-fc-wil",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=borussia%20m%C3%B6nchengladbach%20news"
+  },
+  {
+   "geo": "DE",
+   "term": "rayo vallecano – atlético madrid",
    "traffic": "1000+",
-   "news_title": "Geheimtipp: Sturm-Riese zu Schalke 04?",
-   "news_url": "https://www.fussballtransfers.com/a428573366787089949-geheimtipp-sturm-riese-zu-schalke-04",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=schalke%2004"
+   "news_title": "Preview: Rayo Vallecano vs Atletico Madrid - prediction, team news, lineups",
+   "news_url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=rayo%20vallecano%20%E2%80%93%20atl%C3%A9tico%20madrid"
   },
   {
    "geo": "DE",
-   "term": "würzburg",
+   "term": "skydance",
    "traffic": "500+",
-   "news_title": "Unterfranken: Polizei zieht Bilanz",
-   "news_url": "https://www.radiogong.com/unterfranken-polizei-zieht-bilanz-414770/",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=w%C3%BCrzburg"
+   "news_title": "Schock für Netflix: Ausgerechnet Disney darf jetzt jubeln",
+   "news_url": "https://www.serienjunkies.de/buzz/schock-netflix-ausgerechnet-disney-jubeln-128678.html",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=skydance"
   },
   {
    "geo": "DE",
-   "term": "luca roth",
+   "term": "fenerbahçe – galatasaray",
    "traffic": "500+",
-   "news_title": "Tournee-Auftakt in Oberstdorf: Luca Roth - \"Nicht richtig in Tritt gekommen\"",
-   "news_url": "https://www.sportschau.de/wintersport/skispringen/luca-roth-nicht-richtig-in-tritt-gekommen,int-vst-oberstdorf-roth-100.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=luca%20roth"
-  },
-  {
-   "geo": "DE",
-   "term": "helmstedt",
-   "traffic": "200+",
-   "news_title": "Silvester im Kreis Helmstedt: So lief der Jahreswechsel",
-   "news_url": "https://www.braunschweiger-zeitung.de/niedersachsen/helmstedt/article414069566/.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=helmstedt"
-  },
-  {
-   "geo": "DE",
-   "term": "польша",
-   "traffic": "200+",
-   "news_title": "МИД Польши направил России ноту протеста из-за упавшего дрона",
-   "news_url": "https://www.svoboda.org/a/mid-poljshi-napravil-rossii-notu-protesta-iz-za-upavshego-drona/33931705.html",
-   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=%D0%BF%D0%BE%D0%BB%D1%8C%D1%88%D0%B0"
+   "news_title": "Fenerbahçe Tarfin, Galatasaray MCT Technic’i konuk ediyor",
+   "news_url": "https://www.fenerbahce.org/haberler/basketbol-erkek/2027/1/fenerbahce-tarfin-galatasaray-mct-technic-i-konuk-ediyor",
+   "link": "https://trends.google.com/trends/explore?geo=DE&date=now%207-d&q=fenerbah%C3%A7e%20%E2%80%93%20galatasaray"
   }
  ],
  "competitors": [
   {
-   "domain": "tabasquishy.com",
-   "url": "https://tabasquishy.com",
+   "domain": "forfullfun.com",
+   "url": "https://forfullfun.com",
    "source": "siz qo'shgan",
-   "first_tracked": "2026-12-25",
-   "products_count": 500,
+   "first_tracked": "2026-12-16",
+   "products_count": 394,
    "currency": "USD",
    "new_today": [
     {
-     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
-     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
-     "price": 19.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+     "title": "Wooden Hairdresser Play Set with Tool Belt",
+     "handle": "wooden-hairdresser-play-set-with-tool-belt",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31cf8de5db144d64b8b827ddd10d32904.webp?v=1798894123",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-hairdresser-play-set-with-tool-belt"
     },
     {
-     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
-     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+     "title": "Wooden Play Food Crates: Kitchen, Bakery or Butcher",
+     "handle": "wooden-play-food-crates-kitchen-bakery-or-butcher",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S036c8586f1884283866d893ea63f9f8cO.webp?v=1798894118",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-food-crates-kitchen-bakery-or-butcher"
     },
     {
-     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
-     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
-     "price": 29.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+     "title": "Wooden Cutting Food Set with Board, Knife and Bag",
+     "handle": "wooden-cutting-food-set-with-board-knife-and-bag",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S09b055ab55ac47b8a85b7fd6d591e3e3h_e5b06cdc-c84d-44ce-9495-5715e845b8a2.webp?v=1798894263",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-food-set-with-board-knife-and-bag"
     },
     {
-     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
-     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
-     "price": 39.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+     "title": "Wooden Play Cooking Set with Pot, Pan and Food",
+     "handle": "wooden-play-cooking-set-with-pot-pan-and-food",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfbbeb4b624554921b747b9087b7d2046Z.webp?v=1798894140",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-cooking-set-with-pot-pan-and-food"
     },
     {
-     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
-     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
-     "price": 24.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/a-little-joy-3-piece-taba-squishy-gift-box"
+     "title": "Wooden Cutting Play Set with Knife Block and Food",
+     "handle": "wooden-cutting-play-set-with-knife-block-and-food",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbb1b18aef4a9446eb34e30159fae2fded.webp?v=1798894106",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-play-set-with-knife-block-and-food"
     },
     {
-     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
-     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
-     "price": 34.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/the-happy-box-5-piece-taba-squishy-gift-set"
+     "title": "Wooden Birthday Cake Play Set with Candles, 24 Pieces",
+     "handle": "wooden-birthday-cake-play-set-with-candles-24-pieces",
+     "price": 43.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-336180236_s0.jpg?v=1798894085",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-birthday-cake-play-set-with-candles-24-pieces"
     },
     {
-     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
-     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
-     "price": 59.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/the-soft-power-box-8-piece-taba-squishy-gift-set"
+     "title": "Ice Cream Counter Play Set with Scoop and Play Money",
+     "handle": "ice-cream-counter-play-set-with-scoop-and-play-money",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0804e785bb8c4114a420129eb7e73353G.webp?v=1798894086",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/ice-cream-counter-play-set-with-scoop-and-play-money"
     },
     {
-     "title": "Pink Paradise – Taba Squishy Gift Box",
-     "handle": "pink-paradise-taba-squishy-gift-box",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/pink-paradise-taba-squishy-gift-box"
+     "title": "5 Piece Wooden Musical Instrument Set for Kids",
+     "handle": "5-piece-wooden-musical-instrument-set-for-kids",
+     "price": 30.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S83e3ad9973664c539a68fe8f9317c671q.webp?v=1798894066",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/5-piece-wooden-musical-instrument-set-for-kids"
     },
     {
-     "title": "Sweet Treats – Taba Squishy Gift Box",
-     "handle": "sweet-treats-taba-squishy-gift-box",
-     "price": 29.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/sweet-treats-taba-squishy-gift-box"
+     "title": "Musical Walking Duck Toy with 2 Ducklings",
+     "handle": "musical-walking-duck-toy-with-2-ducklings",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0101bd045c2f41328f975111aa2db6e8u.webp?v=1798894062",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/musical-walking-duck-toy-with-2-ducklings"
     },
     {
-     "title": "Cute Companions – Taba Squishy Gift Box",
-     "handle": "cute-companions-taba-squishy-gift-box",
-     "price": 24.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/cute-companions-taba-squishy-gift-box"
+     "title": "Wooden Tea Set for Kids with Tray and Treats",
+     "handle": "wooden-tea-set-for-kids-with-tray-and-treats",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-518975412_star.jpg?v=1798894124",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-tea-set-for-kids-with-tray-and-treats"
     },
     {
-     "title": "Mochi & Friends – Taba Squishy Gift Box",
-     "handle": "mochi-friends-taba-squishy-gift-box",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/mochi-friends-taba-squishy-gift-box"
+     "title": "Wooden Play Dinnerware Set for 4 with Racks",
+     "handle": "wooden-play-dinnerware-set-for-4-with-racks",
+     "price": 56.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8a8075367e0e4a7f9f9f546d79098966U.webp?v=1798894105",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-dinnerware-set-for-4-with-racks"
+    },
+    {
+     "title": "Wooden 3 Tier Afternoon Tea Tower Play Set",
+     "handle": "wooden-3-tier-afternoon-tea-tower-play-set",
+     "price": 55.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8f6575e1945d4a6bbd0d086ea65a62e8m.webp?v=1798894085",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-3-tier-afternoon-tea-tower-play-set"
+    },
+    {
+     "title": "10 in 1 Busy Cube for Toddlers",
+     "handle": "10-in-1-busy-cube-for-toddlers",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S190939e59a9d48fcbee2a3a777f5e658Z.webp?v=1798894045",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/10-in-1-busy-cube-for-toddlers"
+    },
+    {
+     "title": "Toddler Busy Toy with Buttons, Sliders and Pop-Ups",
+     "handle": "toddler-busy-toy-with-buttons-sliders-and-pop-ups",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S005a9a2ab02844bf8c2e673ba2ab5a58N.webp?v=1798894044",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/toddler-busy-toy-with-buttons-sliders-and-pop-ups"
+    },
+    {
+     "title": "Pretend Power Strip Busy Toy with 6 Shape Plugs",
+     "handle": "pretend-power-strip-busy-toy-with-6-shape-plugs",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f8208933a3642628778b36466c39a6e3.webp?v=1798894044",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/pretend-power-strip-busy-toy-with-6-shape-plugs"
+    },
+    {
+     "title": "Wooden Cookie Baking Play Set with Tray and Mitt",
+     "handle": "wooden-cookie-baking-play-set-with-tray-and-mitt",
+     "price": 37.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf773009b230249968b70cef277b3361f9.webp?v=1798894100",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cookie-baking-play-set-with-tray-and-mitt"
+    },
+    {
+     "title": "Wooden Food Puzzle Board: BBQ or Ice Cream Shop",
+     "handle": "wooden-food-puzzle-board-bbq-or-ice-cream-shop",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf09cf05b02ee488fbec2fcb6b2344205L.webp?v=1798894081",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-food-puzzle-board-bbq-or-ice-cream-shop"
+    },
+    {
+     "title": "Wooden Tabletop BBQ Grill Play Set with Skewers",
+     "handle": "wooden-tabletop-bbq-grill-play-set-with-skewers",
+     "price": 58.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se106048aef064e52bfd9429c4db8870cu.webp?v=1798894065",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-tabletop-bbq-grill-play-set-with-skewers"
+    },
+    {
+     "title": "Mini Wooden Pegboard Shape Building Puzzle",
+     "handle": "mini-wooden-pegboard-shape-building-puzzle",
+     "price": 24.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scdb801ab90e9414b8502475aa8b3f63bg.webp?v=1798894042",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/mini-wooden-pegboard-shape-building-puzzle"
+    },
+    {
+     "title": "60 Piece Transparent Geometric Solids with Storage Jar",
+     "handle": "60-piece-transparent-geometric-solids-with-storage-jar",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf0f770fe888c445a8cc45b64b5cff2bc1.webp?v=1798894020",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/60-piece-transparent-geometric-solids-with-storage-jar"
     }
    ],
    "price_changes": [],
    "recent_30d": [
     {
-     "title": "Football Taba Squishy",
-     "handle": "football-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/football-taba-squishy"
+     "title": "Wooden Hairdresser Play Set with Tool Belt",
+     "handle": "wooden-hairdresser-play-set-with-tool-belt",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31cf8de5db144d64b8b827ddd10d32904.webp?v=1798894123",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-hairdresser-play-set-with-tool-belt"
     },
     {
-     "title": "Tennis Ball Taba Squishy",
-     "handle": "tennis-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
+     "title": "Wooden Play Food Crates: Kitchen, Bakery or Butcher",
+     "handle": "wooden-play-food-crates-kitchen-bakery-or-butcher",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S036c8586f1884283866d893ea63f9f8cO.webp?v=1798894118",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-food-crates-kitchen-bakery-or-butcher"
     },
     {
-     "title": "Baseball Taba Squishy",
-     "handle": "baseball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
+     "title": "Wooden Cutting Food Set with Board, Knife and Bag",
+     "handle": "wooden-cutting-food-set-with-board-knife-and-bag",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S09b055ab55ac47b8a85b7fd6d591e3e3h_e5b06cdc-c84d-44ce-9495-5715e845b8a2.webp?v=1798894263",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-food-set-with-board-knife-and-bag"
     },
     {
-     "title": "Volleyball Taba Squishy",
-     "handle": "volleyball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+     "title": "Wooden Play Cooking Set with Pot, Pan and Food",
+     "handle": "wooden-play-cooking-set-with-pot-pan-and-food",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfbbeb4b624554921b747b9087b7d2046Z.webp?v=1798894140",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-cooking-set-with-pot-pan-and-food"
     },
     {
-     "title": "Basketball Taba Squishy",
-     "handle": "basketball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+     "title": "Wooden Cutting Play Set with Knife Block and Food",
+     "handle": "wooden-cutting-play-set-with-knife-block-and-food",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbb1b18aef4a9446eb34e30159fae2fded.webp?v=1798894106",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-play-set-with-knife-block-and-food"
     },
     {
-     "title": "Soccer Ball Taba Squishy",
-     "handle": "soccer-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+     "title": "Wooden Birthday Cake Play Set with Candles, 24 Pieces",
+     "handle": "wooden-birthday-cake-play-set-with-candles-24-pieces",
+     "price": 43.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-336180236_s0.jpg?v=1798894085",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-birthday-cake-play-set-with-candles-24-pieces"
     },
     {
-     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
-     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
-     "price": 19.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+     "title": "Ice Cream Counter Play Set with Scoop and Play Money",
+     "handle": "ice-cream-counter-play-set-with-scoop-and-play-money",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0804e785bb8c4114a420129eb7e73353G.webp?v=1798894086",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/ice-cream-counter-play-set-with-scoop-and-play-money"
     },
     {
-     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
-     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+     "title": "5 Piece Wooden Musical Instrument Set for Kids",
+     "handle": "5-piece-wooden-musical-instrument-set-for-kids",
+     "price": 30.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S83e3ad9973664c539a68fe8f9317c671q.webp?v=1798894066",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/5-piece-wooden-musical-instrument-set-for-kids"
     },
     {
-     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
-     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
-     "price": 29.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+     "title": "Musical Walking Duck Toy with 2 Ducklings",
+     "handle": "musical-walking-duck-toy-with-2-ducklings",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0101bd045c2f41328f975111aa2db6e8u.webp?v=1798894062",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/musical-walking-duck-toy-with-2-ducklings"
     },
     {
-     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
-     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
-     "price": 39.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+     "title": "Wooden Tea Set for Kids with Tray and Treats",
+     "handle": "wooden-tea-set-for-kids-with-tray-and-treats",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-518975412_star.jpg?v=1798894124",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-tea-set-for-kids-with-tray-and-treats"
     }
    ],
    "products": [
     {
-     "title": "Football Taba Squishy",
-     "handle": "football-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/football-taba-squishy"
+     "title": "Wooden Hairdresser Play Set with Tool Belt",
+     "handle": "wooden-hairdresser-play-set-with-tool-belt",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31cf8de5db144d64b8b827ddd10d32904.webp?v=1798894123",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-hairdresser-play-set-with-tool-belt"
     },
     {
-     "title": "Tennis Ball Taba Squishy",
-     "handle": "tennis-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
+     "title": "Wooden Play Food Crates: Kitchen, Bakery or Butcher",
+     "handle": "wooden-play-food-crates-kitchen-bakery-or-butcher",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S036c8586f1884283866d893ea63f9f8cO.webp?v=1798894118",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-food-crates-kitchen-bakery-or-butcher"
     },
     {
-     "title": "Baseball Taba Squishy",
-     "handle": "baseball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
+     "title": "Wooden Cutting Food Set with Board, Knife and Bag",
+     "handle": "wooden-cutting-food-set-with-board-knife-and-bag",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S09b055ab55ac47b8a85b7fd6d591e3e3h_e5b06cdc-c84d-44ce-9495-5715e845b8a2.webp?v=1798894263",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-food-set-with-board-knife-and-bag"
     },
     {
-     "title": "Volleyball Taba Squishy",
-     "handle": "volleyball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+     "title": "Wooden Play Cooking Set with Pot, Pan and Food",
+     "handle": "wooden-play-cooking-set-with-pot-pan-and-food",
+     "price": 65.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfbbeb4b624554921b747b9087b7d2046Z.webp?v=1798894140",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-cooking-set-with-pot-pan-and-food"
     },
     {
-     "title": "Basketball Taba Squishy",
-     "handle": "basketball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+     "title": "Wooden Cutting Play Set with Knife Block and Food",
+     "handle": "wooden-cutting-play-set-with-knife-block-and-food",
+     "price": 36.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbb1b18aef4a9446eb34e30159fae2fded.webp?v=1798894106",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cutting-play-set-with-knife-block-and-food"
     },
     {
-     "title": "Soccer Ball Taba Squishy",
-     "handle": "soccer-ball-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-29",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
-     "type": "Sports Ball",
-     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+     "title": "Wooden Birthday Cake Play Set with Candles, 24 Pieces",
+     "handle": "wooden-birthday-cake-play-set-with-candles-24-pieces",
+     "price": 43.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-336180236_s0.jpg?v=1798894085",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-birthday-cake-play-set-with-candles-24-pieces"
     },
     {
-     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
-     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
-     "price": 19.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+     "title": "Ice Cream Counter Play Set with Scoop and Play Money",
+     "handle": "ice-cream-counter-play-set-with-scoop-and-play-money",
+     "price": 57.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0804e785bb8c4114a420129eb7e73353G.webp?v=1798894086",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/ice-cream-counter-play-set-with-scoop-and-play-money"
     },
     {
-     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
-     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+     "title": "5 Piece Wooden Musical Instrument Set for Kids",
+     "handle": "5-piece-wooden-musical-instrument-set-for-kids",
+     "price": 30.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S83e3ad9973664c539a68fe8f9317c671q.webp?v=1798894066",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/5-piece-wooden-musical-instrument-set-for-kids"
     },
     {
-     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
-     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
-     "price": 29.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+     "title": "Musical Walking Duck Toy with 2 Ducklings",
+     "handle": "musical-walking-duck-toy-with-2-ducklings",
+     "price": 31.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0101bd045c2f41328f975111aa2db6e8u.webp?v=1798894062",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/musical-walking-duck-toy-with-2-ducklings"
     },
     {
-     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
-     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
-     "price": 39.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+     "title": "Wooden Tea Set for Kids with Tray and Treats",
+     "handle": "wooden-tea-set-for-kids-with-tray-and-treats",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-518975412_star.jpg?v=1798894124",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-tea-set-for-kids-with-tray-and-treats"
     },
     {
-     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
-     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
-     "price": 24.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/a-little-joy-3-piece-taba-squishy-gift-box"
+     "title": "Wooden Play Dinnerware Set for 4 with Racks",
+     "handle": "wooden-play-dinnerware-set-for-4-with-racks",
+     "price": 56.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8a8075367e0e4a7f9f9f546d79098966U.webp?v=1798894105",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-play-dinnerware-set-for-4-with-racks"
     },
     {
-     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
-     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
-     "price": 34.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/the-happy-box-5-piece-taba-squishy-gift-set"
+     "title": "Wooden 3 Tier Afternoon Tea Tower Play Set",
+     "handle": "wooden-3-tier-afternoon-tea-tower-play-set",
+     "price": 55.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8f6575e1945d4a6bbd0d086ea65a62e8m.webp?v=1798894085",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-3-tier-afternoon-tea-tower-play-set"
     },
     {
-     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
-     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
-     "price": 59.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/the-soft-power-box-8-piece-taba-squishy-gift-set"
+     "title": "10 in 1 Busy Cube for Toddlers",
+     "handle": "10-in-1-busy-cube-for-toddlers",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S190939e59a9d48fcbee2a3a777f5e658Z.webp?v=1798894045",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/10-in-1-busy-cube-for-toddlers"
     },
     {
-     "title": "Pink Paradise – Taba Squishy Gift Box",
-     "handle": "pink-paradise-taba-squishy-gift-box",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/pink-paradise-taba-squishy-gift-box"
+     "title": "Toddler Busy Toy with Buttons, Sliders and Pop-Ups",
+     "handle": "toddler-busy-toy-with-buttons-sliders-and-pop-ups",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S005a9a2ab02844bf8c2e673ba2ab5a58N.webp?v=1798894044",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/toddler-busy-toy-with-buttons-sliders-and-pop-ups"
     },
     {
-     "title": "Sweet Treats – Taba Squishy Gift Box",
-     "handle": "sweet-treats-taba-squishy-gift-box",
-     "price": 29.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/sweet-treats-taba-squishy-gift-box"
+     "title": "Pretend Power Strip Busy Toy with 6 Shape Plugs",
+     "handle": "pretend-power-strip-busy-toy-with-6-shape-plugs",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f8208933a3642628778b36466c39a6e3.webp?v=1798894044",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/pretend-power-strip-busy-toy-with-6-shape-plugs"
     },
     {
-     "title": "Cute Companions – Taba Squishy Gift Box",
-     "handle": "cute-companions-taba-squishy-gift-box",
-     "price": 24.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/cute-companions-taba-squishy-gift-box"
+     "title": "Wooden Cookie Baking Play Set with Tray and Mitt",
+     "handle": "wooden-cookie-baking-play-set-with-tray-and-mitt",
+     "price": 37.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf773009b230249968b70cef277b3361f9.webp?v=1798894100",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-cookie-baking-play-set-with-tray-and-mitt"
     },
     {
-     "title": "Mochi & Friends – Taba Squishy Gift Box",
-     "handle": "mochi-friends-taba-squishy-gift-box",
-     "price": 27.99,
-     "compare_at": 0.0,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
-     "type": "Gift Box",
-     "link": "https://tabasquishy.com/products/mochi-friends-taba-squishy-gift-box"
+     "title": "Wooden Food Puzzle Board: BBQ or Ice Cream Shop",
+     "handle": "wooden-food-puzzle-board-bbq-or-ice-cream-shop",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf09cf05b02ee488fbec2fcb6b2344205L.webp?v=1798894081",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-food-puzzle-board-bbq-or-ice-cream-shop"
     },
     {
-     "title": "Crunchy Pineapple Bun Taba Squishy",
-     "handle": "crunchy-pineapple-bun-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/02a9c6f8e48bfce53dc5ffd7f1a05ba4.png?v=1798014726",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-pineapple-bun-taba-squishy"
+     "title": "Wooden Tabletop BBQ Grill Play Set with Skewers",
+     "handle": "wooden-tabletop-bbq-grill-play-set-with-skewers",
+     "price": 58.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se106048aef064e52bfd9429c4db8870cu.webp?v=1798894065",
+     "type": "Pretend Play Toys",
+     "link": "https://forfullfun.com/products/wooden-tabletop-bbq-grill-play-set-with-skewers"
     },
     {
-     "title": "Crunchy Soap Bar Taba Squishy",
-     "handle": "crunchy-soap-bar-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6f7e2f566b4963ccf7066225cfe103e2.png?v=1798014723",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-soap-bar-taba-squishy"
+     "title": "Mini Wooden Pegboard Shape Building Puzzle",
+     "handle": "mini-wooden-pegboard-shape-building-puzzle",
+     "price": 24.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scdb801ab90e9414b8502475aa8b3f63bg.webp?v=1798894042",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/mini-wooden-pegboard-shape-building-puzzle"
     },
     {
-     "title": "Crunchy Peanut Taba Squishy",
-     "handle": "crunchy-peanut-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/af55b700a1b963d934e9eed2c7017185.png?v=1798014720",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-peanut-taba-squishy"
+     "title": "60 Piece Transparent Geometric Solids with Storage Jar",
+     "handle": "60-piece-transparent-geometric-solids-with-storage-jar",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sf0f770fe888c445a8cc45b64b5cff2bc1.webp?v=1798894020",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/60-piece-transparent-geometric-solids-with-storage-jar"
     },
     {
-     "title": "Crunchy Swiss Cheese Taba Squishy",
-     "handle": "crunchy-swiss-cheese-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e85b3f326e9596ce391eda4945e1eef7.png?v=1798014718",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-swiss-cheese-taba-squishy"
+     "title": "Feed the Hungry Bear Food Card Game",
+     "handle": "feed-the-hungry-bear-food-card-game",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb43e92723a3b4cb8b0268c44b924e031o.webp?v=1798894106",
+     "type": "Kids Games",
+     "link": "https://forfullfun.com/products/feed-the-hungry-bear-food-card-game"
     },
     {
-     "title": "Crunchy Caramel Pudding Taba Squishy",
-     "handle": "crunchy-caramel-pudding-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5e85a22f2a191e845a28d92df752c013.png?v=1798014714",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-caramel-pudding-taba-squishy"
+     "title": "Brush the Teeth Game: Kids Tooth Brushing Play Set",
+     "handle": "brush-the-teeth-game-kids-tooth-brushing-play-set",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S537839462f984f6ebc7c7630d80f4baa1.webp?v=1798894066",
+     "type": "Kids Games",
+     "link": "https://forfullfun.com/products/brush-the-teeth-game-kids-tooth-brushing-play-set"
     },
     {
-     "title": "Crunchy Sweet Corn Taba Squishy",
-     "handle": "crunchy-sweet-corn-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/11748a2373c4e56621baaa0ed61e5ee2.png?v=1798014711",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-sweet-corn-taba-squishy"
+     "title": "Wooden Lollipop Pattern Game with 20 Cards",
+     "handle": "wooden-lollipop-pattern-game-with-20-cards",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8f9ab2368fe6406cb9f31d6ef26b7360o.webp?v=1798894022",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/wooden-lollipop-pattern-game-with-20-cards"
     },
     {
-     "title": "Crunchy Potato Taba Squishy",
-     "handle": "crunchy-potato-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/ae1746960000e555d881f3a4aeca5921.png?v=1798014709",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-potato-taba-squishy"
+     "title": "Wooden Color Sorting Cylinder with Sticks and Bag",
+     "handle": "wooden-color-sorting-cylinder-with-sticks-and-bag",
+     "price": 26.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3a50395b247b4286ad08d2f3e595a5465.webp?v=1798894025",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/wooden-color-sorting-cylinder-with-sticks-and-bag"
     },
     {
-     "title": "Crunchy Butter Stick Taba Squishy",
-     "handle": "crunchy-butter-stick-taba-squishy",
-     "price": 13.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a55c3fb5e0b69e8ae3fac7f9314eeb45.png?v=1798014705",
-     "type": "CRUNCHY SQUISHIES",
-     "link": "https://tabasquishy.com/products/crunchy-butter-stick-taba-squishy"
+     "title": "Farm Animals Felt Sewing Kit for Kids",
+     "handle": "farm-animals-felt-sewing-kit-for-kids",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7c10712b483a4450b4bde638abbc429a4.webp?v=1798893987",
+     "type": "Kids Craft Kits",
+     "link": "https://forfullfun.com/products/farm-animals-felt-sewing-kit-for-kids"
     },
     {
-     "title": "Wax Cracking Fried Egg & Noodles Taba Squishy",
-     "handle": "wax-cracking-fried-egg-noodles-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/370d9b8a14e49c695e4d37781e0cdcc8.png?v=1798014703",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-fried-egg-noodles-taba-squishy"
+     "title": "Large Felt Story Board: Ocean, Farm or Solar System",
+     "handle": "large-felt-story-board-ocean-farm-or-solar-system",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S033accd472564886a2c8e1592ee520644.webp?v=1798893971",
+     "type": "Felt Boards",
+     "link": "https://forfullfun.com/products/large-felt-story-board-ocean-farm-or-solar-system"
     },
     {
-     "title": "Wax Cracking Rainbow Marshmallow Taba Squishy",
-     "handle": "wax-cracking-rainbow-marshmallow-taba-squishy",
-     "price": 11.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7e107ebd880e153ab562d45af38f23e9.png?v=1798014700",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-rainbow-marshmallow-taba-squishy"
+     "title": "Montessori-Style Wooden Drop Box with Drawer",
+     "handle": "montessori-style-wooden-drop-box-with-drawer",
+     "price": 29.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-120479409_s0_2f02350f-5e29-402a-8753-6dfb6d01a09c.jpg?v=1798894262",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/montessori-style-wooden-drop-box-with-drawer"
     },
     {
-     "title": "Wax Cracking Mini Baguette Taba Squishy",
-     "handle": "wax-cracking-mini-baguette-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a22cfa3e7eb309e0cf5e5d8fdf7031d6.png?v=1798014696",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-mini-baguette-taba-squishy"
+     "title": "Magnetic Wooden Train Set: Animals, Ocean, Fruit or Numbers",
+     "handle": "magnetic-wooden-train-set-animals-ocean-fruit-or-numbers",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/learning-950293965_s2.jpg?v=1798894020",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/magnetic-wooden-train-set-animals-ocean-fruit-or-numbers"
     },
     {
-     "title": "Wax Cracking Red Bean Milk Sticks Taba Squishy",
-     "handle": "wax-cracking-red-bean-milk-sticks-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7aa403bdcb4ef175af6f6eebc028aaa1.png?v=1798014693",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-red-bean-milk-sticks-taba-squishy"
+     "title": "Feelings Face Board: Felt Emotions Game for Kids",
+     "handle": "feelings-face-board-felt-emotions-game-for-kids",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1f3dfe3c4ce6497796c1d875273829ce4.webp?v=1798893989",
+     "type": "Felt Boards",
+     "link": "https://forfullfun.com/products/feelings-face-board-felt-emotions-game-for-kids"
     },
     {
-     "title": "Wax Cracking Chocolate Truffles Taba Squishy",
-     "handle": "wax-cracking-chocolate-truffles-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/df0812e88780c0ae51e2754f677c6060.png?v=1798014690",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-truffles-taba-squishy"
+     "title": "Feed the Monster Alphabet Game with Felt Puppet",
+     "handle": "feed-the-monster-alphabet-game-with-felt-puppet",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scb2308a61b71454095e0b26b8e014598F.webp?v=1798893987",
+     "type": "Felt Boards",
+     "link": "https://forfullfun.com/products/feed-the-monster-alphabet-game-with-felt-puppet"
     },
     {
-     "title": "Wax Cracking Pastel Cat Paw Taba Squishy",
-     "handle": "wax-cracking-pastel-cat-paw-taba-squishy",
-     "price": 9.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a81652618eb5a1e63f940b347c803e42.png?v=1798014687",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-pastel-cat-paw-taba-squishy"
+     "title": "Busy Board Backpack for Kids, Dinosaur or Princess",
+     "handle": "busy-board-backpack-for-kids-dinosaur-or-princess",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sd6a33ae74bb0425997fdddeaebfdc9b34.webp?v=1798893971",
+     "type": "Busy Books",
+     "link": "https://forfullfun.com/products/busy-board-backpack-for-kids-dinosaur-or-princess"
     },
     {
-     "title": "Wax Cracking Cheese Wedge Taba Squishy",
-     "handle": "wax-cracking-cheese-wedge-taba-squishy",
-     "price": 7.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7435d3b39305bcc948a8cfe0735bf602.png?v=1798014684",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-cheese-wedge-taba-squishy"
+     "title": "Busy Board Travel Bag for Kids, 19 Activities",
+     "handle": "busy-board-travel-bag-for-kids-19-activities",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0c1530dae1024e75a6f5190096769af5P.webp?v=1798893954",
+     "type": "Busy Books",
+     "link": "https://forfullfun.com/products/busy-board-travel-bag-for-kids-19-activities"
     },
     {
-     "title": "Wax Cracking Brown Sugar Boba Taba Squishy",
-     "handle": "wax-cracking-brown-sugar-boba-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/dd3fa7ad8efc05e0ea9ff05795f788f9.jpg?v=1798014680",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-brown-sugar-boba-taba-squishy"
+     "title": "2 in 1 Magnetic Counting Maze and Drawing Board",
+     "handle": "2-in-1-magnetic-counting-maze-and-drawing-board",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S145288ea13ae447bb393b752a9e1090fK.webp?v=1798894003",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/2-in-1-magnetic-counting-maze-and-drawing-board"
     },
     {
-     "title": "Wax Cracking Chocolate Bar Taba Squishy",
-     "handle": "wax-cracking-chocolate-bar-taba-squishy",
-     "price": 7.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/315971771b8dbb75c2c6fdb20f247bbe.png?v=1798014678",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-bar-taba-squishy"
+     "title": "3 in 1 Alphabet Spelling and Magnetic Counting Board",
+     "handle": "3-in-1-alphabet-spelling-and-magnetic-counting-board",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S31dbfa568a1445f9a422f59544808c86j.webp?v=1798894003",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/3-in-1-alphabet-spelling-and-magnetic-counting-board"
     },
     {
-     "title": "Wax Cracking Molten Sweet Potato Taba Squishy",
-     "handle": "wax-cracking-molten-sweet-potato-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6a9385f4052b5343590a17719390a749.jpg?v=1798014673",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-molten-sweet-potato-taba-squishy"
+     "title": "Travel Felt Board for Kids with Carry Pouch",
+     "handle": "travel-felt-board-for-kids-with-carry-pouch",
+     "price": 27.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sdb6d48f6f3f7446986badb45983be8cea.webp?v=1798893988",
+     "type": "Felt Boards",
+     "link": "https://forfullfun.com/products/travel-felt-board-for-kids-with-carry-pouch"
     },
     {
-     "title": "Wax Cracking Double Yolk Egg Taba Squishy",
-     "handle": "wax-cracking-double-yolk-egg-taba-squishy",
-     "price": 16.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6d72931f159f3054f2ea259b2f065aeb.png?v=1798014671",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-double-yolk-egg-taba-squishy"
+     "title": "Christmas Felt Board for Kids: Snowman or Gingerbread House",
+     "handle": "christmas-felt-board-for-kids-snowman-or-gingerbread-house",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb42c2dd30d1a4f86855d0f1aaa826789b.webp?v=1798893988",
+     "type": "Felt Boards",
+     "link": "https://forfullfun.com/products/christmas-felt-board-for-kids-snowman-or-gingerbread-house"
     },
     {
-     "title": "Wax Cracking White & Dark Chocolate Truffles Taba Squishy",
-     "handle": "wax-cracking-white-dark-chocolate-truffles-taba-squishy",
-     "price": 14.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c5818a025238e10defdf305b23ec096b.png?v=1798014667",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-white-dark-chocolate-truffles-taba-squishy"
+     "title": "Soft Cloth Activity Book with Plush Toy, 8 Pages",
+     "handle": "soft-cloth-activity-book-with-plush-toy-8-pages",
+     "price": 25.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f46f03aed854fb497635fef47ab1cdaN.webp?v=1798894272",
+     "type": "Busy Books",
+     "link": "https://forfullfun.com/products/soft-cloth-activity-book-with-plush-toy-8-pages"
     },
     {
-     "title": "Wax Cracking Golden Mango Taba Squishy",
-     "handle": "wax-cracking-golden-mango-taba-squishy",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-23",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8fc1f21cdb50796413cf521fcf76f7ea.jpg?v=1798014662",
-     "type": "WAX CRACKING SQUISHIES",
-     "link": "https://tabasquishy.com/products/wax-cracking-golden-mango-taba-squishy"
+     "title": "Dollhouse Felt Quiet Book with Doll, Clothes and Kitchen",
+     "handle": "dollhouse-felt-quiet-book-with-doll-clothes-and-kitchen",
+     "price": 33.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S0e9d8502ebcb4d9883a21561c80ffa04J.webp?v=1798893953",
+     "type": "Busy Books",
+     "link": "https://forfullfun.com/products/dollhouse-felt-quiet-book-with-doll-clothes-and-kitchen"
     },
     {
-     "title": "TABASQUISHY® Cozy Knit Taba Squishy Series 2 Full Case / Single Blind Box",
-     "handle": "tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box",
-     "price": 21.99,
-     "compare_at": 0.0,
-     "created": "2026-12-14",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6391ace427ade714b70fb966024ae804_59eb621f-49d3-482a-a36a-75d9cc4e89a4.jpg?v=1797243114",
-     "type": "Cozy Knit Premium",
-     "link": "https://tabasquishy.com/products/tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box"
+     "title": "Dinosaur Magnetic Bead Maze with 20 Pattern Cards",
+     "handle": "dinosaur-magnetic-bead-maze-with-20-pattern-cards",
+     "price": 28.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1859e880bddd41eba58e487da6de7a0dZ.webp?v=1798894006",
+     "type": "Learning Toys",
+     "link": "https://forfullfun.com/products/dinosaur-magnetic-bead-maze-with-20-pattern-cards"
     },
     {
-     "title": "RETURNING CUSTOMER GIFT",
-     "handle": "returning-customer-gift",
-     "price": 12.99,
-     "compare_at": 0.0,
-     "created": "2026-12-07",
-     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/TABA2PLUSGIFT.png?v=1797836738",
-     "type": "GIFT",
-     "link": "https://tabasquishy.com/products/returning-customer-gift"
+     "title": "Wooden LED Light Switch Busy Board for Kids",
+     "handle": "wooden-led-light-switch-busy-board-for-kids",
+     "price": 42.95,
+     "compare_at": null,
+     "created": "2027-01-02",
+     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S3b6dead646aa41439a0c281f0ffb3cc4a.webp?v=1798894004",
+     "type": "Busy Toys",
+     "link": "https://forfullfun.com/products/wooden-led-light-switch-busy-board-for-kids"
     }
    ],
-   "price_min": 0.99,
-   "price_max": 155.99,
-   "price_avg": 18.43
+   "price_min": 9.0,
+   "price_max": 499.85,
+   "price_avg": 77.26
   },
   {
    "domain": "duocaseco.com",
@@ -1044,7 +1134,19 @@
    "products_count": 94,
    "currency": "USD",
    "new_today": [],
-   "price_changes": [],
+   "price_changes": [
+    {
+     "title": "Foldable Bluetooth Keyboard for iPhone Duo",
+     "handle": "foldable-bluetooth-keyboard-for-iphone-duo",
+     "price": 89.95,
+     "compare_at": null,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798482404",
+     "type": null,
+     "old_price": 79.95,
+     "link": "https://duocaseco.com/products/foldable-bluetooth-keyboard-for-iphone-duo"
+    }
+   ],
    "recent_30d": [
     {
      "title": "360° Magnetic Ring Stand for iPhone Duo",
@@ -1059,7 +1161,7 @@
     {
      "title": "Foldable Bluetooth Keyboard for iPhone Duo",
      "handle": "foldable-bluetooth-keyboard-for-iphone-duo",
-     "price": 79.95,
+     "price": 89.95,
      "compare_at": null,
      "created": "2026-12-28",
      "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798482404",
@@ -1161,7 +1263,7 @@
     {
      "title": "Foldable Bluetooth Keyboard for iPhone Duo",
      "handle": "foldable-bluetooth-keyboard-for-iphone-duo",
-     "price": 79.95,
+     "price": 89.95,
      "compare_at": null,
      "created": "2026-12-28",
      "image": "https://cdn.shopify.com/s/files/1/0590/9679/3162/files/Keyboard-01.webp?v=1798482404",
@@ -1551,524 +1653,7 @@
    ],
    "price_min": 14.95,
    "price_max": 89.95,
-   "price_avg": 50.59
-  },
-  {
-   "domain": "forfullfun.com",
-   "url": "https://forfullfun.com",
-   "source": "siz qo'shgan",
-   "first_tracked": "2026-12-16",
-   "products_count": 347,
-   "currency": "USD",
-   "new_today": [],
-   "price_changes": [],
-   "recent_30d": [
-    {
-     "title": "Electric Baby Nail Trimmer with 6 Heads and Light",
-     "handle": "electric-baby-nail-trimmer-with-6-heads-and-light",
-     "price": 33.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f67828972844a06bff7689aeb02460bb.webp?v=1798499191",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/electric-baby-nail-trimmer-with-6-heads-and-light"
-    },
-    {
-     "title": "Stick-On Blackout Curtains for Kids Rooms, No Drill",
-     "handle": "stick-on-blackout-curtains-for-kids-rooms-no-drill",
-     "price": 63.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S21dbb257f0f94726ac58416e71353fd60.webp?v=1798499139",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/stick-on-blackout-curtains-for-kids-rooms-no-drill"
-    },
-    {
-     "title": "Stroller Wagon Organizer with Mesh Pockets",
-     "handle": "stroller-wagon-organizer-with-mesh-pockets",
-     "price": 55.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se60dc4cc7f254aa2b1dc0eb70884dfb7J.webp?v=1798499091",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/stroller-wagon-organizer-with-mesh-pockets"
-    },
-    {
-     "title": "Mesh Laundry Bags for Baby Socks, 3 Pack",
-     "handle": "mesh-laundry-bags-for-baby-socks-3-pack",
-     "price": 34.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1ede3bd375ce45aa8487abd7aef0c4e4h.webp?v=1798499201",
-     "type": "Nursery Organizers",
-     "link": "https://forfullfun.com/products/mesh-laundry-bags-for-baby-socks-3-pack"
-    },
-    {
-     "title": "Closet Dividers for Baby Clothes, 30 Pack",
-     "handle": "closet-dividers-for-baby-clothes-30-pack",
-     "price": 38.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S99168e2d26594bd3ad214bf5c577ebef8.webp?v=1798499179",
-     "type": "Nursery Organizers",
-     "link": "https://forfullfun.com/products/closet-dividers-for-baby-clothes-30-pack"
-    },
-    {
-     "title": "Rainbow Plug-In Night Lights with Sensor, 2 Pack",
-     "handle": "rainbow-plug-in-night-lights-with-sensor-2-pack",
-     "price": 65.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfa73e4ac5b7440328394e6bd5d7706ccu.webp?v=1798499174",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/rainbow-plug-in-night-lights-with-sensor-2-pack"
-    },
-    {
-     "title": "Planetarium Projector Night Light with 12 Discs",
-     "handle": "planetarium-projector-night-light-with-12-discs",
-     "price": 62.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ab6c24b43be944af48c3dea413d719d60L.webp?v=1798582146",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/planetarium-projector-night-light-with-12-discs"
-    },
-    {
-     "title": "Sound Machine with Night Light and Alarm Clock",
-     "handle": "sound-machine-with-night-light-and-alarm-clock",
-     "price": 53.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb92cde6219874e288a4a354e1dfadb8aT.webp?v=1798499129",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/sound-machine-with-night-light-and-alarm-clock"
-    },
-    {
-     "title": "Mushroom Night Light for Kids, Rechargeable",
-     "handle": "mushroom-night-light-for-kids-rechargeable",
-     "price": 46.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sd7e1e416c9b74744a6941b2b744982d0g.webp?v=1798499119",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/mushroom-night-light-for-kids-rechargeable"
-    },
-    {
-     "title": "Interlocking Foam Floor Tiles for Babies, 6 x 4 ft",
-     "handle": "interlocking-foam-floor-tiles-for-babies-6-x-4-ft",
-     "price": 79.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S69914a895b9a4a5b8ea48393256762f5V.webp?v=1798499068",
-     "type": "Baby Play Mats",
-     "link": "https://forfullfun.com/products/interlocking-foam-floor-tiles-for-babies-6-x-4-ft"
-    }
-   ],
-   "products": [
-    {
-     "title": "Electric Baby Nail Trimmer with 6 Heads and Light",
-     "handle": "electric-baby-nail-trimmer-with-6-heads-and-light",
-     "price": 33.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2f67828972844a06bff7689aeb02460bb.webp?v=1798499191",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/electric-baby-nail-trimmer-with-6-heads-and-light"
-    },
-    {
-     "title": "Stick-On Blackout Curtains for Kids Rooms, No Drill",
-     "handle": "stick-on-blackout-curtains-for-kids-rooms-no-drill",
-     "price": 63.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S21dbb257f0f94726ac58416e71353fd60.webp?v=1798499139",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/stick-on-blackout-curtains-for-kids-rooms-no-drill"
-    },
-    {
-     "title": "Stroller Wagon Organizer with Mesh Pockets",
-     "handle": "stroller-wagon-organizer-with-mesh-pockets",
-     "price": 55.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Se60dc4cc7f254aa2b1dc0eb70884dfb7J.webp?v=1798499091",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/stroller-wagon-organizer-with-mesh-pockets"
-    },
-    {
-     "title": "Mesh Laundry Bags for Baby Socks, 3 Pack",
-     "handle": "mesh-laundry-bags-for-baby-socks-3-pack",
-     "price": 34.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S1ede3bd375ce45aa8487abd7aef0c4e4h.webp?v=1798499201",
-     "type": "Nursery Organizers",
-     "link": "https://forfullfun.com/products/mesh-laundry-bags-for-baby-socks-3-pack"
-    },
-    {
-     "title": "Closet Dividers for Baby Clothes, 30 Pack",
-     "handle": "closet-dividers-for-baby-clothes-30-pack",
-     "price": 38.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S99168e2d26594bd3ad214bf5c577ebef8.webp?v=1798499179",
-     "type": "Nursery Organizers",
-     "link": "https://forfullfun.com/products/closet-dividers-for-baby-clothes-30-pack"
-    },
-    {
-     "title": "Rainbow Plug-In Night Lights with Sensor, 2 Pack",
-     "handle": "rainbow-plug-in-night-lights-with-sensor-2-pack",
-     "price": 65.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sfa73e4ac5b7440328394e6bd5d7706ccu.webp?v=1798499174",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/rainbow-plug-in-night-lights-with-sensor-2-pack"
-    },
-    {
-     "title": "Planetarium Projector Night Light with 12 Discs",
-     "handle": "planetarium-projector-night-light-with-12-discs",
-     "price": 62.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ab6c24b43be944af48c3dea413d719d60L.webp?v=1798582146",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/planetarium-projector-night-light-with-12-discs"
-    },
-    {
-     "title": "Sound Machine with Night Light and Alarm Clock",
-     "handle": "sound-machine-with-night-light-and-alarm-clock",
-     "price": 53.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sb92cde6219874e288a4a354e1dfadb8aT.webp?v=1798499129",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/sound-machine-with-night-light-and-alarm-clock"
-    },
-    {
-     "title": "Mushroom Night Light for Kids, Rechargeable",
-     "handle": "mushroom-night-light-for-kids-rechargeable",
-     "price": 46.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sd7e1e416c9b74744a6941b2b744982d0g.webp?v=1798499119",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/mushroom-night-light-for-kids-rechargeable"
-    },
-    {
-     "title": "Interlocking Foam Floor Tiles for Babies, 6 x 4 ft",
-     "handle": "interlocking-foam-floor-tiles-for-babies-6-x-4-ft",
-     "price": 79.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S69914a895b9a4a5b8ea48393256762f5V.webp?v=1798499068",
-     "type": "Baby Play Mats",
-     "link": "https://forfullfun.com/products/interlocking-foam-floor-tiles-for-babies-6-x-4-ft"
-    },
-    {
-     "title": "Axolotl Night Light with 20 Minute Timer",
-     "handle": "axolotl-night-light-with-20-minute-timer",
-     "price": 49.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S104eef4e636846db8a7bcee61289b31cj.webp?v=1798499120",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/axolotl-night-light-with-20-minute-timer"
-    },
-    {
-     "title": "Baby Car Mirror with Soft Light for Rear-Facing Seats",
-     "handle": "baby-car-mirror-with-soft-light-for-rear-facing-seats",
-     "price": 33.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sac3ebed60c37483e9289ca90465de756q.webp?v=1798582143",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/baby-car-mirror-with-soft-light-for-rear-facing-seats"
-    },
-    {
-     "title": "Car Back Seat Organizer with Fold-Down Tray",
-     "handle": "car-back-seat-organizer-with-fold-down-tray",
-     "price": 40.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sdcb0d7bda0064a0dab2258adffddbcd9f.webp?v=1798499087",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/car-back-seat-organizer-with-fold-down-tray"
-    },
-    {
-     "title": "Stroller Cup Holder with Rotating Phone Mount",
-     "handle": "stroller-cup-holder-with-rotating-phone-mount",
-     "price": 68.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S2271f78860a44de99643c03b753d777bX.webp?v=1798499075",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/stroller-cup-holder-with-rotating-phone-mount"
-    },
-    {
-     "title": "3-in-1 Stroller Cup Holder with Phone Slot and Snack Tray",
-     "handle": "3-in-1-stroller-cup-holder-with-phone-slot-and-snack-tray",
-     "price": 83.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S26f3c7721db64c67912bbaf9608cba739.webp?v=1798499073",
-     "type": "Baby Travel Gear",
-     "link": "https://forfullfun.com/products/3-in-1-stroller-cup-holder-with-phone-slot-and-snack-tray"
-    },
-    {
-     "title": "Plush Padded Play Rug for Babies, 1.2 in Thick",
-     "handle": "plush-padded-play-rug-for-babies-1-2-in-thick",
-     "price": 86.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S77bbb9a33233471ab04c97477f4000c9O.webp?v=1798499041",
-     "type": "Baby Play Mats",
-     "link": "https://forfullfun.com/products/plush-padded-play-rug-for-babies-1-2-in-thick"
-    },
-    {
-     "title": "Foldable Foam Baby Play Mat, Reversible Rainbow",
-     "handle": "foldable-foam-baby-play-mat-reversible-rainbow",
-     "price": 67.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S4c5980e3c786423484e34bc67faa7260h.webp?v=1798499041",
-     "type": "Baby Play Mats",
-     "link": "https://forfullfun.com/products/foldable-foam-baby-play-mat-reversible-rainbow"
-    },
-    {
-     "title": "Collapsible 3-Step Toddler Stool with Tall Handles",
-     "handle": "collapsible-3-step-toddler-stool-with-tall-handles",
-     "price": 83.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S50072331d7114b31953a03a779d792657.webp?v=1798499027",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/collapsible-3-step-toddler-stool-with-tall-handles"
-    },
-    {
-     "title": "Whale Potty with Lid for Toddlers",
-     "handle": "whale-potty-with-lid-for-toddlers",
-     "price": 58.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sacead6655ebc469b96bbb629911a40c07.webp?v=1798582143",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/whale-potty-with-lid-for-toddlers"
-    },
-    {
-     "title": "2-in-1 Potty Training Toilet Seat, Round or Elongated",
-     "handle": "2-in-1-potty-training-toilet-seat-round-or-elongated",
-     "price": 63.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sa0d363986fd8447e9349083deba3bf17Y.webp?v=1798498978",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/2-in-1-potty-training-toilet-seat-round-or-elongated"
-    },
-    {
-     "title": "Adhesive Cabinet Locks for Baby Proofing, 12 Pack",
-     "handle": "adhesive-cabinet-locks-for-baby-proofing-12-pack",
-     "price": 48.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6b31b277a2b94b4a8d2e40eb98f2f27aD.webp?v=1798498922",
-     "type": "Childproofing",
-     "link": "https://forfullfun.com/products/adhesive-cabinet-locks-for-baby-proofing-12-pack"
-    },
-    {
-     "title": "Folding Toddler Step Stool with Handles, 3 Steps",
-     "handle": "folding-toddler-step-stool-with-handles-3-steps",
-     "price": 98.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S955762e6109a4d65a0e37004715bf56bH.webp?v=1798499025",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/folding-toddler-step-stool-with-handles-3-steps"
-    },
-    {
-     "title": "Family Toilet Seat with Built-In Child Seat, Elongated",
-     "handle": "family-toilet-seat-with-built-in-child-seat-elongated",
-     "price": 65.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S597083bfe52047f88de299304536b30aw.webp?v=1798498965",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/family-toilet-seat-with-built-in-child-seat-elongated"
-    },
-    {
-     "title": "Motion Sensor Night Lights, Rechargeable, 3 Pack",
-     "handle": "motion-sensor-night-lights-rechargeable-3-pack",
-     "price": 25.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sae6abf2cf29948e5a71c0487345e8182M.webp?v=1798498964",
-     "type": "Night Lights and Sleep Sounds",
-     "link": "https://forfullfun.com/products/motion-sensor-night-lights-rechargeable-3-pack"
-    },
-    {
-     "title": "Animal Hooded Baby Towel with 2 Washcloths",
-     "handle": "animal-hooded-baby-towel-with-2-washcloths",
-     "price": 43.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S52f89152a76b42b8a460700721f2b651d.webp?v=1798498913",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/animal-hooded-baby-towel-with-2-washcloths"
-    },
-    {
-     "title": "Extra Long Bathtub Mat with Suction Cups, 40 x 16 in",
-     "handle": "extra-long-bathtub-mat-with-suction-cups-40-x-16-in",
-     "price": 24.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Scfd843c80d4f4b90a343dc7a3b611f2bW.webp?v=1798582143",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/extra-long-bathtub-mat-with-suction-cups-40-x-16-in"
-    },
-    {
-     "title": "Vertical Baby Bottle Drying Rack, 12 Pegs",
-     "handle": "vertical-baby-bottle-drying-rack-12-pegs",
-     "price": 35.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S4948156191604ca69adb62ca72db18a3t.webp?v=1798498860",
-     "type": "Bottle Care",
-     "link": "https://forfullfun.com/products/vertical-baby-bottle-drying-rack-12-pegs"
-    },
-    {
-     "title": "Travel Bottle Brush Set in a Bear Case, 12 Pieces",
-     "handle": "travel-bottle-brush-set-in-a-bear-case-12-pieces",
-     "price": 47.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S241e9dd7fce9402ea85f9dedd86e89afP.webp?v=1798498848",
-     "type": "Bottle Care",
-     "link": "https://forfullfun.com/products/travel-bottle-brush-set-in-a-bear-case-12-pieces"
-    },
-    {
-     "title": "Insulated Toddler Straw Cup with Handles, 10 oz",
-     "handle": "insulated-toddler-straw-cup-with-handles-10-oz",
-     "price": 57.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Ae69f79bb60b9429399e15569059041dev.webp?v=1798498794",
-     "type": "Baby Feeding",
-     "link": "https://forfullfun.com/products/insulated-toddler-straw-cup-with-handles-10-oz"
-    },
-    {
-     "title": "Toddler Potty Chair with Flush Sound and Wipes Storage",
-     "handle": "toddler-potty-chair-with-flush-sound-and-wipes-storage",
-     "price": 60.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S503dde63d0e842bdaff77ec8f8d34aedl.webp?v=1798582075",
-     "type": "Potty Training",
-     "link": "https://forfullfun.com/products/toddler-potty-chair-with-flush-sound-and-wipes-storage"
-    },
-    {
-     "title": "Furniture Anti-Tip Straps, Kit for 2 Pieces",
-     "handle": "furniture-anti-tip-straps-kit-for-2-pieces",
-     "price": 54.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S7eca82305b634f38a6908667d59ad6a43.webp?v=1798582143",
-     "type": "Childproofing",
-     "link": "https://forfullfun.com/products/furniture-anti-tip-straps-kit-for-2-pieces"
-    },
-    {
-     "title": "Corner Bath Toy Organizer with 4 Hooks",
-     "handle": "corner-bath-toy-organizer-with-4-hooks",
-     "price": 57.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Seb832a05d08a42439cd76a0699ed83e9L.webp?v=1798498923",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/corner-bath-toy-organizer-with-4-hooks"
-    },
-    {
-     "title": "Duck Hooded Bath Towel for Babies and Kids",
-     "handle": "duck-hooded-bath-towel-for-babies-and-kids",
-     "price": 56.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S72ee547caba5419ab540c7d5632858f0p.webp?v=1798498908",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/duck-hooded-bath-towel-for-babies-and-kids"
-    },
-    {
-     "title": "Diaper Tote Bag with Changing Pad and 15 Pockets",
-     "handle": "diaper-tote-bag-with-changing-pad-and-15-pockets",
-     "price": 47.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6a800dd96259413abfcbbb86e7561421A_e624cbf5-dd15-47d3-9c24-5fdfe5573d72.webp?v=1798498685",
-     "type": "Diapering",
-     "link": "https://forfullfun.com/products/diaper-tote-bag-with-changing-pad-and-15-pockets"
-    },
-    {
-     "title": "Bath Kneeler and Elbow Rest Set with Toy Pockets",
-     "handle": "bath-kneeler-and-elbow-rest-set-with-toy-pockets",
-     "price": 67.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/Sbf4d73627dbf424fb96b1e06a3521637n.webp?v=1798498858",
-     "type": "Baby Bath and Care",
-     "link": "https://forfullfun.com/products/bath-kneeler-and-elbow-rest-set-with-toy-pockets"
-    },
-    {
-     "title": "Long Sleeve Baby Bib Smock with Catch Pocket",
-     "handle": "long-sleeve-baby-bib-smock-with-catch-pocket",
-     "price": 40.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S40c70284c4694883acb9b56d82551a6bG.webp?v=1798582146",
-     "type": "Baby Feeding",
-     "link": "https://forfullfun.com/products/long-sleeve-baby-bib-smock-with-catch-pocket"
-    },
-    {
-     "title": "10-Piece Silicone Baby Feeding Set with Suction Bowl",
-     "handle": "10-piece-silicone-baby-feeding-set-with-suction-bowl",
-     "price": 58.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S24740757d247462c8e645ff3e63a45f8o.webp?v=1798498745",
-     "type": "Baby Feeding",
-     "link": "https://forfullfun.com/products/10-piece-silicone-baby-feeding-set-with-suction-bowl"
-    },
-    {
-     "title": "Rocket Toddler Feeding Set with Divided Suction Plate",
-     "handle": "rocket-toddler-feeding-set-with-divided-suction-plate",
-     "price": 53.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S8082ff8c6d294ff9803a639299423afdH.webp?v=1798498788",
-     "type": "Baby Feeding",
-     "link": "https://forfullfun.com/products/rocket-toddler-feeding-set-with-divided-suction-plate"
-    },
-    {
-     "title": "Pocket Bottle Brush Set with Case, 6 Pieces",
-     "handle": "pocket-bottle-brush-set-with-case-6-pieces",
-     "price": 29.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S848641c8bedf46649b24178d2edc8e6dK.webp?v=1798498850",
-     "type": "Bottle Care",
-     "link": "https://forfullfun.com/products/pocket-bottle-brush-set-with-case-6-pieces"
-    },
-    {
-     "title": "Insulated Kids Lunch Bag with Shoulder Strap",
-     "handle": "insulated-kids-lunch-bag-with-shoulder-strap",
-     "price": 54.95,
-     "compare_at": null,
-     "created": "2026-12-28",
-     "image": "https://cdn.shopify.com/s/files/1/0677/9817/1848/files/S6822b54183294f90b59a4a32bb1f4560g_caf02973-f60e-4240-b32c-039ffda9de6c.webp?v=1798498798",
-     "type": "Baby Feeding",
-     "link": "https://forfullfun.com/products/insulated-kids-lunch-bag-with-shoulder-strap"
-    }
-   ],
-   "price_min": 9.0,
-   "price_max": 499.85,
-   "price_avg": 83.19
+   "price_avg": 50.69
   },
   {
    "domain": "mykidztoys.com",
@@ -3105,6 +2690,523 @@
    "price_avg": 157.44
   },
   {
+   "domain": "tabasquishy.com",
+   "url": "https://tabasquishy.com",
+   "source": "siz qo'shgan",
+   "first_tracked": "2026-12-25",
+   "products_count": 500,
+   "currency": "USD",
+   "new_today": [],
+   "price_changes": [],
+   "recent_30d": [
+    {
+     "title": "Football Taba Squishy",
+     "handle": "football-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/football-taba-squishy"
+    },
+    {
+     "title": "Tennis Ball Taba Squishy",
+     "handle": "tennis-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
+    },
+    {
+     "title": "Baseball Taba Squishy",
+     "handle": "baseball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
+    },
+    {
+     "title": "Volleyball Taba Squishy",
+     "handle": "volleyball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+    },
+    {
+     "title": "Basketball Taba Squishy",
+     "handle": "basketball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+    },
+    {
+     "title": "Soccer Ball Taba Squishy",
+     "handle": "soccer-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+    },
+    {
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
+     "price": 19.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+    },
+    {
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+    },
+    {
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+    },
+    {
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
+     "price": 39.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+    }
+   ],
+   "products": [
+    {
+     "title": "Football Taba Squishy",
+     "handle": "football-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/06f8fd4675933adf4cd252f8575ea25c.jpg?v=1798537608",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/football-taba-squishy"
+    },
+    {
+     "title": "Tennis Ball Taba Squishy",
+     "handle": "tennis-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6cd17fd8b0b58579a7bbf518c5b77fd8.jpg?v=1798537605",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/tennis-ball-taba-squishy"
+    },
+    {
+     "title": "Baseball Taba Squishy",
+     "handle": "baseball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/d617f595f16c7f284001aac5bf0aaa23.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/baseball-taba-squishy"
+    },
+    {
+     "title": "Volleyball Taba Squishy",
+     "handle": "volleyball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4f141105b9abed61407f50959266d40e.jpg?v=1798537602",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/volleyball-taba-squishy"
+    },
+    {
+     "title": "Basketball Taba Squishy",
+     "handle": "basketball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/31794cf510905516697e04c6ef6f565a.jpg?v=1798537599",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/basketball-taba-squishy"
+    },
+    {
+     "title": "Soccer Ball Taba Squishy",
+     "handle": "soccer-ball-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-29",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/16b78f7bb235ab2e7da4c3ae4df35da1.jpg?v=1798537595",
+     "type": "Sports Ball",
+     "link": "https://tabasquishy.com/products/soccer-ball-taba-squishy"
+    },
+    {
+     "title": "Little Surprise Duo – 2-Piece Mystery Taba Squishy Set",
+     "handle": "little-surprise-duo-2-piece-mystery-taba-squishy-set",
+     "price": 19.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/39d00eec4ab89761609474246b8328f4.jpg?v=1798510571",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/little-surprise-duo-2-piece-mystery-taba-squishy-set"
+    },
+    {
+     "title": "Rainbow Mystery – 4-Piece Taba Squishy Blind Bag Set",
+     "handle": "rainbow-mystery-4-piece-taba-squishy-blind-bag-set",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/fa132d9c5f133d4138fa16adda664eee.jpg?v=1798510568",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/rainbow-mystery-4-piece-taba-squishy-blind-bag-set"
+    },
+    {
+     "title": "Mystery Egg Party – 4-Piece Taba Squishy Blind Egg Set",
+     "handle": "mystery-egg-party-4-piece-taba-squishy-blind-egg-set",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8ed823561fff5fcde48a4b9b683adafd.jpg?v=1798510565",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mystery-egg-party-4-piece-taba-squishy-blind-egg-set"
+    },
+    {
+     "title": "Ultimate Mystery – 6-Piece Taba Squishy Bundle",
+     "handle": "ultimate-mystery-6-piece-taba-squishy-bundle",
+     "price": 39.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f1f4b5c8c34ee5d3c73c4cdeb43829a5.jpg?v=1798510562",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/ultimate-mystery-6-piece-taba-squishy-bundle"
+    },
+    {
+     "title": "A Little Joy – 3-Piece Taba Squishy Gift Box",
+     "handle": "a-little-joy-3-piece-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c3feec071a57d12702b19c428aabb972.jpg?v=1798510559",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/a-little-joy-3-piece-taba-squishy-gift-box"
+    },
+    {
+     "title": "The Happy Box – 5-Piece Taba Squishy Gift Set",
+     "handle": "the-happy-box-5-piece-taba-squishy-gift-set",
+     "price": 34.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e4bf63d9e95388f5d12305eb0d06bbe9.jpg?v=1798510556",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-happy-box-5-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "The Soft Power Box – 8-Piece Taba Squishy Gift Set",
+     "handle": "the-soft-power-box-8-piece-taba-squishy-gift-set",
+     "price": 59.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/4807545c13a276c1d9192335b84d64d1.jpg?v=1798510553",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/the-soft-power-box-8-piece-taba-squishy-gift-set"
+    },
+    {
+     "title": "Pink Paradise – Taba Squishy Gift Box",
+     "handle": "pink-paradise-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/508981e807990cd3c0016de825586241.jpg?v=1798510551",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/pink-paradise-taba-squishy-gift-box"
+    },
+    {
+     "title": "Sweet Treats – Taba Squishy Gift Box",
+     "handle": "sweet-treats-taba-squishy-gift-box",
+     "price": 29.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/cf6db11c7092ffd0b698d6957e30201d.jpg?v=1798510548",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/sweet-treats-taba-squishy-gift-box"
+    },
+    {
+     "title": "Cute Companions – Taba Squishy Gift Box",
+     "handle": "cute-companions-taba-squishy-gift-box",
+     "price": 24.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/f0e12c7d7198fc091940d6067dae1ee2.jpg?v=1798510545",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/cute-companions-taba-squishy-gift-box"
+    },
+    {
+     "title": "Mochi & Friends – Taba Squishy Gift Box",
+     "handle": "mochi-friends-taba-squishy-gift-box",
+     "price": 27.99,
+     "compare_at": 0.0,
+     "created": "2026-12-28",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/3e2b1b37094b4105fa18b4f3dcd20a3a.jpg?v=1798510540",
+     "type": "Gift Box",
+     "link": "https://tabasquishy.com/products/mochi-friends-taba-squishy-gift-box"
+    },
+    {
+     "title": "Crunchy Pineapple Bun Taba Squishy",
+     "handle": "crunchy-pineapple-bun-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/02a9c6f8e48bfce53dc5ffd7f1a05ba4.png?v=1798014726",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-pineapple-bun-taba-squishy"
+    },
+    {
+     "title": "Crunchy Soap Bar Taba Squishy",
+     "handle": "crunchy-soap-bar-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6f7e2f566b4963ccf7066225cfe103e2.png?v=1798014723",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-soap-bar-taba-squishy"
+    },
+    {
+     "title": "Crunchy Peanut Taba Squishy",
+     "handle": "crunchy-peanut-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/af55b700a1b963d934e9eed2c7017185.png?v=1798014720",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-peanut-taba-squishy"
+    },
+    {
+     "title": "Crunchy Swiss Cheese Taba Squishy",
+     "handle": "crunchy-swiss-cheese-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/e85b3f326e9596ce391eda4945e1eef7.png?v=1798014718",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-swiss-cheese-taba-squishy"
+    },
+    {
+     "title": "Crunchy Caramel Pudding Taba Squishy",
+     "handle": "crunchy-caramel-pudding-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/5e85a22f2a191e845a28d92df752c013.png?v=1798014714",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-caramel-pudding-taba-squishy"
+    },
+    {
+     "title": "Crunchy Sweet Corn Taba Squishy",
+     "handle": "crunchy-sweet-corn-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/11748a2373c4e56621baaa0ed61e5ee2.png?v=1798014711",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-sweet-corn-taba-squishy"
+    },
+    {
+     "title": "Crunchy Potato Taba Squishy",
+     "handle": "crunchy-potato-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/ae1746960000e555d881f3a4aeca5921.png?v=1798014709",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-potato-taba-squishy"
+    },
+    {
+     "title": "Crunchy Butter Stick Taba Squishy",
+     "handle": "crunchy-butter-stick-taba-squishy",
+     "price": 13.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a55c3fb5e0b69e8ae3fac7f9314eeb45.png?v=1798014705",
+     "type": "CRUNCHY SQUISHIES",
+     "link": "https://tabasquishy.com/products/crunchy-butter-stick-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Fried Egg & Noodles Taba Squishy",
+     "handle": "wax-cracking-fried-egg-noodles-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/370d9b8a14e49c695e4d37781e0cdcc8.png?v=1798014703",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-fried-egg-noodles-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Rainbow Marshmallow Taba Squishy",
+     "handle": "wax-cracking-rainbow-marshmallow-taba-squishy",
+     "price": 11.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7e107ebd880e153ab562d45af38f23e9.png?v=1798014700",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-rainbow-marshmallow-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Mini Baguette Taba Squishy",
+     "handle": "wax-cracking-mini-baguette-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a22cfa3e7eb309e0cf5e5d8fdf7031d6.png?v=1798014696",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-mini-baguette-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Red Bean Milk Sticks Taba Squishy",
+     "handle": "wax-cracking-red-bean-milk-sticks-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7aa403bdcb4ef175af6f6eebc028aaa1.png?v=1798014693",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-red-bean-milk-sticks-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Chocolate Truffles Taba Squishy",
+     "handle": "wax-cracking-chocolate-truffles-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/df0812e88780c0ae51e2754f677c6060.png?v=1798014690",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-truffles-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Pastel Cat Paw Taba Squishy",
+     "handle": "wax-cracking-pastel-cat-paw-taba-squishy",
+     "price": 9.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/a81652618eb5a1e63f940b347c803e42.png?v=1798014687",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-pastel-cat-paw-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Cheese Wedge Taba Squishy",
+     "handle": "wax-cracking-cheese-wedge-taba-squishy",
+     "price": 7.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/7435d3b39305bcc948a8cfe0735bf602.png?v=1798014684",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-cheese-wedge-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Brown Sugar Boba Taba Squishy",
+     "handle": "wax-cracking-brown-sugar-boba-taba-squishy",
+     "price": 16.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/dd3fa7ad8efc05e0ea9ff05795f788f9.jpg?v=1798014680",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-brown-sugar-boba-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Chocolate Bar Taba Squishy",
+     "handle": "wax-cracking-chocolate-bar-taba-squishy",
+     "price": 7.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/315971771b8dbb75c2c6fdb20f247bbe.png?v=1798014678",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-chocolate-bar-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Molten Sweet Potato Taba Squishy",
+     "handle": "wax-cracking-molten-sweet-potato-taba-squishy",
+     "price": 16.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6a9385f4052b5343590a17719390a749.jpg?v=1798014673",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-molten-sweet-potato-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Double Yolk Egg Taba Squishy",
+     "handle": "wax-cracking-double-yolk-egg-taba-squishy",
+     "price": 16.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6d72931f159f3054f2ea259b2f065aeb.png?v=1798014671",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-double-yolk-egg-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking White & Dark Chocolate Truffles Taba Squishy",
+     "handle": "wax-cracking-white-dark-chocolate-truffles-taba-squishy",
+     "price": 14.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/c5818a025238e10defdf305b23ec096b.png?v=1798014667",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-white-dark-chocolate-truffles-taba-squishy"
+    },
+    {
+     "title": "Wax Cracking Golden Mango Taba Squishy",
+     "handle": "wax-cracking-golden-mango-taba-squishy",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-23",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/8fc1f21cdb50796413cf521fcf76f7ea.jpg?v=1798014662",
+     "type": "WAX CRACKING SQUISHIES",
+     "link": "https://tabasquishy.com/products/wax-cracking-golden-mango-taba-squishy"
+    },
+    {
+     "title": "TABASQUISHY® Cozy Knit Taba Squishy Series 2 Full Case / Single Blind Box",
+     "handle": "tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box",
+     "price": 21.99,
+     "compare_at": 0.0,
+     "created": "2026-12-14",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/6391ace427ade714b70fb966024ae804_59eb621f-49d3-482a-a36a-75d9cc4e89a4.jpg?v=1797243114",
+     "type": "Cozy Knit Premium",
+     "link": "https://tabasquishy.com/products/tabasquishy®-cozy-knit-taba-squishy-series-2-full-case-single-blind-box"
+    },
+    {
+     "title": "RETURNING CUSTOMER GIFT",
+     "handle": "returning-customer-gift",
+     "price": 12.99,
+     "compare_at": 0.0,
+     "created": "2026-12-07",
+     "image": "https://cdn.shopify.com/s/files/1/0606/0690/6412/files/TABA2PLUSGIFT.png?v=1797836738",
+     "type": "GIFT",
+     "link": "https://tabasquishy.com/products/returning-customer-gift"
+    }
+   ],
+   "price_min": 0.99,
+   "price_max": 155.99,
+   "price_avg": 18.43
+  },
+  {
    "domain": "triptopp.com",
    "url": "https://triptopp.com",
    "source": "siz qo'shgan",
@@ -3602,7 +3704,7 @@
    "price_changes": [],
    "recent_30d": [
     {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -3674,7 +3776,7 @@
    ],
    "products": [
     {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -4089,7 +4191,7 @@
    "price_changes": [],
    "recent_30d": [
     {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -4161,7 +4263,7 @@
    ],
    "products": [
     {
-     "title": "KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
+     "title": "1x KoalaCloth LITE (40x30cm) | Smaller Size, Handy & Just As Effective",
      "handle": "koalacloth-lite-40x30cm-smaller-size-handy-just-as-effective",
      "price": 44.95,
      "compare_at": null,
@@ -5753,7 +5855,7 @@
    "ads_library: HTTP Error 403: Forbidden"
   ],
   "skipped": [
-   "Apify oylik sarf $5.13 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
+   "Apify oylik sarf $5.14 — $4.5 dan oshdi, Instagram va TikTok bugun o'tkazib yuborildi"
   ],
   "google_trends_count": 50,
   "competitors_count": 13,
